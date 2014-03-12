@@ -6,6 +6,7 @@
     * Create a schedule/procedure and add to wiki
     * Publish release notes to wiki
 1. User interface and design
+    * Merge feature-branding branch into master
     * [Thumbnails should not grow beyond pixels with responsive design](https://github.com/uclibs/curate_uc/issues/23)
     * Create more issues?
 1. Should we create a milestone for upcoming release?
