@@ -1,6 +1,6 @@
 Updated the Curate gem to version 0.6.5
 
-New features
+#### New features
 * URLs in Profiles are now clickable.
 
 * Sort options are now working with search results and browse of creators, works and collections.
