@@ -3,6 +3,7 @@ Welcome to the curate_uc wiki!
 #### Changelog
 * [Changelog for March 12, 2014] (Sandbox-Changelog-for-March-12,-2014)
 * [Changelog for April 9, 2014] (Sandbox-Changelog-for-April-9,-2014)
+* [Changelog for May 2, 2014] (Sandbox-Changelog-for-May-2,-2014)
 
 ### Procedures
 * [Application Updates] (Application-Update-Policy)
