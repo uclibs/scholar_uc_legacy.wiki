@@ -18,3 +18,4 @@ Enhancements
 * Do not show My Content section to unauthenticated users.
 * Does not list proxies as contributers.
 * Displays only works and collections which have open access on profile.
+* Sets default access rights on works and collections to open/public.
