@@ -6,4 +6,6 @@ Review, update, and prioritize [curate issues](https://github.com/uclibs/curate_
 
 Daily scrums - Lync, Hangouts, etc.
 
+Branding
+
 Update sandbox app with latest gem (fork)
