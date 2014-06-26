@@ -1,0 +1,1 @@
+Fixed bug where adding an editor or creator might delete an existing person in the list
