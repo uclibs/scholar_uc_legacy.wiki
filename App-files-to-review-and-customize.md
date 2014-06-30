@@ -1,43 +1,44 @@
 #### /config/environments
 - add more environments?
-- add/change settings
+- add/change settings?
 
 #### /config/initializers
-- compare settings
+- compare settings with other apps
 
 #### /config/locales/sufia.en.yml
 - institution name, title, etc
 - Provides customized header info (institution name, etc.)
 
 #### /config/locales/devise.en.yml
-- customize messages?
+- customize the messages?
 
 #### /config/application.rb
-- what does this file do?
+- What is the purpose of this file?
 
 #### /config/database.yml
-- tweak for different environments
+- Tweak this file for different environments
 
 #### /config/doi.yml
-- settings for different environments
+- Use different settings for different environments?
 
 #### /config/fedora.yml
-- settings for different environments
+- Tweak this file for different environments
 
 #### /config/jetty.yml
-- settings for different environments
+- Tweak this file for different environments?
 
 #### /config/manager_usernames.yml
-- customize
+- Customize for our purposes
+- Who should be managers?
 
 #### /config/recipients_list.yml
 
 #### /config/solr.yml
-- settings for different environments
+- Tweak this file for different environments
 
 #### /bin
-- what do these files do?
-- changes?
+- What do these files do?
+- Are changes needed?
 
 #### /public
 - change favico.ico
@@ -47,23 +48,28 @@
 #### /solr_conf/conf
 
 #### /lib/tasks
-- look at other rake task examples
+- What tasks should we create?
+- What tasks would make things easier for us?
 
 #### /test
 - delete this? What is it?
 
 #### /.hound.yml
-- tweak settings?
+- Tweak settings?
 
 #### /.rspec
-- tweak settings?
+- Tweak settings?
 
 #### /.travis.yml
-- any changes needed?
+- This is working.  Any changes needed?
 
 #### /Rakefile
-- Add to this?
-- statistics?
+- Add to this file?
 
 #### /VERSION
-- add this file?
+- Doesn't exist
+- Should we add this file?
+
+#### /.ruby-version
+- Doesn't exist
+- Should we add this file?
