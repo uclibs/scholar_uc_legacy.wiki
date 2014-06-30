@@ -7,7 +7,7 @@ Welcome to the curate_uc wiki!
 * [Changelog for May 21, 2014] (Sandbox-Changelog-for-May-21,-2014)
 * [Changelog for June 25, 2014] (Sandbox-Changelog-for-June-25,-2014)
 
-### Procedures
+#### Procedures
 * [Application Updates] (Application-Update-Policy)
 
 #### Swarms
@@ -17,3 +17,5 @@ Welcome to the curate_uc wiki!
 * [May 7, 2014](May-7,-2014)
 * [May 21, 2014](May-21,-2014)
 * [June 3, 2014](Swarm---June-3,-2014)
+
+#### Other
