@@ -17,6 +17,7 @@ Welcome to the curate_uc wiki!
 * [May 7, 2014](May-7,-2014)
 * [May 21, 2014](May-21,-2014)
 * [June 3, 2014](Swarm---June-3,-2014)
+* [July 2, 2014](Swarm-July-2,-2014)
 
 #### Other
 * [App files to review and customize] (App-files-to-review-and-customize)
