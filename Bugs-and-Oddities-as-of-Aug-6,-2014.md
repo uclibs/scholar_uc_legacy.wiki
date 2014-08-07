@@ -19,6 +19,7 @@ When you try to create a work with a Word (*.doc) document or try to attach a .d
 ***
 
 The icon to remove a delegate is all white with no background.  So it is impossible to see against a white background. 
+* Bug logged in comments at https://github.com/uclibs/curate_uc/issues/17
 * **From Linda: I believe this may date from work done a few months ago to change buttons from the Blue that is the default in Curate, to Black (and some became White and therefore hidden?).  We have not had discussion about whether we want this color to be Black or something else (for buttons below the header -- for now I recommend we stick with the red buttons in the site-actions bar).  We should make that decision and revisit these changes, making sure that none of the buttons remain hidden.**
 
 ***
