@@ -2,6 +2,8 @@ Deleting a profile section from your own profile page does not work.  Clicking t
 * **Comment from Linda -- I've verified this on our implementation of Curate on our sandbox.  This is new behavior.  It is not the behavior on curatevanilla.library.nd.edu which is today still at build 2014-05-05.  So our tests didn't discover when we broke this, but we should try to find that and fix.**
 * Bug logged at https://github.com/uclibs/curate_uc/issues/72
 
+***
+
 Deleting a work from a collection does not work.  Clicking the "Remove" button gives a double confirmation box and then leaves the work attached to the collection.  
 * **From Linda:  Also verified on our sandbox, and also new behavior, and also not the behavior on curatevanilla.  We should fix.**
 * Bug logged at https://github.com/uclibs/curate_uc/issues/71
