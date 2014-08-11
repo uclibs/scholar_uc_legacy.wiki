@@ -1,3 +1,5 @@
+fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
+
 ### Use default port numbers?
 ```xml
 <param name="fedoraServerPort" value="8080">
