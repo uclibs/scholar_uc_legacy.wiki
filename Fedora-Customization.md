@@ -1,6 +1,8 @@
 fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 
-### Use default port numbers?
+### Port Numbers
+* Use the defaults?
+* Any reasons to change?
 ```xml
 <param name="fedoraServerPort" value="8080">
   <comment>Defines the port number on which the Fedora server runs;
@@ -17,21 +19,24 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 </param>
 ```
 
-### Raise max connections?
+### Max Connections
+* Should this be raised above 5?
 ```xml
 <param name="httpClientMaxConnectionsPerHost" value="5">
   <comment>Maximum number of Fedora http client connections allowed to a given host.</comment>
 </param>
 ```
 
-### Comments suggest disabling this
+### Datastream Content Disposition Inline
+* Comments suggest disabling this
 ```xml
 <param name="datastreamContentDispositionInlineEnabled" value="true">
   <comment>determines if a content-disposition header specifying "inline" and a filename is added to the response for the REST API getDatastreamDissemination when no query parameter of download=true is specified.  Browser support for recognising a filename in case of "inline" content disposition is patchy, so you may wish to disable the content disposition header in this case and only have it provided when download=true is specified, in which case the content disposition of "attachment" will be used; which is generally supported.</comment>
 </param>
 ```
 
-### Probably okay as is, but check it
+### Server Context name
+* Probably okay to leave as "fedora"
 ```xml
 <param name="fedoraAppServerContext" value="fedora">
   <comment>Defines the context name for the Fedora server within the
