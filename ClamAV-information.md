@@ -5,6 +5,7 @@ The clamav gem seems to have problems with ClamAV 0.98.4 on the Mac.  Use the in
 1. `cd /usr/local` (this will put you in your homebrew directory)
 1. `git checkout a1a544c /usr/local/Library/Formula/clamav.rb` (based on the output of step #2, this will set you up to use 0.98.3)
 1. `brew install clamav` (brew should start to install clamav 0.98.3)
+    * If you get an OpenSSL error, do a `brew install opensll` and then `brew link openssl --force`.  Then try the `brew install clamav` command again.
 1. Check your ClamAV version with `clamscan --version` (verify you have 0.98.3)
 1. Download the virus definitions with `freshclam`
 1. Test that ClamAV can scan a file with `clamscan <some file>`
