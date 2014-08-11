@@ -1,11 +1,10 @@
+### Port Numbers
 ```xml
 <param name="fedoraServerPort" value="8080">
   <comment>Defines the port number on which the Fedora server runs;
 	default is 8080.</comment>
 </param>
-```
 
-```xml
 <param name="fedoraRedirectPort" value="8443">
   <comment>Defines the redirect port of the Fedora sever; default is 8443.</comment>
 </param>
