@@ -55,7 +55,7 @@
   list is space delimited.</comment>
 </param>
 
-------------------------------------------------------
+***
 
 <module role="org.fcrepo.server.security.Authorization" class="org.fcrepo.server.security.DefaultAuthorization">
 
