@@ -8,6 +8,11 @@
 <param name="fedoraRedirectPort" value="8443">
   <comment>Defines the redirect port of the Fedora sever; default is 8443.</comment>
 </param>
+
+<param name="fedoraShutdownPort" value="8005">
+  <comment>Defines the port number used to shutdown the Fedora sever;
+	default is 8005.</comment>
+</param>
 ```
 
 ### Raise max connections?
@@ -33,13 +38,7 @@
 </param>
 ```
 
-```xml
-<param name="fedoraShutdownPort" value="8005">
-  <comment>Defines the port number used to shutdown the Fedora sever;
-	default is 8005.</comment>
-</param>
-```
-
+### Need to raise this value for large objects?
 ```xml
 <param name="httpClientSocketTimeoutSecs" value="120">
   <comment>Number of seconds Fedora http client will wait for data coming across an
@@ -47,6 +46,7 @@
 </param>
 ```
 
+### Change to the URL for each Fedora server?
 ```xml
 <param name="fedoraServerHost" value="localhost">
   <comment>Defines the host name for the Fedora server, as seen from the
@@ -54,18 +54,21 @@
 </param>
 ```
 
+### Probably okay as is
 ```xml
 <param name="httpClientUserAgent" value="Fedora">
   <comment>The value to be set for the User-Agent HTTP request header.</comment>
 </param>
 ```
 
+### Raise this value in a production environment?
 ```xml
 <param name="httpClientMaxTotalConnections" value="5">
   <comment>Maximum number of total Fedora http client connections allowed at once.</comment>
 </param>
 ```
 
+### Change to name of our repository?
 ```xml
 <param name="repositoryName" value="Fedora Repository">
   <comment>Defines a human readable name for the Fedora server; default is
@@ -73,6 +76,7 @@
 </param>
 ```
 
+### Who's email(s) should go here?
 ```xml
 <param name="adminEmailList" value="bob@example.org sally@example.org">
   <comment>Defines one or more email addresses for server administrators;
@@ -80,6 +84,7 @@
 </param>
 ```
 
+### XACML Stuff
 ```xml
 <module role="org.fcrepo.server.security.Authorization" class="org.fcrepo.server.security.DefaultAuthorization">
 
@@ -106,38 +111,32 @@
 </module>
 ```
 
-```xml
-<module role="org.fcrepo.server.security.BackendSecurity" class="org.fcrepo.server.security.DefaultBackendSecurity">
-
-  <comment>Description: Interface to the backend service security configuration. This module initializes backend service security information in the server by parsing the beSecurity configuration file. This file is located in the distribution in $FEDORA_HOME/dist/server/config/beSecurity.xml. The configuration file is read once at server startup.</comment>
-
-</module>
-```
-
+### Customize the namespace.  What do we use?
 ```xml
 <param name="pidNamespace" value="changeme">
   <comment>This is the namespace id for pids of newly-created objects.  This should be unique for a repository. It can be from 1 to 17 characters, and may only contain A-Z, a-z, 0-9, &apos;.&apos;, or &apos;-&apos; (dash).</comment>
 </param>
 ```
 
+### Do we want to auto-generate MD5s?
 ```xml
 <param name="checksumAlgorithm" value="MD5">
   <comment>Specifies which checksumming algorithm is to be used when automatically computing checksums as specified by the above parameter. Valid values are: MD5  SHA-1  SHA-256  SHA-384  SHA-512.</comment>
 </param>
-```
 
-```xml
 <param name="autoChecksum" value="false">
   <comment>Controls whether a checksum is automatically computed for every datastream as the datastream is added to the repository. This will allow the integrity of datastream contents to be periodically checked to insure the object is not corrupted.</comment>
 </param>
 ```
 
+### Might we ever have more than 100 records to return?
 ```xml
 <param name="maxResults" value="100">
   <comment>(required, must be &gt; 0) The maximum number of records to return as the result of a search. Even if a client requests more results at a time, this is the cutoff value.</comment>
 </param>
 ```
 
+### Do we want to allow OAI harvesters?
 ```xml
 <module role="org.fcrepo.oai.OAIProvider" class="org.fcrepo.server.oai.FedoraOAIProviderModule">
 
@@ -158,6 +157,7 @@
 </module>
 ```
 
+### MySQL stuff.  Changes already made.
 ```xml
 <datastore id="localMySQLPool">
   <comment>MySQL database on localhost with db name of fedora3. Each connection pool instance has several configuration parameter that can be used to tune the options for the connection pool. It is recommended that you not change the default values unless you are trying to address a specific performance issue. For additional information regarding connection pool options, refer to the Apache Commons Pool API documentation at http://jakarta.apache.org/commons/pool/apidocs/index.html.</comment>
