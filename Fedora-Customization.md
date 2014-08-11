@@ -27,7 +27,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ### Comments suggest disabling this
 ```xml
 <param name="datastreamContentDispositionInlineEnabled" value="true">
-  <comment>determines if a content-disposition header specifying &quot;inline&quot; and a filename is added to the response for the REST API getDatastreamDissemination when no query parameter of download=true is specified.  Browser support for recognising a filename in case of &quot;inline&quot; content disposition is patchy, so you may wish to disable the content disposition header in this case and only have it provided when download=true is specified, in which case the content disposition of &quot;attachment&quot; will be used; which is generally supported.</comment>
+  <comment>determines if a content-disposition header specifying "inline" and a filename is added to the response for the REST API getDatastreamDissemination when no query parameter of download=true is specified.  Browser support for recognising a filename in case of "inline" content disposition is patchy, so you may wish to disable the content disposition header in this case and only have it provided when download=true is specified, in which case the content disposition of "attachment" will be used; which is generally supported.</comment>
 </param>
 ```
 
@@ -35,7 +35,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ```xml
 <param name="fedoraAppServerContext" value="fedora">
   <comment>Defines the context name for the Fedora server within the
-	application server. If set to eg &quot;myfedora&quot; the URL for Fedora will result
+	application server. If set to eg "myfedora" the URL for Fedora will result
 	in http[s]://fedoraServerHost[:fedoraServerPort]/myfedora.</comment>
 </param>
 ```
@@ -126,7 +126,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ### Customize the namespace.  What do we use?
 ```xml
 <param name="pidNamespace" value="changeme">
-  <comment>This is the namespace id for pids of newly-created objects.  This should be unique for a repository. It can be from 1 to 17 characters, and may only contain A-Z, a-z, 0-9, &apos;.&apos;, or &apos;-&apos; (dash).</comment>
+  <comment>This is the namespace id for pids of newly-created objects.  This should be unique for a repository. It can be from 1 to 17 characters, and may only contain A-Z, a-z, 0-9, ., or -; (dash).</comment>
 </param>
 ```
 
@@ -144,7 +144,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ### Might we ever have more than 100 records to return?
 ```xml
 <param name="maxResults" value="100">
-  <comment>(required, must be &gt; 0) The maximum number of records to return as the result of a search. Even if a client requests more results at a time, this is the cutoff value.</comment>
+  <comment>(required, must be > 0) The maximum number of records to return as the result of a search. Even if a client requests more results at a time, this is the cutoff value.</comment>
 </param>
 ```
 
