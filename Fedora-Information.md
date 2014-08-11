@@ -3,11 +3,13 @@
   <comment>Defines the port number on which the Fedora server runs;
 	default is 8080.</comment>
 </param>
-
+```
+```xml
 <param name="fedoraRedirectPort" value="8443">
   <comment>Defines the redirect port of the Fedora sever; default is 8443.</comment>
 </param>
-
+```
+```xml
 <param name="httpClientMaxConnectionsPerHost" value="5">
   <comment>Maximum number of Fedora http client connections allowed to a given host.</comment>
 </param>
