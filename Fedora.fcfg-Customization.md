@@ -4,61 +4,81 @@
 	default is 8080.</comment>
 </param>
 ```
+
 ```xml
 <param name="fedoraRedirectPort" value="8443">
   <comment>Defines the redirect port of the Fedora sever; default is 8443.</comment>
 </param>
 ```
+
 ```xml
 <param name="httpClientMaxConnectionsPerHost" value="5">
   <comment>Maximum number of Fedora http client connections allowed to a given host.</comment>
 </param>
+```
 
+```xml
 <param name="datastreamContentDispositionInlineEnabled" value="true">
   <comment>determines if a content-disposition header specifying &quot;inline&quot; and a filename is added to the response for the REST API getDatastreamDissemination when no query parameter of download=true is specified.  Browser support for recognising a filename in case of &quot;inline&quot; content disposition is patchy, so you may wish to disable the content disposition header in this case and only have it provided when download=true is specified, in which case the content disposition of &quot;attachment&quot; will be used; which is generally supported.</comment>
 </param>
+```
 
+```xml
 <param name="fedoraAppServerContext" value="fedora">
   <comment>Defines the context name for the Fedora server within the
 	application server. If set to eg &quot;myfedora&quot; the URL for Fedora will result
 	in http[s]://fedoraServerHost[:fedoraServerPort]/myfedora.</comment>
 </param>
+```
 
+```xml
 <param name="fedoraShutdownPort" value="8005">
   <comment>Defines the port number used to shutdown the Fedora sever;
 	default is 8005.</comment>
 </param>
+```
 
+```xml
 <param name="httpClientSocketTimeoutSecs" value="120">
   <comment>Number of seconds Fedora http client will wait for data coming across an
 	established http connection.</comment>
 </param>
+```
 
+```xml
 <param name="fedoraServerHost" value="localhost">
   <comment>Defines the host name for the Fedora server, as seen from the
 	outside world.</comment>
 </param>
+```
 
+```xml
 <param name="httpClientUserAgent" value="Fedora">
   <comment>The value to be set for the User-Agent HTTP request header.</comment>
 </param>
+```
 
+```xml
 <param name="httpClientMaxTotalConnections" value="5">
   <comment>Maximum number of total Fedora http client connections allowed at once.</comment>
 </param>
+```
 
+```xml
 <param name="repositoryName" value="Fedora Repository">
   <comment>Defines a human readable name for the Fedora server; default is
   Fedora Repository.</comment>
 </param>
+```
 
+```xml
 <param name="adminEmailList" value="bob@example.org sally@example.org">
   <comment>Defines one or more email addresses for server administrators;
   list is space delimited.</comment>
 </param>
+```
 
----------------------------------------------
-
+```xml
 <module role="org.fcrepo.server.security.Authorization" class="org.fcrepo.server.security.DefaultAuthorization">
 
   <comment>Builds and manages Fedora's authorization structure.</comment>
@@ -82,35 +102,41 @@
   <param name="REPOSITORY-POLICIES-DIRECTORY" value="data/fedora-xacml-policies/repository-policies" isFilePath="true"/>
 
 </module>
+```
 
----------------------------------------------
-
+```xml
 <module role="org.fcrepo.server.security.BackendSecurity" class="org.fcrepo.server.security.DefaultBackendSecurity">
 
   <comment>Description: Interface to the backend service security configuration. This module initializes backend service security information in the server by parsing the beSecurity configuration file. This file is located in the distribution in $FEDORA_HOME/dist/server/config/beSecurity.xml. The configuration file is read once at server startup.</comment>
 
 </module>
+```
 
---------------------------------------------------
-
+```xml
 <param name="pidNamespace" value="changeme">
   <comment>This is the namespace id for pids of newly-created objects.  This should be unique for a repository. It can be from 1 to 17 characters, and may only contain A-Z, a-z, 0-9, &apos;.&apos;, or &apos;-&apos; (dash).</comment>
 </param>
+```
 
+```xml
 <param name="checksumAlgorithm" value="MD5">
   <comment>Specifies which checksumming algorithm is to be used when automatically computing checksums as specified by the above parameter. Valid values are: MD5  SHA-1  SHA-256  SHA-384  SHA-512.</comment>
 </param>
+```
 
+```xml
 <param name="autoChecksum" value="false">
   <comment>Controls whether a checksum is automatically computed for every datastream as the datastream is added to the repository. This will allow the integrity of datastream contents to be periodically checked to insure the object is not corrupted.</comment>
 </param>
+```
 
+```xml
 <param name="maxResults" value="100">
   <comment>(required, must be &gt; 0) The maximum number of records to return as the result of a search. Even if a client requests more results at a time, this is the cutoff value.</comment>
 </param>
+```
 
---------------------------------------
-
+```xml
 <module role="org.fcrepo.oai.OAIProvider" class="org.fcrepo.server.oai.FedoraOAIProviderModule">
 
   <comment>Description: Exposes the repository for OAI harvesters.</comment>
@@ -128,9 +154,9 @@
   <param name="repositoryName" value="Your Fedora Repository Name Here"/>
 
 </module>
+```
 
------------------------------------------
-
+```xml
 <datastore id="localMySQLPool">
   <comment>MySQL database on localhost with db name of fedora3. Each connection pool instance has several configuration parameter that can be used to tune the options for the connection pool. It is recommended that you not change the default values unless you are trying to address a specific performance issue. For additional information regarding connection pool options, refer to the Apache Commons Pool API documentation at http://jakarta.apache.org/commons/pool/apidocs/index.html.</comment>
 
