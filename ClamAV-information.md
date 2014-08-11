@@ -1,4 +1,6 @@
-The clamav gem seems to have problems with ClamAV 0.98.4 on the Mac.  Use the instructions below to force ClamAV 0.98.3.
+The clamav gem seems to have problems with ClamAV 0.98.4 on the Mac.  
+
+Use the instructions below to force homebrew to install ClamAV 0.98.3:
 
 1. `brew uninstall clamav` (this will uninstall your current clamav version if there is one)
 1. `brew versions clamav` (this lists all of the clamav versions available)
@@ -11,7 +13,7 @@ The clamav gem seems to have problems with ClamAV 0.98.4 on the Mac.  Use the in
     * If the freshclam command fails, look in /usr/local/etc/ for a freshclam.conf example file.  Rename it to 'freshclam.conf' and edit it to comment out the line that has "Example" on it.  Then try running `freshclam` again.
 1. Test that ClamAV can scan a file with `clamscan <some file>`
 
-After ClamAV and the virus definitions are installed, install the clamav gem:
+### After ClamAV and the virus definitions are installed, install the clamav gem:
 
 1. Change to your curate_uc app directory and do a `gem install clamav`
     * If the gem install fails, try again using the command `gem install clamav -- --with-clamav-include=/usr/local/Cellar/clamav/0.98.3/ --with-clamav-lib=/usr/local/Cellar/clamav/0.98.3/lib/`
