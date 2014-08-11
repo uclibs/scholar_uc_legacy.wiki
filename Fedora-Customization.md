@@ -92,10 +92,8 @@
 * Store our soft-delete policies here
 * Resources
     * [Fedora Authorization with XACML Policy Enforcement](http://fedora-commons.org/documentation/3.0/userdocs/server/security/AuthorizationXACML.htm)
-    * https://github.com/projecthydra/hydra-jetty/wiki/Using-hydra-jetty-as-a-submodule-with-custom-Fedora-and-Solr-configs
-    * https://groups.google.com/forum/#!msg/hydra-tech/Q_TBIxZGJ9I/OeEjIxLU7_cJ
-    * http://fedora-commons.org/documentation/3.0/userdocs/server/security/XACMLPolicyGuide.htm
-    * http://fedora-commons.org/documentation/3.0/userdocs/server/security/securingrepo.html
+    * [Fedora XACML Policy Writing Guide](http://fedora-commons.org/documentation/3.0/userdocs/server/security/XACMLPolicyGuide.htm)
+    * [Securing Your Fedora Repository](http://fedora-commons.org/documentation/3.0/userdocs/server/security/securingrepo.html)
 
 ```xml
 <module role="org.fcrepo.server.security.Authorization" class="org.fcrepo.server.security.DefaultAuthorization">
