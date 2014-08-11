@@ -91,7 +91,7 @@
 * Look at deny-apim-if-not-localhost.xml
 * Store our soft-delete policies here
 * Resources
-    * http://fedora-commons.org/documentation/3.0/userdocs/server/security/AuthorizationXACML.htm#CONFIG-ENABLE
+    * [Fedora Authorization with XACML Policy Enforcement](http://fedora-commons.org/documentation/3.0/userdocs/server/security/AuthorizationXACML.htm
     * https://github.com/projecthydra/hydra-jetty/wiki/Using-hydra-jetty-as-a-submodule-with-custom-Fedora-and-Solr-configs
     * https://groups.google.com/forum/#!msg/hydra-tech/Q_TBIxZGJ9I/OeEjIxLU7_cJ
     * http://fedora-commons.org/documentation/3.0/userdocs/server/security/XACMLPolicyGuide.htm
