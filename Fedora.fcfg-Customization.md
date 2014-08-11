@@ -1,4 +1,4 @@
-### Port Numbers
+### Use default port numbers?
 ```xml
 <param name="fedoraServerPort" value="8080">
   <comment>Defines the port number on which the Fedora server runs;
@@ -10,18 +10,21 @@
 </param>
 ```
 
+### Raise max connections?
 ```xml
 <param name="httpClientMaxConnectionsPerHost" value="5">
   <comment>Maximum number of Fedora http client connections allowed to a given host.</comment>
 </param>
 ```
 
+### Comments suggest disabling this
 ```xml
 <param name="datastreamContentDispositionInlineEnabled" value="true">
   <comment>determines if a content-disposition header specifying &quot;inline&quot; and a filename is added to the response for the REST API getDatastreamDissemination when no query parameter of download=true is specified.  Browser support for recognising a filename in case of &quot;inline&quot; content disposition is patchy, so you may wish to disable the content disposition header in this case and only have it provided when download=true is specified, in which case the content disposition of &quot;attachment&quot; will be used; which is generally supported.</comment>
 </param>
 ```
 
+### Probably okay as is, but check it
 ```xml
 <param name="fedoraAppServerContext" value="fedora">
   <comment>Defines the context name for the Fedora server within the
