@@ -85,16 +85,17 @@
 ```
 
 ### XACML Stuff
-* /usr/local/fedora/data/fedora-xacml-policies/repository-policies/default
-* http://fedora-commons.org/documentation/3.0/userdocs/server/security/AuthorizationXACML.htm#CONFIG-ENABLE
-* https://github.com/projecthydra/hydra-jetty/wiki/Using-hydra-jetty-as-a-submodule-with-custom-Fedora-and-Solr-configs
-* https://groups.google.com/forum/#!msg/hydra-tech/Q_TBIxZGJ9I/OeEjIxLU7_cJ
-* http://fedora-commons.org/documentation/3.0/userdocs/server/security/XACMLPolicyGuide.htm
-* http://fedora-commons.org/documentation/3.0/userdocs/server/security/securingrepo.html
-* can we store these in a Git repo?
-* deny-apim-if-not-localhost.xml
+* Default policies at /usr/local/fedora/data/fedora-xacml-policies/repository-policies/default
 * Place non-default policies outside the FEDORA_HOME tree
-* Store soft-delete policies here
+* Store custom XACML policies in a Git repo?
+* Look at deny-apim-if-not-localhost.xml
+* Store our soft-delete policies here
+* Resources
+    * http://fedora-commons.org/documentation/3.0/userdocs/server/security/AuthorizationXACML.htm#CONFIG-ENABLE
+    * https://github.com/projecthydra/hydra-jetty/wiki/Using-hydra-jetty-as-a-submodule-with-custom-Fedora-and-Solr-configs
+    * https://groups.google.com/forum/#!msg/hydra-tech/Q_TBIxZGJ9I/OeEjIxLU7_cJ
+    * http://fedora-commons.org/documentation/3.0/userdocs/server/security/XACMLPolicyGuide.htm
+    * http://fedora-commons.org/documentation/3.0/userdocs/server/security/securingrepo.html
 
 ```xml
 <module role="org.fcrepo.server.security.Authorization" class="org.fcrepo.server.security.DefaultAuthorization">
