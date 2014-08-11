@@ -8,6 +8,7 @@ The clamav gem seems to have problems with ClamAV 0.98.4 on the Mac.  Use the in
     * If you get an OpenSSL error, do a `brew install opensll` and then `brew link openssl --force`.  Then try the `brew install clamav` command again.
 1. Check your ClamAV version with `clamscan --version` (verify you have 0.98.3)
 1. Download the virus definitions with `freshclam`
+    * If the freshclam command fails, look in /usr/local/etc/ for a freshclam.conf example file.  Rename it to 'freshclam.conf' and edit it to comment out the line that has "Example" on it.  Then try running `freshclam` again.
 1. Test that ClamAV can scan a file with `clamscan <some file>`
 
 After all that, change to your curate_uc app directory and do a `gem install clamav` to make sure the gem installs properly.  Then try running the app and see if everything works.
