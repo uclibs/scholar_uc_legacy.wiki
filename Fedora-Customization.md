@@ -45,7 +45,8 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 </param>
 ```
 
-### Need to raise this value for large objects?
+### Client Socket Timeout
+* Do we need to raise this value for large objects?
 ```xml
 <param name="httpClientSocketTimeoutSecs" value="120">
   <comment>Number of seconds Fedora http client will wait for data coming across an
@@ -53,7 +54,9 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 </param>
 ```
 
-### Change to the URL for each Fedora server?
+### Server URL
+* Change to the URL for each Fedora server?
+* E.g. curate-qadb.uc.edu
 ```xml
 <param name="fedoraServerHost" value="localhost">
   <comment>Defines the host name for the Fedora server, as seen from the
@@ -61,21 +64,25 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 </param>
 ```
 
-### Probably okay as is
+### Client user Agent
+* Probably okay as is, but check on it.
 ```xml
 <param name="httpClientUserAgent" value="Fedora">
   <comment>The value to be set for the User-Agent HTTP request header.</comment>
 </param>
 ```
 
-### Raise this value in a production environment?
+### Client Max Total Connections
+* Raise this value in a production environment?
 ```xml
 <param name="httpClientMaxTotalConnections" value="5">
   <comment>Maximum number of total Fedora http client connections allowed at once.</comment>
 </param>
 ```
 
-### Change to name of our repository?
+### Repository Name
+* Change to name of our repository?
+* Wait until we have a name?
 ```xml
 <param name="repositoryName" value="Fedora Repository">
   <comment>Defines a human readable name for the Fedora server; default is
@@ -83,7 +90,8 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 </param>
 ```
 
-### Who's email(s) should go here?
+### Admin Emails
+* Who's email(s) should go here?
 ```xml
 <param name="adminEmailList" value="bob@example.org sally@example.org">
   <comment>Defines one or more email addresses for server administrators;
@@ -128,14 +136,17 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 </module>
 ```
 
-### Customize the namespace.  What do we use?
+### Namespace
+* Customize the namespace?  What do we use?
+* Wait until we have a name or choose something now?
 ```xml
 <param name="pidNamespace" value="changeme">
   <comment>This is the namespace id for pids of newly-created objects.  This should be unique for a repository. It can be from 1 to 17 characters, and may only contain A-Z, a-z, 0-9, ., or -; (dash).</comment>
 </param>
 ```
 
-### Do we want to auto-generate MD5s?
+### Checksums
+* Do we want to auto-generate MD5s?
 ```xml
 <param name="checksumAlgorithm" value="MD5">
   <comment>Specifies which checksumming algorithm is to be used when automatically computing checksums as specified by the above parameter. Valid values are: MD5  SHA-1  SHA-256  SHA-384  SHA-512.</comment>
@@ -146,14 +157,16 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 </param>
 ```
 
-### Might we ever have more than 100 records to return?
+### Max Results
+* Might we ever have more than 100 records to return?
 ```xml
 <param name="maxResults" value="100">
   <comment>(required, must be > 0) The maximum number of records to return as the result of a search. Even if a client requests more results at a time, this is the cutoff value.</comment>
 </param>
 ```
 
-### Do we want to allow OAI harvesters?
+### OAI Harvesters
+* Do we want to allow OAI harvesters?  Now or later?
 ```xml
 <module role="org.fcrepo.oai.OAIProvider" class="org.fcrepo.server.oai.FedoraOAIProviderModule">
 
@@ -174,7 +187,8 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 </module>
 ```
 
-### MySQL stuff.  Changes already made.
+### MySQL stuff
+* Changes have already been made.
 ```xml
 <datastore id="localMySQLPool">
   <comment>MySQL database on localhost with db name of fedora3. Each connection pool instance has several configuration parameter that can be used to tune the options for the connection pool. It is recommended that you not change the default values unless you are trying to address a specific performance issue. For additional information regarding connection pool options, refer to the Apache Commons Pool API documentation at http://jakarta.apache.org/commons/pool/apidocs/index.html.</comment>
@@ -183,7 +197,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
     <comment>The database user name.</comment>
   </param>
 
-  <param name="dbPassword" value="Aj-ddi3tRGwlMDxs">
+  <param name="dbPassword" value="***hidden***">
     <comment>The database password.</comment>
   </param>
 
