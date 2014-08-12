@@ -1,8 +1,6 @@
 fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 
 ### Port Numbers
-* Use the defaults?
-* Any reasons to change?
 * Sounds like only reason to change is if we are running multiple instances of Fedora on the same box.
 ```xml
 <param name="fedoraServerPort" value="8080">
