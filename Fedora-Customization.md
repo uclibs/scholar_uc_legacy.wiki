@@ -27,6 +27,10 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 <param name="httpClientMaxConnectionsPerHost" value="5">
   <comment>Maximum number of Fedora http client connections allowed to a given host.</comment>
 </param>
+
+<param name="httpClientMaxTotalConnections" value="5">
+  <comment>Maximum number of total Fedora http client connections allowed at once.</comment>
+</param>
 ```
 
 ### Datastream Content Disposition Inline
@@ -68,18 +72,10 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ```
 
 ### Client user Agent
-* Probably okay as is, but check on it.
+* Looks like there's no reason to change this
 ```xml
 <param name="httpClientUserAgent" value="Fedora">
   <comment>The value to be set for the User-Agent HTTP request header.</comment>
-</param>
-```
-
-### Client Max Total Connections
-* Raise this value in a production environment?
-```xml
-<param name="httpClientMaxTotalConnections" value="5">
-  <comment>Maximum number of total Fedora http client connections allowed at once.</comment>
 </param>
 ```
 
