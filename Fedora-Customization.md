@@ -81,7 +81,8 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 
 ### Repository Name
 * Change to name of our repository?
-* Wait until we have a name?
+* Use "Scholar @ UC"?  
+* "Scholar @ UC QA" and "Scholar @ UC Dev"?
 ```xml
 <param name="repositoryName" value="Fedora Repository">
   <comment>Defines a human readable name for the Fedora server; default is Fedora Repository.</comment>
@@ -89,10 +90,40 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ```
 
 ### Admin Emails
-* Who's email(s) should go here?
+* Include Linda, Thomas, and Glen for now
 ```xml
 <param name="adminEmailList" value="bob@example.org sally@example.org">
   <comment>Defines one or more email addresses for server administrators; list is space delimited.</comment>
+</param>
+```
+
+### Namespace
+* Customize the namespace?
+* use 'scholaratuc'?  'scholar'?
+```xml
+<param name="pidNamespace" value="changeme">
+  <comment>This is the namespace id for pids of newly-created objects.  This should be unique for a repository. It can be from 1 to 17 characters, and may only contain A-Z, a-z, 0-9, ., or -; (dash).</comment>
+</param>
+```
+
+### Checksums
+* Do we want to auto-generate MD5s?
+* Do the checksums ever get re-generated?
+```xml
+<param name="autoChecksum" value="false">
+  <comment>Controls whether a checksum is automatically computed for every datastream as the datastream is added to the repository. This will allow the integrity of datastream contents to be periodically checked to insure the object is not corrupted.</comment>
+</param>
+
+<param name="checksumAlgorithm" value="MD5">
+  <comment>Specifies which checksumming algorithm is to be used when automatically computing checksums as specified by the above parameter. Valid values are: MD5  SHA-1  SHA-256  SHA-384  SHA-512.</comment>
+</param>
+```
+
+### Max Results
+* Might we ever have more than 100 records to return?
+```xml
+<param name="maxResults" value="100">
+  <comment>(required, must be > 0) The maximum number of records to return as the result of a search. Even if a client requests more results at a time, this is the cutoff value.</comment>
 </param>
 ```
 
@@ -131,35 +162,6 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
   <param name="REPOSITORY-POLICIES-DIRECTORY" value="data/fedora-xacml-policies/repository-policies" isFilePath="true"/>
 
 </module>
-```
-
-### Namespace
-* Customize the namespace?  What do we use?
-* Wait until we have a name or choose something now?
-```xml
-<param name="pidNamespace" value="changeme">
-  <comment>This is the namespace id for pids of newly-created objects.  This should be unique for a repository. It can be from 1 to 17 characters, and may only contain A-Z, a-z, 0-9, ., or -; (dash).</comment>
-</param>
-```
-
-### Checksums
-* Do we want to auto-generate MD5s?
-```xml
-<param name="checksumAlgorithm" value="MD5">
-  <comment>Specifies which checksumming algorithm is to be used when automatically computing checksums as specified by the above parameter. Valid values are: MD5  SHA-1  SHA-256  SHA-384  SHA-512.</comment>
-</param>
-
-<param name="autoChecksum" value="false">
-  <comment>Controls whether a checksum is automatically computed for every datastream as the datastream is added to the repository. This will allow the integrity of datastream contents to be periodically checked to insure the object is not corrupted.</comment>
-</param>
-```
-
-### Max Results
-* Might we ever have more than 100 records to return?
-```xml
-<param name="maxResults" value="100">
-  <comment>(required, must be > 0) The maximum number of records to return as the result of a search. Even if a client requests more results at a time, this is the cutoff value.</comment>
-</param>
 ```
 
 ### OAI Harvesters
