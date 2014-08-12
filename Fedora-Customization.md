@@ -43,8 +43,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ```xml
 <param name="fedoraAppServerContext" value="fedora">
   <comment>Defines the context name for the Fedora server within the
-	application server. If set to eg "myfedora" the URL for Fedora will result
-	in http[s]://fedoraServerHost[:fedoraServerPort]/myfedora.</comment>
+	application server. If set to eg "myfedora" the URL for Fedora will result in http[s]://fedoraServerHost[:fedoraServerPort]/myfedora.</comment>
 </param>
 ```
 
@@ -52,8 +51,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 * Do we need to raise this value for large objects?
 ```xml
 <param name="httpClientSocketTimeoutSecs" value="120">
-  <comment>Number of seconds Fedora http client will wait for data coming across an
-	established http connection.</comment>
+  <comment>Number of seconds Fedora http client will wait for data coming across an established http connection.</comment>
 </param>
 ```
 
@@ -62,8 +60,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 * E.g. curate-qadb.uc.edu
 ```xml
 <param name="fedoraServerHost" value="localhost">
-  <comment>Defines the host name for the Fedora server, as seen from the
-	outside world.</comment>
+  <comment>Defines the host name for the Fedora server, as seen from the outside world.</comment>
 </param>
 ```
 
@@ -88,8 +85,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 * Wait until we have a name?
 ```xml
 <param name="repositoryName" value="Fedora Repository">
-  <comment>Defines a human readable name for the Fedora server; default is
-  Fedora Repository.</comment>
+  <comment>Defines a human readable name for the Fedora server; default is Fedora Repository.</comment>
 </param>
 ```
 
@@ -97,8 +93,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 * Who's email(s) should go here?
 ```xml
 <param name="adminEmailList" value="bob@example.org sally@example.org">
-  <comment>Defines one or more email addresses for server administrators;
-  list is space delimited.</comment>
+  <comment>Defines one or more email addresses for server administrators; list is space delimited.</comment>
 </param>
 ```
 
