@@ -58,7 +58,9 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 
 ### Server URL
 * Change to the URL for each Fedora server?
-* E.g. curate-qadb.uc.edu
+* scholar-devdb.uc.edu
+* scholar-qadb.uc.edu
+* scholar-db.uc.edu
 ```xml
 <param name="fedoraServerHost" value="localhost">
   <comment>Defines the host name for the Fedora server, as seen from the outside world.</comment>
