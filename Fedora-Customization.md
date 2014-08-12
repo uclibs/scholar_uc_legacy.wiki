@@ -49,6 +49,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 
 ### Client Socket Timeout
 * Do we need to raise this value for large objects?
+* Probably leave as is for now and raise it if we have objects that take over 2 minutes to ingest
 ```xml
 <param name="httpClientSocketTimeoutSecs" value="120">
   <comment>Number of seconds Fedora http client will wait for data coming across an established http connection.</comment>
