@@ -31,6 +31,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 
 ### Datastream Content Disposition Inline
 * Comments suggest disabling this
+* Sounds like if we are using XACML policies this needs to be set to false or we will get a 401 response.
 ```xml
 <param name="datastreamContentDispositionInlineEnabled" value="true">
   <comment>determines if a content-disposition header specifying "inline" and a filename is added to the response for the REST API getDatastreamDissemination when no query parameter of download=true is specified.  Browser support for recognising a filename in case of "inline" content disposition is patchy, so you may wish to disable the content disposition header in this case and only have it provided when download=true is specified, in which case the content disposition of "attachment" will be used; which is generally supported.</comment>
