@@ -42,7 +42,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ```
 
 ### Server Context name
-* Probably okay to leave as "fedora"
+* **Leave as "fedora"**
 ```xml
 <param name="fedoraAppServerContext" value="fedora">
   <comment>Defines the context name for the Fedora server within the
@@ -52,7 +52,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 
 ### Client Socket Timeout
 * Do we need to raise this value for large objects?
-* Probably leave as is for now and raise it if we have objects that take over 2 minutes to ingest
+* **Leave as is for now** and raise it if we have objects that take over 2 minutes to ingest
 ```xml
 <param name="httpClientSocketTimeoutSecs" value="120">
   <comment>Number of seconds Fedora http client will wait for data coming across an established http connection.</comment>
@@ -61,9 +61,9 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 
 ### Server URL
 * Change to the URL for each Fedora server?
-* scholar-devdb.uc.edu
-* scholar-qadb.uc.edu
-* scholar-db.uc.edu
+* **scholar-devdb.uc.edu**
+* **scholar-qadb.uc.edu**
+* **scholar-db.uc.edu**
 ```xml
 <param name="fedoraServerHost" value="localhost">
   <comment>Defines the host name for the Fedora server, as seen from the outside world.</comment>
@@ -71,7 +71,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ```
 
 ### Client user Agent
-* Looks like there's no reason to change this
+* **Leave as "Fedora"**
 ```xml
 <param name="httpClientUserAgent" value="Fedora">
   <comment>The value to be set for the User-Agent HTTP request header.</comment>
@@ -80,8 +80,8 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 
 ### Repository Name
 * Change to name of our repository?
-* Use "Scholar @ UC"?  
-* "Scholar @ UC QA" and "Scholar @ UC Dev"?
+* Use "**Scholar @ UC**"?  
+* "**Scholar @ UC QA**" and "**Scholar @ UC Dev**"?
 ```xml
 <param name="repositoryName" value="Fedora Repository">
   <comment>Defines a human readable name for the Fedora server; default is Fedora Repository.</comment>
