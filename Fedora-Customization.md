@@ -19,8 +19,9 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ```
 
 ### Max Connections
-* Should this be raised above 5?
 * How many connections might our app make to Fedora at a time?
+* Leave httpClientMaxConnectionsPerHost at 5
+* Raise httpClientMaxTotalConnections to 50
 ```xml
 <param name="httpClientMaxConnectionsPerHost" value="5">
   <comment>Maximum number of Fedora http client connections allowed to a given host.</comment>
