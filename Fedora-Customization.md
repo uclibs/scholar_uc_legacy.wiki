@@ -52,7 +52,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 
 ### Client Socket Timeout
 * Do we need to raise this value for large objects?
-* **Leave as is for now** and raise it if we have objects that take over 2 minutes to ingest
+* **Leave as "120" for now** and raise it if we have objects that take over 2 minutes to ingest
 ```xml
 <param name="httpClientSocketTimeoutSecs" value="120">
   <comment>Number of seconds Fedora http client will wait for data coming across an established http connection.</comment>
@@ -89,7 +89,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ```
 
 ### Admin Emails
-* Include Linda, Thomas, and Glen for now
+* Include **Linda, Thomas, and Glen** for now
 ```xml
 <param name="adminEmailList" value="bob@example.org sally@example.org">
   <comment>Defines one or more email addresses for server administrators; list is space delimited.</comment>
@@ -98,7 +98,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 
 ### Namespace
 * Customize the namespace?
-* use 'scholaratuc'?  'scholar'?
+* use '**scholaratuc**'?  'scholar'?
 ```xml
 <param name="pidNamespace" value="changeme">
   <comment>This is the namespace id for pids of newly-created objects.  This should be unique for a repository. It can be from 1 to 17 characters, and may only contain A-Z, a-z, 0-9, ., or -; (dash).</comment>
@@ -122,6 +122,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 
 ### Max Results
 * Might we ever have more than 100 records to return?
+* **Leave as "100"** until we see reason to change this.
 ```xml
 <param name="maxResults" value="100">
   <comment>(required, must be > 0) The maximum number of records to return as the result of a search. Even if a client requests more results at a time, this is the cutoff value.</comment>
@@ -166,7 +167,8 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ```
 
 ### OAI Harvesters
-* Do we want to allow OAI harvesters?  Now or later?
+* Do we want to allow OAI harvesters?  Yes, eventually.
+* **Leave this unconfigured for now**.
 ```xml
 <module role="org.fcrepo.oai.OAIProvider" class="org.fcrepo.server.oai.FedoraOAIProviderModule">
 
@@ -188,7 +190,7 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ```
 
 ### MySQL stuff
-* Changes have already been made.
+* **Changes have already been made**.
 ```xml
 <datastore id="localMySQLPool">
   <comment>MySQL database on localhost with db name of fedora3. Each connection pool instance has several configuration parameter that can be used to tune the options for the connection pool. It is recommended that you not change the default values unless you are trying to address a specific performance issue. For additional information regarding connection pool options, refer to the Apache Commons Pool API documentation at http://jakarta.apache.org/commons/pool/apidocs/index.html.</comment>
