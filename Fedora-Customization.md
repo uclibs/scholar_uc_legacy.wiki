@@ -107,10 +107,9 @@ fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
 ```
 
 ### Checksums
-* Do we want to auto-generate MD5s?
+* Do we want to auto-generate checksums?  Yes
 * Do the checksums ever get re-generated?
-* Yes we want this
-* Ask Nathan what algorithm to use
+* Nathan suggests **SHA-256**.  This is was AP Trust uses
 ```xml
 <param name="autoChecksum" value="false">
   <comment>Controls whether a checksum is automatically computed for every datastream as the datastream is added to the repository. This will allow the integrity of datastream contents to be periodically checked to insure the object is not corrupted.</comment>
