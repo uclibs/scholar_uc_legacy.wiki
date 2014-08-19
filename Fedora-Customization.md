@@ -1,4 +1,6 @@
-fedora.fcfg located at /usr/local/fedora/server/config/fedora.fcfg
+* Legacy config located at /usr/local/fedora/server/config/fedora.fcfg
+* Spring config located at /usr/local/tomcat/webapps/fedora/WEB-INF/applicationContext.xml
+
 
 ### Port Numbers
 * Sounds like only reason to change is if we are running multiple instances of Fedora on the same box.
