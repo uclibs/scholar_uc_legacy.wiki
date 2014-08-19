@@ -1,11 +1,11 @@
 * Legacy config located at /usr/local/fedora/server/config/fedora.fcfg
-* Spring config located at /usr/local/tomcat/webapps/fedora/WEB-INF/applicationContext.xml
 
+## Spring Bean Parameters
+(/usr/local/tomcat/webapps/fedora/WEB-INF/applicationContext.xml)
 
-### Port Numbers
+#### Port Numbers
 * Sounds like only reason to change is if we are running multiple instances of Fedora on the same box.
 * **Leave all ports as they are**
-* Change in /usr/local/tomcat/webapps/fedora/WEB-INF/applicationContext.xml
 ```xml
 <bean class="org.fcrepo.server.config.Parameter">
   <constructor-arg type="java.lang.String" value="fedoraServerPort">
@@ -32,27 +32,43 @@
 </bean>
 ```
 
-### Max Connections
+#### Max Connections
 * How many connections might our app make to Fedora at a time?
 * **Leave httpClientMaxConnectionsPerHost at 5**
 * **Raise httpClientMaxTotalConnections to 50**
 ```xml
-<param name="httpClientMaxConnectionsPerHost" value="5">
-  <comment>Maximum number of Fedora http client connections allowed to a given host.</comment>
-</param>
+<bean class="org.fcrepo.server.config.Parameter">
+  <constructor-arg type="java.lang.String" value="httpClientMaxConnectionsPerHost">
+    <!-- Maximum number of Fedora http client connections allowed 
+         to a given host. -->
+  </constructor-arg>
+  <property name="value" value="5" />
+</bean>
 
-<param name="httpClientMaxTotalConnections" value="5">
-  <comment>Maximum number of total Fedora http client connections allowed at once.</comment>
-</param>
+<bean class="org.fcrepo.server.config.Parameter">
+  <constructor-arg type="java.lang.String" value="httpClientMaxTotalConnections">
+    <!-- Maximum number of total Fedora http client connections allowed at once. -->
+  </constructor-arg>
+  <property name="value" value="5" />
+</bean>
 ```
 
 ### Datastream Content Disposition Inline
 * Comments suggest disabling this
 * Sounds like if we are using XACML policies this needs to be set to false or we will get a 401 response.
 ```xml
-<param name="datastreamContentDispositionInlineEnabled" value="true">
-  <comment>determines if a content-disposition header specifying "inline" and a filename is added to the response for the REST API getDatastreamDissemination when no query parameter of download=true is specified.  Browser support for recognising a filename in case of "inline" content disposition is patchy, so you may wish to disable the content disposition header in this case and only have it provided when download=true is specified, in which case the content disposition of "attachment" will be used; which is generally supported.</comment>
-</param>
+<bean class="org.fcrepo.server.config.Parameter">
+  <constructor-arg type="java.lang.String" value="datastreamContentDispositionInlineEnabled">
+    <!-- determines if a content-disposition header specifying &quot;inline&quot; and
+         a filename is added to the response for the REST API getDatastreamDissemination
+         when no query parameter of download=true is specified.  Browser support for
+         recognising a filename in case of &quot;inline&quot; content disposition is patchy,
+         so you may wish to disable the content disposition header in this case and only
+         have it provided when download=true is specified, in which case the content disposition
+         of "attachment" will be used; which is generally supported. -->
+  </constructor-arg>
+  <property name="value" value="true" />
+</bean>
 ```
 
 ### Server Context name
