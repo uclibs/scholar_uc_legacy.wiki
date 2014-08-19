@@ -9,21 +9,24 @@
 ```xml
 <bean class="org.fcrepo.server.config.Parameter">
   <constructor-arg type="java.lang.String" value="fedoraServerPort">
-    <!-- Defines the port number on which the Fedora server runs; default is 8080. -->
+    <!-- Defines the port number on which the Fedora server runs; 
+         default is 8080. -->
   </constructor-arg>
   <property name="value" value="8080" />
 </bean>
 
 <bean class="org.fcrepo.server.config.Parameter">
   <constructor-arg type="java.lang.String" value="fedoraRedirectPort">
-    <!-- Defines the redirect port of the Fedora sever; default is 8443. -->
+    <!-- Defines the redirect port of the Fedora sever; 
+         default is 8443. -->
   </constructor-arg>
   <property name="value" value="8443" />
 </bean>
 
 <bean class="org.fcrepo.server.config.Parameter">
   <constructor-arg type="java.lang.String" value="fedoraShutdownPort">
-    <!-- Defines the port number used to shutdown the Fedora sever; default is 8005. -->
+    <!-- Defines the port number used to shutdown the Fedora sever; 
+         default is 8005. -->
   </constructor-arg>
   <property name="value" value="8005" />
 </bean>
