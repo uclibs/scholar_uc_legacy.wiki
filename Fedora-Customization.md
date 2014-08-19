@@ -5,20 +5,28 @@
 ### Port Numbers
 * Sounds like only reason to change is if we are running multiple instances of Fedora on the same box.
 * **Leave all ports as they are**
+* Change in /usr/local/tomcat/webapps/fedora/WEB-INF/applicationContext.xml
 ```xml
-<param name="fedoraServerPort" value="8080">
-  <comment>Defines the port number on which the Fedora server runs;
-	default is 8080.</comment>
-</param>
+<bean class="org.fcrepo.server.config.Parameter">
+  <constructor-arg type="java.lang.String" value="fedoraServerPort">
+    <!-- Defines the port number on which the Fedora server runs; default is 8080. -->
+  </constructor-arg>
+  <property name="value" value="8080" />
+</bean>
 
-<param name="fedoraRedirectPort" value="8443">
-  <comment>Defines the redirect port of the Fedora sever; default is 8443.</comment>
-</param>
+<bean class="org.fcrepo.server.config.Parameter">
+  <constructor-arg type="java.lang.String" value="fedoraRedirectPort">
+    <!-- Defines the redirect port of the Fedora sever; default is 8443. -->
+  </constructor-arg>
+  <property name="value" value="8443" />
+</bean>
 
-<param name="fedoraShutdownPort" value="8005">
-  <comment>Defines the port number used to shutdown the Fedora sever;
-	default is 8005.</comment>
-</param>
+<bean class="org.fcrepo.server.config.Parameter">
+  <constructor-arg type="java.lang.String" value="fedoraShutdownPort">
+    <!-- Defines the port number used to shutdown the Fedora sever; default is 8005. -->
+  </constructor-arg>
+  <property name="value" value="8005" />
+</bean>
 ```
 
 ### Max Connections
