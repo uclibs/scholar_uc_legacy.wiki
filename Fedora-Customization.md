@@ -151,8 +151,8 @@
 (/usr/local/fedora/server/config/fedora.fcfg)
 
 #### Namespace
-* Customize the namespace?
-* use '**scholaratuc**'?  'scholar'?
+* Use '**scholaratuc**'
+* Note: this is overridden by the app in config/initializers/sufia.rb
 ```xml
 <param name="pidNamespace" value="changeme">
   <comment>This is the namespace id for pids of newly-created objects.  This should be unique for a repository. It can be from 1 to 17 characters, and may only contain A-Z, a-z, 0-9, ., or -; (dash).</comment>
