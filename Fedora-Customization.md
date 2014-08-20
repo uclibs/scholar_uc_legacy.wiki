@@ -115,19 +115,26 @@
 ### Client user Agent
 * **Leave as "Fedora"**
 ```xml
-<param name="httpClientUserAgent" value="Fedora">
-  <comment>The value to be set for the User-Agent HTTP request header.</comment>
-</param>
-```
+<bean class="org.fcrepo.server.config.Parameter">
+  <constructor-arg type="java.lang.String" value="httpClientUserAgent">
+    <!-- The value to be set for the User-Agent HTTP request header. -->
+  </constructor-arg>
+  <property name="value" value="Fedora" />
+</bean>
+ ```
 
 ### Repository Name
 * Change to name of our repository?
 * Use "**Scholar @ UC**"?  
 * "**Scholar @ UC QA**" and "**Scholar @ UC Dev**"?
 ```xml
-<param name="repositoryName" value="Fedora Repository">
-  <comment>Defines a human readable name for the Fedora server; default is Fedora Repository.</comment>
-</param>
+<bean class="org.fcrepo.server.config.Parameter">
+  <constructor-arg type="java.lang.String" value="repositoryName">
+    <!-- Defines a human readable name for the Fedora server; default is
+         Fedora Repository. -->
+  </constructor-arg>
+  <property name="value" value="Fedora Repository Test system properties" />
+</bean>
 ```
 
 ### Admin Emails
