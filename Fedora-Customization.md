@@ -53,7 +53,7 @@
 </bean>
 ```
 
-### Datastream Content Disposition Inline
+#### Datastream Content Disposition Inline
 * Comments suggest disabling this
 * Sounds like if we are using XACML policies this needs to be set to false or we will get a 401 response.
 ```xml
@@ -71,7 +71,7 @@
 </bean>
 ```
 
-### Server Context name
+#### Server Context name
 * **Leave as "fedora"**
 ```xml
 <bean class="org.fcrepo.server.config.Parameter">
@@ -84,7 +84,7 @@
 </bean>
 ```
 
-### Client Socket Timeout
+#### Client Socket Timeout
 * Do we need to raise this value for large objects?
 * **Leave as "120" for now** and raise it if we have objects that take over 2 minutes to ingest
 ```xml
@@ -97,7 +97,7 @@
 </bean>
 ```
 
-### Server URL
+#### Server URL
 * Change to the URL for each Fedora server?
 * **scholar-devdb.uc.edu**
 * **scholar-qadb.uc.edu**
@@ -112,7 +112,7 @@
 </bean>
 ```
 
-### Client user Agent
+#### Client user Agent
 * **Leave as "Fedora"**
 ```xml
 <bean class="org.fcrepo.server.config.Parameter">
@@ -123,7 +123,7 @@
 </bean>
  ```
 
-### Repository Name
+#### Repository Name
 * Change to name of our repository?
 * Use "**Scholar @ UC**"?  
 * "**Scholar @ UC QA**" and "**Scholar @ UC Dev**"?
@@ -137,7 +137,7 @@
 </bean>
 ```
 
-### Admin Emails
+#### Admin Emails
 * Include **Linda, Thomas, and Glen** for now
 ```xml
 <param name="adminEmailList" value="bob@example.org sally@example.org">
@@ -145,7 +145,7 @@
 </param>
 ```
 
-### Namespace
+#### Namespace
 * Customize the namespace?
 * use '**scholaratuc**'?  'scholar'?
 ```xml
@@ -154,7 +154,7 @@
 </param>
 ```
 
-### Checksums
+#### Checksums
 * Do we want to auto-generate checksums?  Yes
 * Do the checksums ever get re-generated?
 * Nathan suggests **SHA-256**.  This is was AP Trust uses
@@ -168,7 +168,7 @@
 </param>
 ```
 
-### Max Results
+#### Max Results
 * Might we ever have more than 100 records to return?
 * **Leave as "100"** until we see reason to change this.
 ```xml
@@ -177,7 +177,7 @@
 </param>
 ```
 
-### XACML Stuff
+#### XACML Stuff
 * Default policies at /usr/local/fedora/data/fedora-xacml-policies/repository-policies/default
 * Place non-default policies outside the FEDORA_HOME tree
 * Store custom XACML policies in a Git repo?
@@ -214,7 +214,7 @@
 </module>
 ```
 
-### OAI Harvesters
+#### OAI Harvesters
 * Do we want to allow OAI harvesters?  Yes, eventually.
 * **Leave this unconfigured for now**.
 ```xml
@@ -237,7 +237,7 @@
 </module>
 ```
 
-### MySQL stuff
+#### MySQL stuff
 * **Changes have already been made**.
 ```xml
 <datastore id="localMySQLPool">
