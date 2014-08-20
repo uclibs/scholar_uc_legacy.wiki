@@ -74,10 +74,14 @@
 ### Server Context name
 * **Leave as "fedora"**
 ```xml
-<param name="fedoraAppServerContext" value="fedora">
-  <comment>Defines the context name for the Fedora server within the
-	application server. If set to eg "myfedora" the URL for Fedora will result in http[s]://fedoraServerHost[:fedoraServerPort]/myfedora.</comment>
-</param>
+<bean class="org.fcrepo.server.config.Parameter">
+  <constructor-arg type="java.lang.String" value="fedoraAppServerContext">
+    <!-- Defines the context name for the Fedora server within the
+         application server. If set to eg "myfedora" the URL for Fedora will result
+         in http[s]://fedoraServerHost[:fedoraServerPort]/myfedora. -->
+  </constructor-arg>
+  <property name="value" value="fedora" />
+</bean>
 ```
 
 ### Client Socket Timeout
