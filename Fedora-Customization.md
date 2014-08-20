@@ -88,9 +88,13 @@
 * Do we need to raise this value for large objects?
 * **Leave as "120" for now** and raise it if we have objects that take over 2 minutes to ingest
 ```xml
-<param name="httpClientSocketTimeoutSecs" value="120">
-  <comment>Number of seconds Fedora http client will wait for data coming across an established http connection.</comment>
-</param>
+<bean class="org.fcrepo.server.config.Parameter">
+  <constructor-arg type="java.lang.String" value="httpClientSocketTimeoutSecs">
+    <!-- Number of seconds Fedora http client will wait for data coming across an
+         established http connection. -->
+  </constructor-arg>
+  <property name="value" value="120" />
+</bean>
 ```
 
 ### Server URL
@@ -99,9 +103,13 @@
 * **scholar-qadb.uc.edu**
 * **scholar-db.uc.edu**
 ```xml
-<param name="fedoraServerHost" value="localhost">
-  <comment>Defines the host name for the Fedora server, as seen from the outside world.</comment>
-</param>
+<bean class="org.fcrepo.server.config.Parameter">
+  <constructor-arg type="java.lang.String" value="fedoraServerHost">
+    <!-- Defines the host name for the Fedora server, as seen from the
+         outside world. -->
+  </constructor-arg>
+  <property name="value" value="localhost" />
+</bean>
 ```
 
 ### Client user Agent
