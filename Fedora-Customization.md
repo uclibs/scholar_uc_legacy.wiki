@@ -1,5 +1,3 @@
-* Legacy config located at /usr/local/fedora/server/config/fedora.fcfg
-
 ## Spring Bean Parameters
 (/usr/local/tomcat/webapps/fedora/WEB-INF/applicationContext.xml)
 
@@ -133,17 +131,24 @@
     <!-- Defines a human readable name for the Fedora server; default is
          Fedora Repository. -->
   </constructor-arg>
-  <property name="value" value="Fedora Repository Test system properties" />
+  <property name="value" value="Fedora Repository" />
 </bean>
 ```
 
 #### Admin Emails
 * Include **Linda, Thomas, and Glen** for now
 ```xml
-<param name="adminEmailList" value="bob@example.org sally@example.org">
-  <comment>Defines one or more email addresses for server administrators; list is space delimited.</comment>
-</param>
+<bean class="org.fcrepo.server.config.Parameter">
+  <constructor-arg type="java.lang.String" value="adminEmailList">
+    <!-- Defines one or more email addresses for server administrators;
+         list is space delimited. -->
+  </constructor-arg>
+  <property name="value" value="bob@example.org sally@example.org" />
+</bean>
 ```
+
+## Legacy Parameters
+(/usr/local/fedora/server/config/fedora.fcfg)
 
 #### Namespace
 * Customize the namespace?
