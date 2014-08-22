@@ -151,7 +151,7 @@
 (/usr/local/fedora/server/config/fedora.fcfg)
 
 #### Namespace
-* Use '**scholaratuc**'
+* Use '**scholar**'
 * Note: this is overridden by the app in config/initializers/sufia.rb
 ```xml
 <param name="pidNamespace" value="changeme">
