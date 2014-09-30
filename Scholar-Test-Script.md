@@ -15,6 +15,7 @@
 1. Add a long description to a section
 1. Remove a profile section
 
+
 ### Create Image
 1. Create image work
 1. describe using every field except DOI
@@ -204,4 +205,11 @@
 1. Verify that works and collections that are not your own, but are marked as private are not discoverable via search or browse when you are logged in
 1. Verify that works and collections that are marked as private are not discoverable via search or browse when you are logged out.
 1. Verify that profile sections do not show up in search results
+
+### Browse Everything
+1. log in
+1. create a new article
+1. fill in metadata
+1. add a file via browse everything
+1. verify you can see 
 
