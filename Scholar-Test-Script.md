@@ -51,7 +51,7 @@
 1. verify it works as expected
 1. delete the article
 
-### Create Article
+### Delete Article
 1. Add to Collection
 1. Add External Link
 1. Update Related Works
@@ -60,4 +60,79 @@
 1. Attach a File - browse everything
 1. Attach a File - both
 1. Attach a File - Link to Sherpa
+
+### Edit Article
+1. Create a new article
+1. Upload only one file
+1. Set the article to Open Access
+1. Save article
+1. Edit the article
+1. Upload another file
+1. Save article
+1. Edit the article
+1. Remove the first file
+1. Save article
+
+### Create Document
+1. Create Document
+1. Enter every field except DOI
+1. Add pdf 
+
+### Create ETD
+1. Add ETD 
+1. Enter every field except DOI
+1. Add PDF
+1. Add image
+
+### Create Collection and Share
+1. log in as self
+1. create a collection 
+1. add a title, description, image
+1. set access control to Your institution 
+1. create another collection
+1. add a title, description, image
+1. set access control to Public
+1. create another collection
+1. add a title, description, image
+1. set access control to private
+1. add at least 10 items to each collections, a mix of your own content and others
+1. log out 
+1. verify you can discover the publically accessible but not the other two
+1. login as Professor Nodeposits
+1. verify you can discover the publically accessible, the Your institution but not the private
+1. log in as self
+1. verify you can discover all three
+1. navigate to one of your collections
+1. edit the access controls
+1. verify access controls
+1. delete several items from the collection
+1. delete a collection
+1. verify collection is not listed
+
+### Proxy
+1. Add "Student Delegate" to your account: 
+1. Log in as Student Delegate
+1. As Student Delegate - Add work on behalf of yourself
+1. Log in as yourself
+1. Verify the work is listed under your works
+1. Verify you are listed as a contributor
+1. Edit the work, add a file
+1. Remove Student Delegate from your account
+1. Log in as Student Delegate
+1. Verify Student Delegate does not have access to your work
+
+### Embargo
+1. Log in as self
+1. create a work set for embargo release tomorrow
+1. copy the URL for the work
+1. log out. 
+1. verify you can not access the work via URL
+1. verify you can not access the work by searching for title
+1. Log in as Professor Nodeposits
+1. Verify Professor Nodeposits can not view the work
+1. leave the test and come back tomorrow
+1. Make sure you are logged out of curate
+1. verify you can navigate to the work via url
+1. verify you can navigate to the work via search
+1. verify the status of the work says "Open Access"
 
