@@ -13,6 +13,7 @@ Welcome to the curate_uc wiki!
 * [Sandbox Application Updates] (Sandbox-Application-Updates)
 * [ClamAV Information] (ClamAV-information)
 * [Fedora Customization] (Fedora-Customization)
+* [Server maintenance and updates] (Server-Maintenance-and-Updates)
 
 #### Swarms
 * [March 12, 2014](Swarm-March-12,-2014)
