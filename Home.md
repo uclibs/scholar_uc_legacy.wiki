@@ -10,7 +10,7 @@ Welcome to the curate_uc wiki!
 * [Changelog for September 8, 2014] (Sandbox-Changelog-for-September-8,-2014)
 
 #### Server Environment
-* [Sandbox Application Updates] (Application-Update-Policy)
+* [Sandbox Application Updates] (Sandbox-Application-Updates)
 * [ClamAV Information] (ClamAV-information)
 * [Fedora Customization] (Fedora-Customization)
 
