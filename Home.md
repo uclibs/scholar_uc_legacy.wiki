@@ -14,6 +14,7 @@ Welcome to the curate_uc wiki!
 * [ClamAV Information] (ClamAV-information)
 * [Fedora Customization] (Fedora-Customization)
 * [Server maintenance and updates] (Server-Maintenance-and-Updates)
+* [Server Deployment Procedures] (Server-Deployment-Procedures)
 
 #### Swarms
 * [March 12, 2014](Swarm-March-12,-2014)
