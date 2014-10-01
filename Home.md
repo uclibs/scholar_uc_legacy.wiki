@@ -21,5 +21,9 @@ Welcome to the curate_uc wiki!
 * [June 3, 2014](Swarm---June-3,-2014)
 * [July 2, 2014](Swarm-July-2,-2014)
 
+#### Server Environment
+* [ClamAV Information] (ClamAV-information)
+* [Fedora Customization] (Fedora-Customization)
+
 #### Other
 * [App files to review and customize] (App-files-to-review-and-customize)
