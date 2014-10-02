@@ -27,3 +27,4 @@ Welcome to the curate_uc wiki!
 
 #### Other
 * [App files to review and customize] (App-files-to-review-and-customize)
+* [Scholar@UC App Workflow] (Scholar@UC-App-Workflow)
