@@ -1,0 +1,8 @@
+1. Clone the repo and checkout the curate_uc sandbox branch. `git clone git@github.com:uclibs/curate_uc.git`; checkout sandbox`
+1. Make your changes.
+1. Commit changes to local Git repo.
+1. If updates have been made to the Curate gem, edit Gemfile to point to latest commit.
+1. Run spec tests locally.  Make sure they all pass. `bundle exec rake spec`
+1. Push changes to remote sandbox branch. `git push origin sandbox`
+1. Make sure Travis passes. https://travis-ci.org/uclibs/curate_uc
+1. On the sandbox server, pull down updates and test.
