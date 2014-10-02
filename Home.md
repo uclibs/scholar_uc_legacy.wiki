@@ -9,12 +9,15 @@ Welcome to the curate_uc wiki!
 * [Changelog for August 21, 2014] (Sandbox-Changelog-for-August-21,-2014)
 * [Changelog for September 8, 2014] (Sandbox-Changelog-for-September-8,-2014)
 
+#### Application
+* [Scholar@UC App Workflow] (Scholar@UC-App-Workflow)
+* [Scholar@UC App Deployment Procedures] (Scholar@UC-App-Deployment-Procedures)
+
 #### Server Environment
 * [Sandbox Application Updates] (Sandbox-Application-Updates)
 * [ClamAV Information] (ClamAV-information)
 * [Fedora Customization] (Fedora-Customization)
 * [Server maintenance and updates] (Server-Maintenance-and-Updates)
-* [Scholar@UC App Deployment Procedures] (Scholar@UC-App-Deployment-Procedures)
 
 #### Swarms
 * [March 12, 2014](Swarm-March-12,-2014)
@@ -27,4 +30,3 @@ Welcome to the curate_uc wiki!
 
 #### Other
 * [App files to review and customize] (App-files-to-review-and-customize)
-* [Scholar@UC App Workflow] (Scholar@UC-App-Workflow)
