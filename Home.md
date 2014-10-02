@@ -12,9 +12,9 @@ Welcome to the curate_uc wiki!
 #### Application
 * [Scholar@UC App Workflow] (Scholar@UC-App-Workflow)
 * [Scholar@UC App Deployment Procedures] (Scholar@UC-App-Deployment-Procedures)
+* [Sandbox Application Updates] (Sandbox-Application-Updates)
 
 #### Server Environment
-* [Sandbox Application Updates] (Sandbox-Application-Updates)
 * [ClamAV Information] (ClamAV-information)
 * [Fedora Customization] (Fedora-Customization)
 * [Server maintenance and updates] (Server-Maintenance-and-Updates)
