@@ -216,5 +216,5 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. verify you can see 
 
 ### Design and Layout
-1. Test responsiveness 
+1. Re-size browser window to test responsiveness 
 
