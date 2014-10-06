@@ -1,3 +1,5 @@
+These tasks are usually performed on http://scholar-qa.uc.edu after a deployment.
+
 ### Profile Curation
 1. Log in as self
 1. Change your profile picture
@@ -212,4 +214,7 @@
 1. fill in metadata
 1. add a file via browse everything
 1. verify you can see 
+
+### Design and Layout
+1. Test responsiveness 
 
