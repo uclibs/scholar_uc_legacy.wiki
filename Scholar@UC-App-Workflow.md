@@ -6,7 +6,7 @@
 
 1. If updates have been made to the Curate gem, edit Gemfile to point to latest commit.
 
-1. Run spec tests locally.  Make sure they all pass. `bundle exec rake spec`
+1. Run spec tests locally.  Make sure they all pass. <br />`bundle exec rake spec`
 
 1. Push changes to remote sandbox branch. <br />`git push origin sandbox`
 
