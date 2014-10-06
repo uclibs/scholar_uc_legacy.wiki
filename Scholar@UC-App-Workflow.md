@@ -1,4 +1,4 @@
-1. Clone the repo and checkout the curate_uc sandbox branch. `git clone git@github.com:uclibs/curate_uc.git`; checkout sandbox`
+1. Clone the repo and checkout the curate_uc sandbox branch. `git clone git@github.com:uclibs/curate_uc.git; checkout sandbox`
 
 1. Make your changes.
 
