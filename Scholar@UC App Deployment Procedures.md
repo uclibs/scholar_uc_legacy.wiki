@@ -1,8 +1,7 @@
 ### Dev server
 1. Visit https://eai.uc.edu/bamboo and log in
 1. Click on the **Ruby-Curate** plan.
-1. Select the **develop** branch from the drop-down
-1. You should see a list of the most recent builds
+1. Select the **develop** branch from the drop-down.  You should see a list of the most recent builds
 1. Click on **Deployments**
 1. Click the cloud icon in the **Actions** column on the far right of the page.
 1. Click **Create new release** and choose **develop** for the Plan Branch and select the build you want to use.
@@ -13,8 +12,7 @@
 ### QA server
 1. Visit https://eai.uc.edu/bamboo and log in
 1. Click on the **Ruby-Curate** plan.
-1. Select the **release** branch from the drop-down
-1. You should see a list of the most recent builds
+1. Select the **release** branch from the drop-down. You should see a list of the most recent builds
 1. Click on **Deployments**
 1. Click the cloud icon in the **Actions** column on the far right of the page.
 1. Click **Create new release** and choose **release** for the Plan Branch and select the build you want to use.
@@ -25,8 +23,7 @@
 ### Production server
 1. Visit https://eai.uc.edu/bamboo and log in
 1. Click on the **Ruby-Curate** plan.
-1. Select the **master** branch from the drop-down
-1. You should see a list of the most recent builds
+1. Select the **master** branch from the drop-down. You should see a list of the most recent builds
 1. Click on **Deployments**
 1. Click the cloud icon in the **Actions** column on the far right of the page.
 1. Click **Create new release** and choose **master** for the Plan Branch and select the build you want to use.
