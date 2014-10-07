@@ -14,4 +14,4 @@
 
 1. On the sandbox server, pull down updates and test.
 
-1. Deploy to dev server
+1. [Deploy to dev server] (Scholar@UC-App-Deployment-Procedures)
