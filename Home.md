@@ -12,8 +12,9 @@ Welcome to the curate_uc wiki!
 #### Application
 * [Scholar@UC App Workflow] (Scholar@UC-App-Workflow)
 * [Scholar@UC App Deployment Procedures] (Scholar@UC-App-Deployment-Procedures)
-* [Sandbox Application Updates] (Sandbox-Application-Updates)
 * [Scholar@UC Test Script] (Scholar@UC-Test-Script)
+* [Sandbox Application Updates] (Sandbox-Application-Updates)
+
 
 #### Server Environment
 * [ClamAV Information] (ClamAV-information)
