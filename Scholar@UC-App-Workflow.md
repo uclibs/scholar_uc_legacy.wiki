@@ -13,3 +13,5 @@
 1. Make sure Travis passes. https://travis-ci.org/uclibs/curate_uc
 
 1. On the sandbox server, pull down updates and test.
+
+1. Deploy to dev server
