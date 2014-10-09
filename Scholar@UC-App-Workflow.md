@@ -12,6 +12,10 @@
 
 1. Make sure Travis passes. https://travis-ci.org/uclibs/curate_uc
 
+1. Tag a new release in Git <br />ex. `git tag -a v1.4 -m 'my version 1.4'
+
+1. Update the CHANGELOG.md with changes for this release
+
 1. On the sandbox server, pull down updates and test.
 
 1. [Deploy to dev server] (Scholar@UC-App-Deployment-Procedures)
