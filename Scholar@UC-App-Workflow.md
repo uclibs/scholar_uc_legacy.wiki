@@ -18,4 +18,6 @@
 
 1. On the sandbox server, pull down updates and test.
 
+1. Merge `sandbox` branch into `develop` branch
+
 1. [Deploy to dev server] (Scholar@UC-App-Deployment-Procedures)
