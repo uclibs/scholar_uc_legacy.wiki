@@ -1,5 +1,7 @@
 1. Clone the repo and checkout the curate_uc sandbox branch.<br />`git clone git@github.com:uclibs/curate_uc.git; checkout sandbox`
 
+1. Create a new feature branch based on the **sandbox** branch<br />`git checkout sandbox`<br />`git pull`<br />`git checkout -b feature/#issuenum-branch-name`
+
 1. Make your changes.
 
 1. Commit changes to local Git repo.
@@ -12,12 +14,14 @@
 
 1. Make sure Travis passes. https://travis-ci.org/uclibs/curate_uc
 
+1. Open a pull request - merge the feature branch into the sandbox branch
+
+1. On the sandbox server (Larry), pull down latest changes and test.
+
 1. Tag a new release in Git <br />ex. `git tag -a v1.4 -m 'my version 1.4'`
 
 1. Update the CHANGELOG.md with changes for this release
 
-1. On the sandbox server, pull down updates and test.
-
-1. Merge `sandbox` branch into `develop` branch
+1. Merge the **sandbox** branch into the **develop** branch
 
 1. [Deploy to dev server] (Scholar@UC-App-Deployment-Procedures)
