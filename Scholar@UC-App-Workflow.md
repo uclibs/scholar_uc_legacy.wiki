@@ -18,7 +18,7 @@
 
 1. On the sandbox server (Larry), pull down latest changes and test.
 
-1. Tag a new release in Git <br />ex. `git tag -a v1.4 -m 'my version 1.4'`
+1. Edit the Gemfile to point the latest version of the curate_fork gem
 
 1. Update the CHANGELOG.md with changes for this release
 
