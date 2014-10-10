@@ -16,11 +16,11 @@
 
 1. Open a pull request - merge the feature branch into the sandbox branch
 
-1. On the sandbox server (Larry), pull down latest changes and test.
-
 1. Edit the Gemfile to point the latest version of the curate_fork gem
 
 1. Update the CHANGELOG.md with changes for this release
+
+1. On the sandbox server (Larry), pull down latest changes and test.
 
 1. Merge the **sandbox** branch into the **develop** branch
 
