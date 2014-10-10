@@ -25,3 +25,15 @@
 1. Merge the **sandbox** branch into the **develop** branch
 
 1. [Deploy to dev server] (Scholar@UC-App-Deployment-Procedures)
+
+1. Merge the **sandbox** branch into the **realease** branch
+
+1. [Deploy to QA server] (Scholar@UC-App-Deployment-Procedures)
+
+1. Run through the [test script] (Scholar@UC-Test-Script) on the QA server
+
+1. Merge the **sandbox** branch into the **master** branch
+
+1. In the master branch, tag a new release in Git <br />ex. `git tag -a v1.4 -m 'my version 1.4'`
+
+1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures)
