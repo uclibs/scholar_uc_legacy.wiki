@@ -17,34 +17,6 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Add a long description to a section
 1. Remove a profile section
 
-
-### Create Image
-1. Create image work
-1. describe using every field except DOI
-1. add Tiff
-1. Add jpeg
-1. Add gif
-1. Add png
-1. Add other files that might be image
-1. verify thumbnail creation and display
-1. return to the jpg and edit the files label
-
-### Create Dataset
-1. Create public dataset work
-1. describe item - use every field
-1. add zip file - mark as private
-1. add xls file - mark as public access
-1. add txt file - mark as logged in users
-1. add other dataset type files
-1. log out
-1. navigate to dataset
-1. verify zip is not visible
-1. verify xls is visible
-1. verify txt is not visible
-1. copy work url
-1. log in as professor Nodeposits
-1. verify you can view the xls file from above link
-
 ### Create Article
 1. Create article
 1. describe using every field except DOI
@@ -53,6 +25,16 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. add an image that is public
 1. verify it works as expected
 1. delete the article
+
+### Edit Article
+1. Set the article to Open Access
+1. Save article
+1. Edit the article
+1. Upload another file
+1. Save article
+1. Edit the article
+1. Remove the first file
+1. Save article
 
 ### Delete Article
 1. Add to Collection
@@ -63,29 +45,6 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Attach a File - browse everything
 1. Attach a File - both
 1. Attach a File - Link to Sherpa
-
-### Edit Article
-1. Create a new article
-1. Upload only one file
-1. Set the article to Open Access
-1. Save article
-1. Edit the article
-1. Upload another file
-1. Save article
-1. Edit the article
-1. Remove the first file
-1. Save article
-
-### Create Document
-1. Create Document
-1. Enter every field except DOI
-1. Add pdf 
-
-### Create ETD
-1. Add ETD 
-1. Enter every field except DOI
-1. Add PDF
-1. Add image
 
 ### Create Collection and Share
 1. log in as self
