@@ -24,13 +24,13 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Remove a profile section
 
 ### Create Article
+1. Log in as self
 1. Create article
 1. describe using every field except DOI
 1. add a pdf that is public
 1. add a word doc that is private
 1. add an image that is public
 1. verify it works as expected
-1. delete the article
 
 ### Edit Article
 1. Set the article to Open Access
