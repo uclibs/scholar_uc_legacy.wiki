@@ -1,6 +1,9 @@
 These tasks are usually performed on http://scholar-qa.uc.edu after a deployment.
 
-Repository Manager: manager@example.com
+Repository Manager = manager@example.com
+Student Delegate = delegate@example.com
+Professor Nodeposits = nodeposits@example.com
+Professor Manydeposits = manydeposits@example.com
 
 ### Profile Curation
 1. Log in as self
