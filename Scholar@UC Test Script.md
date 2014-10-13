@@ -40,7 +40,7 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Remove the first file
 1. Save article
 
-### Delete Article
+### View Article
 1. Add to Collection
 1. Add External Link
 1. Update Related Works
