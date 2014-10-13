@@ -45,10 +45,6 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Add External Link
 1. Update Related Works
 1. Delete Work
-1. Attach a File - local
-1. Attach a File - browse everything
-1. Attach a File - both
-1. Attach a File - Link to Sherpa
 
 ### Create Collection and Share
 1. log in as self
