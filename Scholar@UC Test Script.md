@@ -1,5 +1,7 @@
 These tasks are usually performed on http://scholar-qa.uc.edu after a deployment.
 
+Repository Manager: manager@example.com
+
 ### Profile Curation
 1. Log in as self
 1. Change your profile picture
