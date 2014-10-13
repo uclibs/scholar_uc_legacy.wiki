@@ -33,8 +33,6 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. verify it works as expected
 
 ### Edit Article
-1. Set the article to Open Access
-1. Save article
 1. Edit the article
 1. Upload another file
 1. Save article
