@@ -36,4 +36,6 @@
 
 1. In the master branch, tag a new release in Git <br />ex. `git tag -a v1.4 -m 'my version 1.4'`
 
+1. Push the tag to the remote<br />`git push --tags`
+
 1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures)
