@@ -18,7 +18,7 @@
 
 1. Edit the Gemfile to point the latest version of the curate_fork gem
 
-1. Update the CHANGELOG.md with changes for this release
+1. Update the **CHANGELOG.md** with changes for this release
 
 1. On the sandbox server (Larry), pull down latest changes and test.
 
@@ -39,3 +39,7 @@
 1. Push the tag to the remote<br />`git push --tags`
 
 1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures)
+
+1. Close the resolved issues
+
+1. Delete the merged feature branches
