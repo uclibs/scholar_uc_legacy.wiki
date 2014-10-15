@@ -14,7 +14,7 @@
 
 1. Make sure Travis passes. https://travis-ci.org/uclibs/curate_uc
 
-1. Open a pull request - merge the feature branch into the sandbox branch
+1. Open a pull request - merge the feature branch into the **sandbox** branch
 
 1. Edit the Gemfile to point the latest version of the curate_fork gem
 
