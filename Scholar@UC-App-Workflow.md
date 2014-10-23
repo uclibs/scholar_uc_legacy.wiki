@@ -14,7 +14,7 @@
 
 1. Push changes to remote feature branch. <br />`git push origin feature/#issuenum-branch-name`
 
-1. Open a new pull request for your feature branch.
+1. On github.com, open a new pull request for your feature branch.
 
 1. Make sure Travis passes. https://travis-ci.org/uclibs/curate_uc
 
