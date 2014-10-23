@@ -16,7 +16,7 @@
 
 1. On github.com, open a new pull request for your feature branch.
 
-1. Make sure Travis passes. https://travis-ci.org/uclibs/curate_uc
+1. Make sure Travis passes. https://travis-ci.org/uclibs/scholar_uc
 
 1. Merge the pull request and delete the feature branch.
 
