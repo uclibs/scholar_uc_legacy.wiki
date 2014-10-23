@@ -1,6 +1,6 @@
 1. Clone the scholar_uc repo<br />`git clone git@github.com:uclibs/scholar_uc.git`<br />`cd scholar_uc`
 
-1. Run the script to update the local config files. `script/copy_config_local.sh`
+1. Run the script to update the local config files.<br />`script/copy_config_local.sh`
 
 1. Create a new feature branch based on the **develop** branch<br />`git checkout develop`<br />`git pull`<br />`git checkout -b feature/#issuenum-branch-name`
 
