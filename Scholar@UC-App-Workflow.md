@@ -42,7 +42,7 @@
 
 1. Delete the local and remote **release** branches.<br />`git branch -d release`<br />`git push origin :release`
 
-1. In the master branch, tag a new release in Git <br />`git checkout master`<br />ex. `git tag -a v1.4 -m 'my version 1.4'`
+1. In the master branch, tag a new release in Git <br />`git checkout master`<br />ex. `git tag -a v1.4.0 -m '10-01-2014'`
 
 1. Push the tag to the remote<br />`git push --tags`
 
