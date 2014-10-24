@@ -28,11 +28,17 @@
 
 1. Create a **release** branch based on the **develop** branch.<br />`git checkout -b release`
 
+1. Make any changes and commits needed.
+
+1. Push the release branch to GitHub<br />`git push origin release`
+
 1. [Deploy to QA server] (Scholar@UC-App-Deployment-Procedures)
 
 1. Run through the [test script] (Scholar@UC-Test-Script) on the QA server
 
 1. Merge the **release** branch into the **master** branch AND the **develop** branch.<br />`git checkout master`<br />`git merge release`<br />`git checkout develop`<br />`git merge release`
+
+1. Push the master and develop branches to GitHub<br />`git checkout develop`<br />`git push origin develop`<br />`git checkout master`<br />`git push origin master`
 
 1. Delete the local and remote **release** branches.<br />`git branch -d release`<br />`git push origin :release`
 
