@@ -34,7 +34,7 @@
 
 1. Merge the **release** branch into the **master** branch AND the **develop** branch.<br />`git checkout master`<br />`git merge release`<br />`git checkout develop`<br />`git merge release`
 
-1. Delete the local and remote **release** branches.
+1. Delete the local and remote **release** branches.<br />`git branch -d release`<br />`git push origin :release`
 
 1. In the master branch, tag a new release in Git <br />`git checkout master`<br />ex. `git tag -a v1.4 -m 'my version 1.4'`
 
