@@ -7,7 +7,7 @@
     1. git push origin fork-updates
   
 1. On a local machine (not sandbox)
-    1. Pull down changes to curate_uc from the "sandbox" branch `checkout sandbox; git pull origin`
+    1. Pull down changes to scholar_uc from the "sandbox" branch `checkout sandbox; git pull origin`
     1. Create and create a new local branch called "gem-updates" `git checkout -b gem-updates`
     1. Edit the Gemfile to use 'fork-updates' branch.
     1. Run bundle update (make note of updated gems) `bundle update`
