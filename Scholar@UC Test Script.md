@@ -81,7 +81,7 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Edit the work, add a file
 1. Remove Student Delegate from your account
 1. Log in as Student Delegate
-1. Verify Student Delegate does not have access to your work
+1. Verify Student Delegate does not have access to your work (BUG #56)
 
 ### Embargo
 1. Log in as self
