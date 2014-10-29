@@ -49,3 +49,5 @@
 1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures)
 
 1. Post announcement to ScholarBlog
+
+1. [Close the milestone](https://github.com/uclibs/scholar_uc/milestones)
