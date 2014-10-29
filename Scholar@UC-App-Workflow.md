@@ -4,7 +4,7 @@
 
 1. Create a new feature branch based on the **develop** branch<br />`git checkout develop`<br />`git pull`<br />`git checkout -b feature/#issuenum-branch-name`
 
-1. Run bundler. (if bundler fails with mysql errors, comment out `gem 'mysql2'` in the Gemfile and run bundler again.<br />`bundle install`
+1. Run bundler. (if bundler fails with mysql errors, comment out `gem 'mysql2'` in the Gemfile and run bundler again)<br />`bundle install`
 
 1. Install hydra-jetty if you don't already have it.<br />`rails g hydra:jetty`
 
