@@ -177,4 +177,4 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 ### Design and Layout
 1. Re-size browser window to test responsiveness 
 1. Test different browsers and platforms (Chrome, Firefox, IE, Android, iOS, etc.)
-
+1. Test the home page slider
