@@ -4,6 +4,18 @@
 
 1. Create a new feature branch based on the **develop** branch<br />`git checkout develop`<br />`git pull`<br />`git checkout -b feature/#issuenum-branch-name`
 
+1. Run bundler. (if bundler fails with mysql errors, comment out `gem 'mysql2'` in the Gemfile and run bundler again.<br />`bundle install`
+
+1. Install hydra-jetty if you don't already have it.<br />`rails g hydra:jetty`
+
+1. Start hydra-jetty.<br />`bundle exec rake jetty:start`
+
+1. Run the database migrations.<br />`bundle exec rake db:migrate`
+
+1. Start the rails server.<br />`rails server`
+
+1. Make sure the app is up and running.<br />[http://localhost:3000](http://localhost:3000)
+
 1. Make your changes.
 
 1. Commit your changes to local Git repository.
