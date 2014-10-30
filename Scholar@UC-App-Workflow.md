@@ -30,7 +30,7 @@
 
 1. Make sure Travis passes. https://travis-ci.org/uclibs/scholar_uc
 
-1. Merge the pull request and delete the feature branch.
+1. After someone else has merged the pull request, delete the feature branch.  **Do not merge your own pull requests.**
 
 1. Close the resolved issue.
 
