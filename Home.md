@@ -1,4 +1,3 @@
-Welcome to the curate_uc wiki!
 
 #### Scholar@UC Changelog
 * [Changelog for March 12, 2014] (Sandbox-Changelog-for-March-12,-2014)
