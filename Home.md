@@ -1,13 +1,3 @@
-
-#### Scholar@UC Changelog
-* [Changelog for March 12, 2014] (Sandbox-Changelog-for-March-12,-2014)
-* [Changelog for April 9, 2014] (Sandbox-Changelog-for-April-9,-2014)
-* [Changelog for May 2, 2014] (Sandbox-Changelog-for-May-2,-2014)
-* [Changelog for May 21, 2014] (Sandbox-Changelog-for-May-21,-2014)
-* [Changelog for June 25, 2014] (Sandbox-Changelog-for-June-25,-2014)
-* [Changelog for August 21, 2014] (Sandbox-Changelog-for-August-21,-2014)
-* [Changelog for September 8, 2014] (Sandbox-Changelog-for-September-8,-2014)
-
 #### Application
 * [Scholar@UC App Workflow] (Scholar@UC-App-Workflow)
 * [Scholar@UC App Deployment Procedures] (Scholar@UC-App-Deployment-Procedures)
