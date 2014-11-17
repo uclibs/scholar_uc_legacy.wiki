@@ -58,7 +58,7 @@
 
 1. Push the tag to the remote<br />`git push --tags`
 
-1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures)
+1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures) (**after change management request**)
 
 1. Post announcement to ScholarBlog
 
