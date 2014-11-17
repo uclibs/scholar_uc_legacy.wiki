@@ -24,7 +24,7 @@
 1. Review Risk Matrix : https://scholar.uc.edu/concern/generic_files/bv73c043w
 1. If a Hailstorm request is needed, allow 7 days for review before setting deployment date.
 2. Visit Hailstorm and request scan: https://uc.teamdynamix.com/TDClient/Requests/ServiceDet?ID=5368
-1. Once you have decided on a date and time for deployment, submit a Change Request Form.
+1. Once you have decided on a date and time for deployment, update [Risk Log](https://github.com/uclibs/scholar_uc/wiki/Risk-Assessment-Log) and submit a Change Request Form.
 2. Visit UCIT Change Request:  https://uc.teamdynamix.com/TDClient/Requests/ServiceDet?ID=5368
 1. Visit https://eai.uc.edu/bamboo and log in
 1. Click on the **Ruby-Curate** plan.
