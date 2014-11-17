@@ -22,7 +22,7 @@
 1. Click the **Start Deployment** button
 1. When the deployment is finished, check the log for errors.
 1. Visit https://scholar-qa.uc.edu to verify the site is up.
-1. If a Hailstorm scan has taken place, await results and determine if remediation is necessary before moving on to Production server.
+1. If a Hailstorm scan will take place, await results and determine if remediation is necessary before moving on to Production server.
 
 ### Production server
 
