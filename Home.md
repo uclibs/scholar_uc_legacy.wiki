@@ -6,6 +6,7 @@
 
 
 #### Server Environment
+* [How to Wipe All Content in Scholar and Fedora] (How-to-Wipe-All-Content-in-Scholar-and-Fedora)
 * [ClamAV Information] (ClamAV-information)
 * [Fedora Customization] (Fedora-Customization)
 * [Server maintenance and updates] (Server-Maintenance-and-Updates)
