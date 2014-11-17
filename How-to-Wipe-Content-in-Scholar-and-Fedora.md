@@ -26,14 +26,9 @@
 
 1. Set the environment for bundler:<br />`export PATH=$PATH:/srv/apps/.gem/ruby/2.1.0/bin`
 
-1. Reset the database:<br />`bundle exec rake db:reset RAILS_ENV=development`
+1. Reset and migrate the database:<br />`bundle exec rake db:reset RAILS_ENV=development`<br />`bundle exec rake db:migrate RAILS_ENV=development`
+    * Alternative in MySQL:<br />`drop database curate;`<br />`create database curate;`
 
-1. Migrate the database:<br />`bundle exec rake db:migrate RAILS_ENV=development`
+1. Clear the Solr index (replace <hostname> with the URL of the Solr server):<br />`curl http://<hostname>:8080/solr/repository/update?commit=true -H "Content-Type: text/xml" --data-binary '<delete><query>*:*</query></delete>'`
 
-Alternative in MySQL
-drop database curate;
-create database curate;
-Clear the Solr index
-curl http://<hostname>:8080/solr/repository/update?commit=true -H "Content-Type: text/xml" --data-binary '<delete><query>*:*</query></delete>'
-Restart Apache
-sudo service httpd start
+1. Restart the app:<br />`touch /srv/apps/curate_uc/tmp/restart.txt`
