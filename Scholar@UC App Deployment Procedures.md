@@ -25,7 +25,8 @@
 
 ### Production server
 
-2. Visit UCIT Change Request:  https://uc.teamdynamix.com/TDClient/Requests/ServiceDet?ID=5368
+1. Visit UCIT Change Request:  https://uc.teamdynamix.com/TDClient/Requests/ServiceDet?ID=5368
+1. Wait for request approval.  Once approval has been received, communicate date and time to stake holders.
 1. Visit https://eai.uc.edu/bamboo and log in
 1. Click on the **Ruby-Curate** plan.
 1. Select the **master** branch from the drop-down. You should see a list of the most recent builds
