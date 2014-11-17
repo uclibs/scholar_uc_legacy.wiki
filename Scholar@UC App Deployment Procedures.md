@@ -11,7 +11,7 @@
 
 ### QA server
 1. Review Risk Matrix : https://scholar.uc.edu/concern/generic_files/bv73c043w
-1. If a Hailstorm request is needed, allow 7 days for review before setting deployment date.
+1. If a Hailstorm scan against QA is needed, set date for request of Hailstorm scan to be the date of deploy to QA.
 2. Visit Hailstorm and request scan: https://uc.teamdynamix.com/TDClient/Requests/ServiceDet?ID=5368
 1. Visit https://eai.uc.edu/bamboo and log in
 1. Click on the **Ruby-Curate** plan.
@@ -22,6 +22,7 @@
 1. Click the **Start Deployment** button
 1. When the deployment is finished, check the log for errors.
 1. Visit https://scholar-qa.uc.edu to verify the site is up.
+1. If a Hailstorm scan has taken place, await results and determine if remediation is necessary before moving on to Production server.
 
 ### Production server
 
