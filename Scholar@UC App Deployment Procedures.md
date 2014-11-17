@@ -21,6 +21,7 @@
 1. Visit https://scholar-qa.uc.edu to verify the site is up.
 
 ### Production server
+1. Review Risk Matrix
 1. Visit https://eai.uc.edu/bamboo and log in
 1. Click on the **Ruby-Curate** plan.
 1. Select the **master** branch from the drop-down. You should see a list of the most recent builds
