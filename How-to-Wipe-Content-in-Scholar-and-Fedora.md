@@ -17,11 +17,19 @@
 
 1. Start Tomcat:<br />`sudo service tomcat start`
 
-### Purge the rails database
-sudo su - curate
-cd /srv/apps/curate_uc
-bundle exec rake db:reset RAILS_ENV=development
-bundle exec rake db:migrate RAILS_ENV=development
+### Purge the app's rails database
+1. Log into the appropriate web server (dev, QA, or Production)
+
+1. Switch to the curate user:<br />`sudo su - curate`
+
+1. Change to the app directory:<br />`cd /srv/apps/curate_uc`
+
+1. Set the environment for bundler:<br />`export PATH=$PATH:/srv/apps/.gem/ruby/2.1.0/bin`
+
+1. Reset the database:<br />`bundle exec rake db:reset RAILS_ENV=development`
+
+1. Migrate the database:<br />`bundle exec rake db:migrate RAILS_ENV=development`
+
 Alternative in MySQL
 drop database curate;
 create database curate;
