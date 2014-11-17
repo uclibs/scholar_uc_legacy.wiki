@@ -29,6 +29,6 @@
 1. Reset and migrate the database:<br />`bundle exec rake db:reset RAILS_ENV=development`<br />`bundle exec rake db:migrate RAILS_ENV=development`
     * Alternative in MySQL:<br />`drop database curate;`<br />`create database curate;`
 
-1. Clear the Solr index (replace <hostname> with the URL of the Solr server):<br />`curl http://<hostname>:8080/solr/repository/update?commit=true -H "Content-Type: text/xml" --data-binary '<delete><query>*:*</query></delete>'`
+1. Clear the Solr index (replace `<hostname>` with the URL of the Solr server):<br />`curl http://<hostname>:8080/solr/repository/update?commit=true -H "Content-Type: text/xml" --data-binary '<delete><query>*:*</query></delete>'`
 
 1. Restart the app:<br />`touch /srv/apps/curate_uc/tmp/restart.txt`
