@@ -10,7 +10,7 @@
 1. Visit https://scholar-dev.uc.edu to verify the site is up.
 
 ### QA server
-1. Review Risk Matrix : https://scholar.uc.edu/concern/generic_files/bv73c043w
+1. Review Risk Matrix : https://github.com/uclibs/scholar_uc/issues/203
 1. If a Hailstorm scan against QA is needed, set date for request of Hailstorm scan to be the date of deploy to QA.
 2. Visit Hailstorm and request scan: https://uc.teamdynamix.com/TDClient/Requests/ServiceDet?ID=5368
 1. Visit https://eai.uc.edu/bamboo and log in
