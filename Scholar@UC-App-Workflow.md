@@ -1,3 +1,5 @@
+**Note:** I changes have been committed to the curate_fork, be sure to merge them into the fork's master branch.
+
 1. Clone the scholar_uc repo<br />`git clone git@github.com:uclibs/scholar_uc.git`<br />`cd scholar_uc`
 
 1. Run the script to update the local config files.<br />`script/copy_config_local.sh`
