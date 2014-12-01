@@ -105,7 +105,7 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. log in as Professor Nodeposits
 1. Navigate to the work just created
 1. edit metadata
-1. replace an existing file (bug #161)
+1. replace an existing file
 1. add relationships
 1. grant a group edit rights
 1. grant a group edit rights that does not exist in the system
