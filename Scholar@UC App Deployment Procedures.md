@@ -11,8 +11,6 @@
 
 ### QA server
 1. Review Risk Matrix : https://github.com/uclibs/scholar_uc/issues/203
-1. If a Hailstorm scan against QA is needed, set date for request of Hailstorm scan to be the date of deploy to QA.
-2. Visit Hailstorm and request scan: https://uc.teamdynamix.com/TDClient/Requests/ServiceDet?ID=5368
 1. Visit https://eai.uc.edu/bamboo and log in
 1. Click on the **Ruby-Curate** plan.
 1. Select the **release** branch from the drop-down. You should see a list of the most recent builds
@@ -22,6 +20,8 @@
 1. Click the **Start Deployment** button
 1. When the deployment is finished, check the log for errors.
 1. Visit https://scholar-qa.uc.edu to verify the site is up.
+1. If a Hailstorm scan against QA is needed, set date for request of Hailstorm scan to be the date of deploy to QA.
+2. Visit Hailstorm and request scan: https://uc.teamdynamix.com/TDClient/Requests/ServiceDet?ID=5368
 1. If a Hailstorm scan will take place, await results and determine if remediation is necessary before moving on to Production server.
 
 ### Production server
