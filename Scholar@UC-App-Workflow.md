@@ -54,11 +54,11 @@
 
 1. Merge the **release** branch into the **master** branch AND the **develop** branch.<br />`git checkout master`<br />`git pull`<br />`git merge release`<br />`git checkout develop`<br />`git pull`<br />`git merge release`
 
+1. If changes were made to the curate_fork, update the Gemfile to point to the most recent commit in the curate_fork master branch.
+
 1. Push the master and develop branches to GitHub<br />`git checkout develop`<br />`git push origin develop`<br />`git checkout master`<br />`git push origin master`
 
 1. Delete the local and remote **release** branches.<br />`git branch -d release`<br />`git push origin :release`
-
-1. If changes were made to the curate_fork, update the Gemfile to point to the most recent commit in the curate_fork master branch.
 
 1. In the master branch, tag a new release in Git <br />`git checkout master`<br />ex. `git tag -a v1.4.0 -m '10-01-2014'`
 
