@@ -1,3 +1,26 @@
+# Sprint Ending 12/12
+
+CLA
+Dependencies:  4
+Impact: 4
+Priority: 4
+Users Affected:  4
+
+Total:  16 - Low
+
+SLA
+Data Type:  3
+System/Service Type:  2
+Change Type: 2
+Users Affected: 4
+
+Total 11 - Medium
+
+2 Day CM - Requires Approval / No Scan Required: Low / Medium
+Still requesting Hailstorm Scan.  
+
+Production:  12/18/14  10:30 AM
+
 # Sprint Ending 11/12
 
 Dependencies:  4
