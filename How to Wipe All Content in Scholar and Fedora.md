@@ -1,5 +1,5 @@
 ### Purge the Fedora repository
-1. Log into the appropriate database server (dev, QA, or Production)
+1. Log into the appropriate Fedora server (dev, QA, or Production)
 
 1. Stop Tomcat:<br />`sudo service tomcat stop`
 
@@ -17,7 +17,7 @@
 
 1. Start Tomcat:<br />`sudo service tomcat start`
 
-1. Clear the Solr index:<br />`curl http://localhost:8080/solr/repository/update?commit=true -H "Content-Type: text/xml" --data-binary '<delete><query>*:*</query></delete>'`
+1. Log into the Solr server and clear the Solr index:<br />`curl http://localhost:8080/solr/repository/update?commit=true -H "Content-Type: text/xml" --data-binary '<delete><query>*:*</query></delete>'`
 
 ### Purge the app's rails database
 1. Log into the appropriate web server (dev, QA, or Production)
