@@ -6,23 +6,6 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 * Professor Nodeposits = nodeposits@example.com
 * Professor Manydeposits = manydeposits@example.com
 
-### Profile Curation
-1. Log in as self
-1. Change your profile picture
-1. Add three URLs to your blog field
-1. Add 3 profile sections
-1. add content to your profile
-1. add 1 private collection and work to a profile section
-1. verify it is not viewable when logged out
-1. add 1 "your institution" work and collection to a profile section
-1. verify it is not accessible when logged out
-1. add 1 "public" work and collection to a profile section
-1. verify it is accessible when logged out
-1. Delete content from your profile
-1. Edit a profile section
-1. Add a long description to a section
-1. Remove a profile section
-
 ### Create Article
 1. Log in as self
 1. Create article
@@ -70,6 +53,23 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. delete several items from the collection
 1. delete a collection
 1. verify collection is not listed
+
+### Profile Curation
+1. Log in as self
+1. Change your profile picture
+1. Add three URLs to your blog field
+1. Add 3 profile sections
+1. add content to your profile
+1. add 1 private collection and work to a profile section
+1. verify it is not viewable when logged out
+1. add 1 "your institution" work and collection to a profile section
+1. verify it is not accessible when logged out
+1. add 1 "public" work and collection to a profile section
+1. verify it is accessible when logged out
+1. Delete content from your profile
+1. Edit a profile section
+1. Add a long description to a section
+1. Remove a profile section
 
 ### Proxy
 1. Add "Student Delegate" to your account: 
