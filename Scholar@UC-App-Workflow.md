@@ -52,6 +52,8 @@
 
 1. Complete the Risk Assessment and determine if a hailstorm scan is needed.
 
+1. Complete the Change Management Form.
+
 1. Merge the **release** branch into the **master** branch AND the **develop** branch.<br />`git checkout master`<br />`git pull`<br />`git merge release`<br />`git checkout develop`<br />`git pull`<br />`git merge release`
 
 1. If changes were made to the curate_fork, update the Gemfile to point to the most recent commit in the curate_fork master branch.
@@ -63,8 +65,6 @@
 1. In the master branch, tag a new release in Git <br />`git checkout master`<br />ex. `git tag -a v1.4.0 -m '10-01-2014'`
 
 1. Push the tag to the remote<br />`git push --tags`
-
-1. Complete the Change Management Form.
 
 1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures) (**after change management request**)
 
