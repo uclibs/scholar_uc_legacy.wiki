@@ -44,7 +44,7 @@
 	1. /fedora/data/server/bin/fedora-rebuild.sh
 		1. Resource Index
 		1. MySQL
-	1.Tomcat must be stopped.
+	1. Tomcat must be stopped.
 	If you are using jetty for fedora you will have problems with CATALINA_HOME.  There is a entry in hydra-tech about this: https://groups.google.com/forum/#!searchin/hydra-tech/let$20FEDORA_HOME$20point$20to$20the$20Fedora$20installation$20that$20was$20created$20from$20the$20installer/hydra-tech/DSEEu-EEHNQ/lziFZZpBi4QJ
 
 1.  Rake SOLR: Reindex
