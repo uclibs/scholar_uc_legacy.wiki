@@ -28,7 +28,7 @@
   	1. Copy content out of data stream.
 	  1. https://www.base64decode.org/
 	1. Replace old_namespace string with new_namespace string
-	  1.https://www.base64encode.org/
+	  1. https://www.base64encode.org/
 	1. Copy back into FOXML file
 
 1.  Delete Checksum DIGEST from FOXML files
