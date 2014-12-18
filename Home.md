@@ -7,7 +7,7 @@
 
 #### Server Environment
 * [How to Wipe All Content in Scholar and Fedora] (How-to-Wipe-All-Content-in-Scholar-and-Fedora)
-* [How to change the namespace on Fedora 3 Objects] (How-to-Wipe-All-Content-in-Scholar-and-Fedora)
+* [How to change the namespace on Fedora 3 Objects] (How-to-change-the-namespace-on-Fedora-3-objects)
 * [ClamAV Information] (ClamAV-information)
 * [Fedora Customization] (Fedora-Customization)
 * [Server maintenance and updates] (Server-Maintenance-and-Updates)
