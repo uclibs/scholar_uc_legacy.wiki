@@ -1,5 +1,5 @@
 1. Backup Fedora Repository data folders
-	Location of data:  /fedora/data/
+	1. Location of data:  /fedora/data/
 
 1. Remove Fedora Policies
 	fedora.fcfg
