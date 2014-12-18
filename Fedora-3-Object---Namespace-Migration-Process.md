@@ -2,8 +2,8 @@
 	1. Location of data:  /fedora/data/
 
 1. Remove Fedora Policies
-	fedora.fcfg
-		enforce_policies
+	1. fedora.fcfg
+		1. enforce_policies
 
 1. Export all of the FOXML files for all of the objects in the Fedora 3 repository
    	./fedora-export.sh localhost:8080 fedoraAdmin fedoraAdmin DMO info:fedora/fedora-system:FOXML-1.1 archive /tmp/fedoradump http	
