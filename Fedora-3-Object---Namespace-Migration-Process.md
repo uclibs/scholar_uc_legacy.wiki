@@ -9,27 +9,27 @@
       1. deny-all-requests -  disable XACML enforcement; DENY every request by default
 
 1. Export all of the FOXML files for all of the objects in the Fedora 3 repository
-   	./fedora-export.sh localhost:8080 fedoraAdmin fedoraAdmin DMO info:fedora/fedora-system:FOXML-1.1 archive /tmp/fedoradump http	
+      1. ./fedora-export.sh localhost:8080 fedoraAdmin fedoraAdmin DMO info:fedora/fedora-system:FOXML-1.1 archive /tmp/fedoradump http	
 1. Rename all of the files to the new namespace
-	find . -name *old_namespace* | sed -e "p;s/old_namespace/new_namespace/" | xargs -n2 mv
+      1. find . -name *old_namespace* | sed -e "p;s/old_namespace/new_namespace/" | xargs -n2 mv
 
 1. Run a Find and Replace Script on all of the FOXML files
-	Generate change.sh
-		grep -rl old_namespace * > change.sh
+	1. Generate change.sh
+		1. grep -rl old_namespace * > change.sh
 
-	Edit change.sh to include sed
-		sed -i.bak 's/old_namespace/new_namespace/g'  ^
+	1. Edit change.sh to include sed
+		1. sed -i.bak 's/old_namespace/new_namespace/g'  ^
 	
-	Execute change.sh
+	1. Execute change.sh
 
-	Remove .bak files
+	1. Remove .bak files
 	
 1.  Run a Find and Replace on all of the HEX content in the FOXML files
-  	Copy content out of data stream.
-	https://www.base64decode.org/
-	Replace old_namespace string with new_namespace string
-	https://www.base64encode.org/
-	Copy back into FOXML file
+  	1. Copy content out of data stream.
+	  1. https://www.base64decode.org/
+	1. Replace old_namespace string with new_namespace string
+	  1.https://www.base64encode.org/
+	1. Copy back into FOXML file
 
 1.  Delete Checksum DIGEST from FOXML files
 	<foxml:contentDigest TYPE="SHA-256" DIGEST="d16a3953a577d8e27c4aa94f6f98d85c3dbfe0a60652498e637708ddbfe2c01a"/>
