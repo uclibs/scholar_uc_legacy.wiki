@@ -48,7 +48,7 @@
 	If you are using jetty for fedora you will have problems with CATALINA_HOME.  There is a entry in hydra-tech about this: https://groups.google.com/forum/#!searchin/hydra-tech/let$20FEDORA_HOME$20point$20to$20the$20Fedora$20installation$20that$20was$20created$20from$20the$20installer/hydra-tech/DSEEu-EEHNQ/lziFZZpBi4QJ
 
 1.  Rake SOLR: Reindex
-	1. rake sold:reindex inside of your application
+	1. rake solr:reindex inside of your application
 
 1.  Re-pply Fedora Policies
 	1. fedora.fcfg
