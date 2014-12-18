@@ -4,7 +4,6 @@
 1. Remove Fedora Policies
 	1. fedora.fcfg
 		1.  <param name="ENFORCE-MODE" value="enforce-policies"/>
-                1.  The "ENFORCE-MODE" parameter can contain one of three values, with the following meanings:
                  1. enforce-policies - enable XACML enforcement to determine whether a request is permitted or denied
       1. permit-all-requests – disable XACML enforcement; PERMIT every request by default
       1. deny-all-requests -  disable XACML enforcement; DENY every request by default
