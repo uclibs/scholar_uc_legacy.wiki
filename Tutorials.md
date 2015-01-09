@@ -1,7 +1,10 @@
 ### Ruby on Rails
+* [Try Ruby] (http://tryruby.org)
 * [RailsBridge Intro To Rails] (http://docs.railsbridge.org/intro-to-rails/intro-to-rails)
+* [RailsGuides] (http://guides.rubyonrails.org/)
 * [Ruby on Rails Tutorial (online book)] (https://www.railstutorial.org/book)
 * [Rails for Zombies] (http://railsforzombies.org/)
+* [Codecademy] (http://www.codecademy.com/)
 
 ### Git and GitHub
 * [What is VCS? (Git-SCM) • Git Basics #1] (https://www.youtube.com/watch?v=8oRjP8yj2Wo)
