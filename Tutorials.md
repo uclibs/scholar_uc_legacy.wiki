@@ -20,6 +20,4 @@
 * [Gitflow] (http://nvie.com/posts/a-successful-git-branching-model/)
 
 ### Hydra
-[Dive into Hydra] (https://github.com/projecthydra/hydra/wiki/Dive-into-Hydra)
-
-Get scholar running
+* [Dive into Hydra] (https://github.com/projecthydra/hydra/wiki/Dive-into-Hydra)
