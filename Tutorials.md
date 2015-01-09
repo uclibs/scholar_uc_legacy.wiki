@@ -1,0 +1,32 @@
+
+### Git and GitHub
+
+[What is VCS? (Git-SCM) • Git Basics #1] (https://www.youtube.com/watch?v=8oRjP8yj2Wo)
+
+What is Git? (Git-SCM) • Git Basics #2
+https://www.youtube.com/watch?v=uhtzxPU7Bz0
+
+Get Going (Git-SCM) • Git Basics #3
+https://www.youtube.com/watch?v=wmnSyrRBKTw
+
+Quick Wins with Git (Git-SCM) • Git Basics #4
+https://www.youtube.com/watch?v=7w5Z7LmyLgI
+
+Sharing and Collaborating on Projects with GitHub
+https://www.youtube.com/watch?v=ifAEho6BmH0
+
+Checkout
+https://www.youtube.com/watch?v=HwrPhOp6-aM
+
+Commit
+https://www.youtube.com/watch?v=A-Cll9jEnnM
+
+Log
+https://www.youtube.com/watch?v=jtuHOIlfS2Q
+
+Merge
+https://www.youtube.com/watch?v=yyLiplDQtf0
+
+Diff
+https://www.youtube.com/watch?v=RXSriVcoI70
+
