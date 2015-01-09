@@ -10,4 +10,5 @@
 * [Log] (https://www.youtube.com/watch?v=jtuHOIlfS2Q)
 * [Merge] (https://www.youtube.com/watch?v=yyLiplDQtf0)
 * [Diff] (https://www.youtube.com/watch?v=RXSriVcoI70)
+* [Gitflow] (http://nvie.com/posts/a-successful-git-branching-model/)
 
