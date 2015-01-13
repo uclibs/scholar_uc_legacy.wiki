@@ -18,6 +18,7 @@
 * [Merge] (https://www.youtube.com/watch?v=yyLiplDQtf0)
 * [Diff] (https://www.youtube.com/watch?v=RXSriVcoI70)
 * [Gitflow] (http://nvie.com/posts/a-successful-git-branching-model/)
+* [Git Code School tutorial] (https://try.github.io)
 
 ### Hydra
 * [Dive into Hydra] (https://github.com/projecthydra/hydra/wiki/Dive-into-Hydra)
