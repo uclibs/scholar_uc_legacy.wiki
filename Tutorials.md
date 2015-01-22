@@ -22,3 +22,4 @@
 
 ### Hydra
 * [Dive into Hydra] (https://github.com/projecthydra/hydra/wiki/Dive-into-Hydra)
+* [Installing and Configuring Fedora 4] (https://wiki.duraspace.org/display/FF/Training+-+Administrator+Introduction)
