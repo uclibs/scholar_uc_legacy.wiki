@@ -14,7 +14,7 @@
 
 ##### Other
 * [Server log information] (Server-Log-Information)
-* [Manually deleting a broken user on production/QA/dev] (Manually-deleting-a-broken-user-on-production-QA-dev)
+* [Manually deleting a broken user on production/QA/dev] (Manually-deleting-a-broken-user-on-production,-QA,-dev)
 * [ClamAV Information] (ClamAV-information)
 * [Server maintenance and updates] (Server-Maintenance-and-Updates)
 
