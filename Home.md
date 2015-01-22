@@ -6,12 +6,15 @@
 
 
 #### Server Environment
+##### Fedora
+* [Fedora Customization] (Fedora-Customization)
 * [How to Wipe All Content in Scholar and Fedora] (How-to-Wipe-All-Content-in-Scholar-and-Fedora)
 * [How to change the namespace on Fedora 3 Objects] (How-to-change-the-namespace-on-Fedora-3-objects)
-* [Manually deleting a broken user on production/QA/dev] (Manually-deleting-a-broken-user-on-production-QA-dev)
 * [Restarting Fedora on production/QA/dev] (Restarting-Fedora-on-production,-QA,-or-dev)
+
+##### Other
+* [Manually deleting a broken user on production/QA/dev] (Manually-deleting-a-broken-user-on-production-QA-dev)
 * [ClamAV Information] (ClamAV-information)
-* [Fedora Customization] (Fedora-Customization)
 * [Server maintenance and updates] (Server-Maintenance-and-Updates)
 
 #### Swarms
