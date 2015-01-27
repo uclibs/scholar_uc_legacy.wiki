@@ -26,3 +26,4 @@
 
 ### Other
 * [Linux command line tutorial] (http://linuxcommand.org)
+* [Linux Survival] (http://linuxsurvival.com)
