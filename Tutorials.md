@@ -25,4 +25,4 @@
 * [Installing and Configuring Fedora 4] (https://wiki.duraspace.org/display/FF/Training+-+Administrator+Introduction)
 
 ### Other
-* Linux command line tutorial (http://linuxcommand.org)
+* [Linux command line tutorial] (http://linuxcommand.org)
