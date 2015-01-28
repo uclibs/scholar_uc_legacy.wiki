@@ -160,6 +160,7 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Add another group which is the same name as another group that you know exists in the system
 
 ### Search and Discovery
+1. Test next and previous page buttons in search results
 1. Verify works and collections that are open access are discoverable via search and browse while logged out
 1. Verify works and collections that are not your own "Your institution" are discoverable via search and browse while logged in.
 1. Verify works and collections that have "Your institution" access rights are NOT discoverable via search or browse while logged out.
@@ -175,6 +176,7 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. verify you can see 
 
 ### Design and Layout
+1. Check for changes in the UC (black) menu bar
 1. Re-size browser window to test responsiveness 
 1. Test different browsers and platforms (Chrome, Firefox, IE, Android, iOS, etc.)
 1. Test the home page slider
