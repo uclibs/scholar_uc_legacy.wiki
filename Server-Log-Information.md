@@ -3,19 +3,19 @@
     * Read access for curate user only
     * All logs auto-rotate weekly
     * Only most recent month is kept
-    * `/var/logs/httpd/scholar.uc.edu_access.log`
+    * `/var/log/httpd/scholar.uc.edu_access.log`
         * no tracking data
         * no useful data
-    * `/var/logs/httpd/ssl-scholar.uc.edu_access_ssl.log`
+    * `/var/log/httpd/ssl-scholar.uc.edu_access_ssl.log`
         * contains user IP addresses
         * contains logs of Apache requests
-    * `/var/logs/httpd/ssl-scholar.uc.edu_error_ssl.log`
+    * `/var/log/httpd/ssl-scholar.uc.edu_error_ssl.log`
         * contains user IP addresses
         * contains logs of failed Apache requests
-    * `/var/logs/httpd/error_log`
+    * `/var/log/httpd/error_log`
         * no tracking data
         * appears to contain Resque pool error data
-    * `/var/logs/httpd/native.log` (Shibboleth)
+    * `/var/log/httpd/native.log` (Shibboleth)
         * no tracking data
         * no useful data
 * Rails app logs
