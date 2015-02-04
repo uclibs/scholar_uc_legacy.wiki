@@ -1,6 +1,10 @@
 #### Web servers (libhydpwl1, libhydpwl2, libhydqwl1, libhydqwl2, libhyddwl2)
-* Apache logs
-    * `/var/logs/httpd` (root access only)
+* Apache logs (read access only)
+    * `/var/logs/httpd/scholar.uc.edu_access.log`
+    * `/var/logs/httpd/ssl-scholar.uc.edu_access_ssl.log`
+    * `/var/logs/httpd/ssl-scholar.uc.edu_error_ssl.log`
+    * `/var/logs/httpd/error_log`
+    * `/var/logs/httpd/native.log` (Shibboleth)
 * Rails app logs
     * `/srv/apps/curate_uc/log/production.log` (production and QA servers)
     * `/srv/apps/curate_uc/log/development.log` (dev server)
