@@ -1,5 +1,6 @@
 #### Web servers (libhydpwl1, libhydpwl2, libhydqwl1, libhydqwl2, libhyddwl2)
-* Apache logs (read access only)
+* Apache logs
+    * Read access only
     * All logs auto-rotate weekly
     * Only most recent month is kept
     * `/var/logs/httpd/scholar.uc.edu_access.log`
