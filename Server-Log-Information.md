@@ -1,9 +1,12 @@
 #### Web servers (libhydpwl1, libhydpwl2, libhydqwl1, libhydqwl2, libhyddwl2)
 * Apache logs (read access only)
+    * All logs auto-rotate weekly
+    * Only most recent month is kept
     * `/var/logs/httpd/scholar.uc.edu_access.log`
-        * No tracking data
-        * No useful data
+        * no tracking data
+        * no useful data
     * `/var/logs/httpd/ssl-scholar.uc.edu_access_ssl.log`
+
     * `/var/logs/httpd/ssl-scholar.uc.edu_error_ssl.log`
     * `/var/logs/httpd/error_log`
     * `/var/logs/httpd/native.log` (Shibboleth)
