@@ -19,6 +19,7 @@
 * [Server maintenance and updates] (Server-Maintenance-and-Updates)
 
 #### Swarms
+* [Future swarm topics](future-swarm-topics)
 * [March 12, 2014](Swarm-March-12,-2014)
 * [April 9, 2014](Swarm-April-9,-2014)
 * [May 1, 2014](May-1,-2014)
