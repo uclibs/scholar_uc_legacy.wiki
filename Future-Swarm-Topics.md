@@ -8,7 +8,7 @@
 * Blacklight (Glen and James)
 * OAI and ResourceSync (Linda and James)
 * Penn State's work with Zotero
-* Fedora export (Thomas)
+* Fedora export (Thomas) (And FedoraMigrate gem?)
 * Batch import and bags
 * ArchiveSpace/Archivematica/BitCurator
 * Hydra and Fedora 4
