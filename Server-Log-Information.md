@@ -21,10 +21,10 @@
 * Rails app logs
     * Separate logs are kept on each of the load-balanced web servers
     * A bash script (/srv/apps/curate_uc/scripts/rotate_log.sh) is used to move the log file to the /srv/apps/curate_uc-logs directory on the first of the month and during deployments.
+    * `/srv/apps/curate_uc/log/development.log` (dev server)
     * `/srv/apps/curate_uc/log/production.log` (production and QA servers)
         * no tracking data
-    * `/srv/apps/curate_uc/log/development.log` (dev server)
-        * no tracking data
+        * Contains all of the actions taken by the app.  Can be useful for tracking down bugs in the app or figuring out why the site is down or misbehaving.
 
 #### Fedora servers (libhydpfl1, libhydqfl1, libhyddal1)
 * Tomcat logs
