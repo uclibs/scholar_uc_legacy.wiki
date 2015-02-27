@@ -28,14 +28,14 @@
 
 #### Fedora servers (libhydpfl1, libhydqfl1, libhyddal1)
 * Tomcat logs
-    * `catalina.<date>.log`
-    * `localhost.<date>.log`
-    * `localhost_access_log.<date>.txt`
+    * `/usr/local/tomcat/logs/catalina.<date>.log`
+    * `/usr/local/tomcat/logs/localhost.<date>.log`
+    * `/usr/local/tomcat/logs/localhost_access_log.<date>.txt`
 * Fedora
     * `/usr/local/fedora/server/logs/fedora.log`
 
 #### Solr servers (libhydpsl1, libhydqsl1, libhyddal1)
 * Tomcat logs
-    * `catalina.<date>.log`
-    * `localhost.<date>.log`
-    * `localhost_access_log.<date>.txt`
+    * `/usr/local/tomcat/logs/catalina.<date>.log`
+    * `/usr/local/tomcat/logs/localhost.<date>.log`
+    * `/usr/local/tomcat/logs/localhost_access_log.<date>.txt`
