@@ -50,9 +50,15 @@
 
 #### Solr servers (libhydpsl1, libhydqsl1, libhyddal1)
 * Tomcat logs
+    * None of the Tomcat logs are automatically rotated.
+    * None of the Tomcat logs contain tracking data.
     * `/usr/local/tomcat/logs/catalina.<date>.log`
         * Contains logs about Tomcat itself (startup, shutdown, etc.)
         * File sizes are very small.
         * No tracking data
     * `/usr/local/tomcat/logs/localhost.<date>.log`
+        * Logs errors and other details for Fedora
+        * These files tend to stay small
     * `/usr/local/tomcat/logs/localhost_access_log.<date>.txt`
+        * Logs Solr queries
+        * This log file grows rather slowly
