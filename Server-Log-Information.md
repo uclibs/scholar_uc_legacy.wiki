@@ -23,14 +23,25 @@
     * A bash script (/srv/apps/curate_uc/scripts/rotate_log.sh) is used to move the log file to the /srv/apps/curate_uc-logs directory on the first of the month and during deployments.
     * `/srv/apps/curate_uc/log/development.log` (dev server)
     * `/srv/apps/curate_uc/log/production.log` (production and QA servers)
-        * no tracking data
         * Contains all of the actions taken by the app.  Can be useful for tracking down bugs in the app or figuring out why the site is down or misbehaving.
+        * File sizes get very large vary quickly
+        * no tracking data
+
 
 #### Fedora servers (libhydpfl1, libhydqfl1, libhyddal1)
 * Tomcat logs
+    * None of the Tomcat logs are automatically rotated.
+    * None of the Tomcat logs contain tracking data.
     * `/usr/local/tomcat/logs/catalina.<date>.log`
+        * Contains logs about Tomcat itself (startup, shutdown, etc.)
+        * File sizes are very small.
+        * No tracking data
     * `/usr/local/tomcat/logs/localhost.<date>.log`
+        * 
+        * These log files can grow very large
     * `/usr/local/tomcat/logs/localhost_access_log.<date>.txt`
+        * Logs the fetching and adding of objects to Fedora
+        * These log files grow rather slowly
 * Fedora
     * `/usr/local/fedora/server/logs/fedora.log`
 
