@@ -37,16 +37,22 @@
         * File sizes are very small.
         * No tracking data
     * `/usr/local/tomcat/logs/localhost.<date>.log`
-        * 
+        * Logs errors and other details for Fedora
         * These log files can grow very large
     * `/usr/local/tomcat/logs/localhost_access_log.<date>.txt`
         * Logs the fetching and adding of objects to Fedora
-        * These log files grow rather slowly
+        * This log file grows rather slowly
 * Fedora
     * `/usr/local/fedora/server/logs/fedora.log`
+        * Logs the fetching and adding of objects to Fedora
+        * This log file grows very slowly
+        * No tracking data
 
 #### Solr servers (libhydpsl1, libhydqsl1, libhyddal1)
 * Tomcat logs
     * `/usr/local/tomcat/logs/catalina.<date>.log`
+        * Contains logs about Tomcat itself (startup, shutdown, etc.)
+        * File sizes are very small.
+        * No tracking data
     * `/usr/local/tomcat/logs/localhost.<date>.log`
     * `/usr/local/tomcat/logs/localhost_access_log.<date>.txt`
