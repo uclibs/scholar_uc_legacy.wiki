@@ -11,7 +11,7 @@
 
 1. Set the Fedora and Tomcat environment variables:<br />`export FEDORA_HOME=/usr/local/fedora`<br />`export CATALINA_HOME=/usr/local/tomcat`
 
-1. Run the fedora-rebuild script twice (choose option #1 the first time and option #2 the second time):<br />`/usr/local/fedora/server/bin/fedora-rebuild.sh`
+1. Run the fedora-rebuild script **twice** (choose option #1 the first time and option #2 the second time):<br />`/usr/local/fedora/server/bin/fedora-rebuild.sh`
 
 1. Exit the Tomcat user:<br />`exit`
 
