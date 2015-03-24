@@ -66,8 +66,10 @@
 
 1. Push the tag to the remote<br />`git push --tags`
 
-1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures) (**after change management request**)
+1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures) (**after change request has been approved**)
 
 1. Post announcement to ScholarBlog
 
-1. [Close the milestone](https://github.com/uclibs/scholar_uc/milestones)
+1. [Close the milestone if not already done](https://github.com/uclibs/scholar_uc/milestones)
+
+1. The person that submitted the change request should provide an outcome on the change management website.
