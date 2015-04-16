@@ -19,3 +19,5 @@ metadata:
   creator: ["User 1", "User 2"]
   abstract: "Example abstract"
 ```
+
+Linking to a similar discussion/implementation in Rake, discussed here: https://groups.google.com/forum/#!topic/hydra-tech/McjynVMunfI
