@@ -3,7 +3,7 @@
 * [Scholar@UC App Deployment Procedures] (Scholar@UC-App-Deployment-Procedures)
 * [Scholar@UC Test Script] (Scholar@UC-Test-Script)
 * [Sandbox Application Updates] (Sandbox-Application-Updates)
-
+* [Creating user accounts on production] (Creating-user-accounts-on-production)
 
 #### Server Environment
 ##### Fedora
