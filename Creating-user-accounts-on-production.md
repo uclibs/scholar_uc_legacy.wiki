@@ -13,3 +13,5 @@ The following is a temporary procedure for creating user accounts on scholar.uc.
 1. Repeat steps 2-10 for libhydpwl2.private
 1. Go to https://scholar.uc.edu/users/sign_up and create the user(s).
 1. Repeat steps 2-10 for libhydpwl2.private/libhydpwl2.private and edit the Gemfile back to it's original state.
+
+Put the new user's credentials in a https://privnote.com and email them the link.
