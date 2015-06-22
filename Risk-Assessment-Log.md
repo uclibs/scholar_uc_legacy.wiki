@@ -10,11 +10,11 @@ CLA
 
 SLA
 
-*Data Type: 3
-*System/Service Type: 2
-*Change Type: 3
-*Users Affected: 4 
-*Total: 12 - Medium
+* Data Type: 3
+* System/Service Type: 2
+* Change Type: 3
+* Users Affected: 4 
+* Total: 12 - Medium
 
 # Sprint Ending 05/28/2015
 CLA
