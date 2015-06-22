@@ -6,7 +6,7 @@ CLA
 * Impact: 4
 * Priority: 4
 * Users Affected: 4 
-*Total: 16 - Low
+* Total: 16 - Low
 
 SLA
 
