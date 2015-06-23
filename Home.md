@@ -34,4 +34,4 @@
 * [App files to review and customize] (App-files-to-review-and-customize)
 * [Batch Import Ideas] (Batch-Import-Ideas)
 * [Agile Team Process] (Agile-Team-Process)
-* Shibboleth/Name migration (shibboleth-name-migration)
+* [Shibboleth/Name migration] (shibboleth-name-migration)
