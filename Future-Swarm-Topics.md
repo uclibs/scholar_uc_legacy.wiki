@@ -1,5 +1,7 @@
 ### Priority
 * IIIF servers available and incorporating into Scholar@UC (Linda and ?)
+* Discuss getting all tests to run together on the app/gem
+* Discuss converting our fork of Curate gem to a stand-alone repo
 
 ### Backlog
 * Demo and brainstorming of ArchiveSpace and DPLA APIs (Linda)
