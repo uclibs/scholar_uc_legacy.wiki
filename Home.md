@@ -12,6 +12,7 @@
 * [How to change the namespace on Fedora 3 Objects] (How-to-change-the-namespace-on-Fedora-3-objects)
 * [Restarting Fedora on production/QA/dev] (Restarting-Fedora-on-production,-QA,-or-dev)
 * [Rotating log files on production Fedora server] (Rotating-log-files-on-production-Fedora-server)
+* [Accessing the Fedora Management Tools] (Access-Fedora-Access_Tools)
 
 ##### Other
 * [Server log information] (Server-Log-Information)
