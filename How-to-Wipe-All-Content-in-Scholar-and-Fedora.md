@@ -1,5 +1,5 @@
 ### Purge the Fedora repository
-1. Log into the appropriate Fedora server (dev, QA, or Production)
+1. Log into the appropriate Fedora server (dev or QA - **DO NOT WIPE PRODUCTION**)
 
 1. Stop Tomcat:<br />`sudo service tomcat stop`
 
@@ -21,12 +21,12 @@
 
 ### Clear the Solr index
 
-1. Log into the Solr server (dev, QA, or Production)
+1. Log into the Solr server (dev or QA)
 
 1. Clear the Solr index:<br />`curl http://localhost:8080/solr/repository/update?commit=true -H "Content-Type: text/xml" --data-binary '<delete><query>*:*</query></delete>'`
 
 ### Purge the app's rails database
-1. Log into the appropriate web server (dev, QA, or Production)
+1. Log into the appropriate web server (dev or QA)
 
 1. Switch to the curate user:<br />`sudo su - curate`
 
@@ -37,4 +37,4 @@
 1. Reset and migrate the database:<br />`bundle exec rake db:reset RAILS_ENV=development` (Use `production` for QA/prodution)<br />`bundle exec rake db:migrate RAILS_ENV=development` (Use `production` for QA/prodution)
     * Alternative in MySQL:<br />`drop database curate;`<br />`create database curate;`
 
-1. Restart the app:<br />`touch /srv/apps/curate_uc/tmp/restart.txt`
+1. Restart the app (run this command on each of the load balanced servers):<br />`touch /srv/apps/curate_uc/tmp/restart.txt`
