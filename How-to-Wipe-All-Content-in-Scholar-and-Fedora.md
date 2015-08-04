@@ -7,7 +7,7 @@
 
 1. Delete content from the objectStore directory:<br />`sudo rm -rf /usr/local/fedora/data/objectStore/*`
 
-1. Wipe the Fedora MySQL database:<br />`/home/hortongn/fedora_mysql_wipe.mysql`
+1. Wipe the Fedora MySQL database:<br />`/home/hortongn/fedora_mysql_wipe.sh`
 
 1. Switch to the Tomcat user:<br />`sudo su - tomcat`
 
