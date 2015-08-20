@@ -62,7 +62,7 @@
 1. Log in as self
 1. Change your profile picture
 1. Add three URLs to your blog field
-    * Not sure how to do this - this field doesn't support multi-add
+    * Not immediately how to do this - this field should support multi-add, like other multi value fields
 1. Add 3 profile sections
 1. add content to your profile
     * Field content is lost when password is incorrect
