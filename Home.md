@@ -4,6 +4,7 @@
 * [Scholar@UC Test Script] (Scholar@UC-Test-Script)
 * [Sandbox Application Updates] (Sandbox-Application-Updates)
 * [Creating user accounts on production] (Creating-user-accounts-on-production)
+* [Deleting user accounts] (Deleting-user-accounts)
 
 #### Server Environment
 ##### Fedora
