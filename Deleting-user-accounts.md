@@ -1,4 +1,4 @@
-**Note: Deleting a user can have unintended consequences when there are delegates, groups, and other things tied to that user.
+**Note:** Deleting a user can have unintended consequences when there are delegates, groups, and other things tied to that user.
 
 1. Ssh into one of the dev/QA/production web servers.
 
