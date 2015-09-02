@@ -8,8 +8,8 @@
 
 1. Star the rails console:<br />`bundle exec rails console`
 
-1. Find the user's **user** object:<br />`User.select('first_name, last_name, repository_id').where(email: 'hortongn@ucmail.uc.edu')`
+1. Find the user's **user** object:<br />Example: `User.select('first_name, last_name, repository_id').where(email: 'hortongn@ucmail.uc.edu')`
 
-1. Look at the name returned and verify it's the correct user to delete.  The repository_id value returned in the previous step can be used as the pid to find and delete the user's **person** object:<br />`Person.where(pid: 'sufia:ns064620g').first.delete`
+1. Look at the name returned and verify it's the correct user to delete.  The repository_id value returned in the previous step can be used as the pid to find and delete the user's **person** object:<br />Example: `Person.where(pid: 'sufia:ns064620g').first.delete`
 
 1. 
