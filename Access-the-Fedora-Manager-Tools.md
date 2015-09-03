@@ -1,7 +1,7 @@
 <h1>Modifying Fedora Records</h1>
 1.  Configure browser to use secure tunnel.
 1.  Access http://SERVER/fedora/admin.
-1.  Login with http: and no port.
+1.  Login with http: and no port (80).
 
 <h1>Restoring a deleted Fedora Record</h1>
 1.  Turn off soft delete XACML policy
@@ -13,7 +13,7 @@
 <h1>Configure browser to use secure tunnel</h1>
 With changes made to the XACML policies, we can access the Fedora GUI by creating a SOCKS proxy using an ssh tunnel. Until we get a wiki page created, the details are below.
 
-ssh -D 9999 -C proxy.libraries.uc.edu
+`ssh -D 9999 -C username@proxy.libraries.uc.edu`
 
 After entering your password, the tunnel will be in place. The next step is to configure Firefox to use a SOCKS proxy:
 
