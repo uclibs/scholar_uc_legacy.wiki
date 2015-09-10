@@ -4,11 +4,20 @@
 1.  Login with http: and no port (80).
 
 <h1>Restoring a deleted Fedora Record</h1>
-1.  Turn off soft delete XACML policy
+1.  Login into Fedora server.
+1.  Navigate to /usr/local/fedora/data.
+1.  grep -r "title" . and copy work_pid.
+1.  grep -r "work_pid" . to find all of the attached files.
 1.  Configure browser to use secure tunnel.
 1.  Access http://SERVER/fedora/admin.
 1.  Login with http: and no port.
+1.  Find deleted work object by pid.
 1.  Change State from D to A.
+1.  Find deleted attached files by pid.
+2.  Export content to local environment.
+1.  Browse to object in application.  http://scholar.uc.edu/work_pid
+1.  Edit object and save to re-index in SOLR.
+1.  Re-attach files directly to work.
 
 <h1>Configure browser to use secure tunnel</h1>
 With changes made to the XACML policies, we can access the Fedora GUI by creating a SOCKS proxy using an ssh tunnel. Until we get a wiki page created, the details are below.
