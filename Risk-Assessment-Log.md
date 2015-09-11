@@ -1,3 +1,22 @@
+# Sprint Ending 09/11/2015
+CLA
+
+* Dependencies: 4
+* Impact: 4
+* Priority: 4 
+* Users Affected: 4  
+* Total: 16 - Low
+
+SLA
+
+* Data Type: 3
+* System/Service Type: 2 
+* Change Type: 3
+* Users Affected: 4 
+* Total: 12 - Medium
+
+
+
 # Sprint Ending 08/14/2015
 CLA
 
