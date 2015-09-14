@@ -72,6 +72,7 @@
 1. add 1 "your institution" work and collection to a profile section
 1. verify it is not accessible when logged out
 1. add 1 "public" work and collection to a profile section
+    * It is difficult to tell which edit and delete buttons go with which works/collections/sections
 1. verify it is accessible when logged out
 1. Delete content from your profile
     * what does this mean?
