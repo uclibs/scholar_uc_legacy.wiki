@@ -30,6 +30,7 @@
     * Works, but it's odd that this is a different UI than delegates
 1. Delete Work
     * Deleted the related work - causes an [issue](https://scholar-dev.uc.edu/works/generic_works/p5547r71t)
+    * Unable to replicate - Lukas
 
 ### Create Collection and Share
 1. log in as self
