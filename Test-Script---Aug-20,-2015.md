@@ -187,8 +187,8 @@ j. edit the item/change the access control settings back
 1. Verify that profile sections do not show up in search results
 
 ### Browse Everything
-    *Dropbox gives the following error "This app has reached its user limit. Contact the app developer and ask them to use the Dropbox API App Console to increase their app's user limit."
-    *Google drive works fine
+    * Dropbox gives the following error "This app has reached its user limit. Contact the app developer and ask them to use the Dropbox API App Console to increase their app's user limit."
+    * Google drive works fine
 1. log in
 1. create a new article
 1. fill in metadata
