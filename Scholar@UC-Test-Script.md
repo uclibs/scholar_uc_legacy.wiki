@@ -54,49 +54,39 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. delete a collection
 1. verify collection is not listed
 
-### Profile Curation
+### Profile Curation (deleted content is covered in end_to_end_spec)
 1. Log in as self
 1. Change your profile picture
 1. Add three URLs to your blog field
-1. Add 3 profile sections
-1. add content to your profile
-1. add 1 private collection and work to a profile section
-1. verify it is not viewable when logged out
-1. add 1 "your institution" work and collection to a profile section
-1. verify it is not accessible when logged out
-1. add 1 "public" work and collection to a profile section
-1. verify it is accessible when logged out
-1. Delete content from your profile
+1. Add a section to your profile
+1. Add a work to your profile section
 1. Edit a profile section
 1. Add a long description to a section
+1. Verify that the long description wraps properly
+1. Delete content from your profile section
 1. Remove a profile section
 
-### Proxy
-1. Add "Student Delegate" to your account: 
+### Proxy (Added content to test BUG #499)
+1. Add "Professor Manydeposits" as a delegate to your account: 
+1. Log in as Professor Manydeposits
+1. Add a work as Manydeposits
+1. Add "Student Delegate" as a delegate to Professor Manydeposit's account
 1. Log in as Student Delegate
-1. As Student Delegate - Add work on behalf of yourself
-1. Log in as yourself
+1. Verify you can edit Professor Manydeposits work
+1. Student Delegate should NOT be able to edit YOUR work (bug #499)
+1. As Student Delegate - Add work on behalf of Manydeposits
+1. Log in as Manydeposits
 1. Verify the work is listed under your works
-1. Verify you are listed as a contributor
+1. Verify Manydeposits is listed as a contributor
 1. Edit the work, add a file
 1. Remove Student Delegate from your account
 1. Log in as Student Delegate
-1. Verify Student Delegate does not have access to your work (BUG #56)
+1. Verify Student Delegate does not have access to Manydeposit's work (BUG #56)
+1. Verify Student Delegate does not have access to your work (BUG #499)
+1. Log in as yourself
+1. Remove Professor Manydeposits from your delegates
 
-### Embargo
-1. Log in as self
-1. create a work set for embargo release tomorrow
-1. copy the URL for the work
-1. log out. 
-1. verify you can not access the work via URL
-1. verify you can not access the work by searching for title
-1. Log in as Professor Nodeposits
-1. Verify Professor Nodeposits can not view the work
-1. leave the test and come back tomorrow
-1. Make sure you are logged out of curate
-1. verify you can navigate to the work via url
-1. verify you can navigate to the work via search
-1. verify the status of the work says "Open Access"
+### Embargo (Removed content is tested for in end_to_end_spec and embargo_mailer_spec)
 
 ### Collaborate on Private Work
 1. log in as Professor Manydeposits
@@ -140,24 +130,7 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Delete a previous file
 1. Verify changes persist
 
-### Groups
-1. Log in as self
-1. create a group
-1. add Professor Manydeposits as an editor
-1. add Student Delegate as a member
-1. log in as Professor Manydeposits
-1. verify you can edit group
-1. log in as Student Delegate
-1. Verify you can see but not edit group
-1. Log in as self
-1. Add group to edit rights of a work
-1. log in as Professor Manydeposits
-1. verify you can edit work
-1. log in as self
-1. Delete group
-1. log in as Professor Manydeposits
-1. verify you can NOT edit work
-1. Add another group which is the same name as another group that you know exists in the system
+### Groups (Removed content is tested in end_to_end_spec)
 
 ### Search and Discovery
 1. Test next and previous page buttons in search results
