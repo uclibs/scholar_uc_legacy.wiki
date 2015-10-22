@@ -5,6 +5,7 @@
 * [Mr. Neighborly's Humble Little Ruby Book] (http://www.humblelittlerubybook.com)
 * [Programming Ruby] (http://ruby-doc.com/docs/ProgrammingRuby/)
 * [Why's (Poignant) Guide to Ruby] (http://mislav.uniqpath.com/poignant-guide/)
+* Debugging: [byebug] (https://github.com/deivid-rodriguez/byebug)
 
 ### Rails
 * [RailsBridge Intro To Rails] (http://docs.railsbridge.org/intro-to-rails/intro-to-rails)
