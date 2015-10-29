@@ -1,6 +1,6 @@
 ###Scholar@UC
 
-####Run entire test suite on Curate Gem
+#####Run entire test suite on Curate Gem
 1. `cd curate_fork`
 1. `bundle exec rake jetty:start`
 1. `bundle exec rake spec` or if the test app doesn't exist yet `bundle exec rake clean generate spec`
