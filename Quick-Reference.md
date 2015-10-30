@@ -20,3 +20,8 @@
 1. `cd scholar_uc`
 1. `bundle exec rake jetty:start`
 1. `rspec path/to/spec.rb:LINE`
+
+###Miscellaneous 
+
+#####Sync a copy of your local development files to Larry
+1. `rsync -avz -e ssh --delete /path/to/files username@larry.libraries.uc.edu:~/path/to/files`
