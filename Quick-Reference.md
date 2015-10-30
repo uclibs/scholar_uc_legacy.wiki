@@ -68,6 +68,18 @@
 
 ***
 
+### Git
+
+#####Rebase your feature branch on top of develop
+1. Change to your feature branch
+1. `git stash` (if you have uncommitted changes)
+1. `git checkout develop`
+1. `git pull --rebase`
+1. `git checkout <my-feature-branch>`
+1. `git rebase develop`
+1. `git stash pop` (if you stashed changes earlier)
+
+***
 ###Miscellaneous 
 
 #####Sync a copy of your local development files to Larry
