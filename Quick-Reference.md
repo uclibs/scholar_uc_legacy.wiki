@@ -36,6 +36,21 @@
 #####Comment out an entire block of code
 * Put `=begin` above first line and `=end` below last line.
 
+#####Debugging with byebug
+* Add the byebug gem to your app: `gem 'byebug'`
+* Add `byebug` to spot you want a breakpoint in your code
+* Start rails server and watch the logging output
+* Byebug commands:
+    * help OR help <command>
+    * n - next line
+    * c - continue
+    * eval - change data
+    * finish
+    * step - run one executable unit
+    * q - quit
+    * p <var> OR display <var> - display value of a variable
+    * break <step #> - adds a breakpoint at <step #>
+
 ***
 
 ###Miscellaneous 
