@@ -49,7 +49,7 @@
 * Put `=begin` above first line and `=end` below last line.
 
 #####Wipe the rails database
-* `bundle exec rake db:reset
+* `bundle exec rake db:reset`
 
 #####Debugging with byebug
 * Add the byebug gem to your app: `gem 'byebug'`
