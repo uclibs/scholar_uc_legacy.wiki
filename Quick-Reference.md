@@ -93,4 +93,4 @@
 ###Miscellaneous 
 
 #####Sync a copy of your local development files to Larry
-1. `rsync -avz -e ssh --delete /path/to/files username@larry.libraries.uc.edu:~/path/to/files`
+* `rsync -avz -e ssh --delete /path/to/files username@larry.libraries.uc.edu:~/path/to/files`
