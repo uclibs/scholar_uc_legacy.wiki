@@ -40,7 +40,7 @@
 * Mass update a column for multiple users: `User.update_all(department: 'IT')`
 * Grep methods for a class: `User.methods.grep(/email/)`
 
-######Gems
+#####Gems
 * List installed versions of a gem: `gem list <gem name>`
 * Delete a version of an installed gem: `gem uninstall <gem name>`
 
