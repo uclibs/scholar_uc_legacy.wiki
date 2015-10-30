@@ -79,6 +79,13 @@
 1. `git rebase develop`
 1. `git stash pop` (if you stashed changes earlier)
 
+#####Squash commits
+1. Make a backup or push your branch to GitHub just in case this fails.
+1. Count the number of commits you need to squash.
+1. `git rebase -i HEAD~#` (replace # with the number of commits)
+1. When the editor opens, leave top commit as "pick" and change the others to "squash"
+1. Save and exit the editor
+
 ***
 ###Miscellaneous 
 
