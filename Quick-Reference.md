@@ -29,6 +29,9 @@
 * Find a user: `User.find_by_email('user@exmaple.com')`
 * Find a user by a column: `User.where(email: 'user@example.com')`
 * Display certain fields: `User.select('first_name,last_name,email').all`
+* Display results in yaml format: `y User.all`
+* Mass update a column for multiple users: `User.update_all(department: 'IT')`
+
 
 ***
 
