@@ -21,6 +21,9 @@
 1. `bundle exec rake jetty:start`
 1. `rspec path/to/spec.rb:LINE`
 
+#####Delete a user
+* See https://github.com/uclibs/scholar_uc/wiki/Deleting-user-accounts
+
 ***
 
 ###Hydra
