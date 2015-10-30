@@ -41,6 +41,7 @@
 * Grep methods for a class: `User.methods.grep(/email/)`
 
 #####Gems
+* Install a gem: `gem install <gem name>`
 * List installed versions of a gem: `gem list <gem name>`
 * Delete a version of an installed gem: `gem uninstall <gem name>`
 
