@@ -31,7 +31,10 @@
 * Display certain fields: `User.select('first_name,last_name,email').all`
 * Display results in yaml format: `y User.all`
 * Mass update a column for multiple users: `User.update_all(department: 'IT')`
+* Grep methods for a class: `User.methods.grep(/email/)`
 
+#####Comment out an entire block of code
+* Put `=begin` above first line and `=end` below last line.
 
 ***
 
