@@ -21,6 +21,8 @@
 1. `bundle exec rake jetty:start`
 1. `rspec path/to/spec.rb:LINE`
 
+***
+
 ###Miscellaneous 
 
 #####Sync a copy of your local development files to Larry
