@@ -26,9 +26,10 @@
 ###Ruby on Rails
 
 #####Rails Console 
-* Find a user:<br />`User.find_by_email('user@exmaple.com')`
+* Find a user: `User.find_by_email('user@exmaple.com')`
 * Find a user by a column: `User.where(email: 'user@example.com')`
 * Display certain fields: `User.select('first_name,last_name,email').all`
+
 ***
 
 ###Miscellaneous 
