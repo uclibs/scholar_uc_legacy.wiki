@@ -32,6 +32,7 @@
 * [July 2, 2014](Swarm-July-2,-2014)
 
 #### Other
+* [Quick Reference] (Quick-Reference)
 * [Tutorials] (Tutorials)
 * [App files to review and customize] (App-files-to-review-and-customize)
 * [Batch Import Ideas] (Batch-Import-Ideas)
