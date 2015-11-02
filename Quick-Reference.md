@@ -42,6 +42,11 @@
 * Display results in yaml format: `y User.all`
 * Mass update a column for multiple users: `User.update_all(department: 'IT')`
 * Grep methods for a class: `User.methods.grep(/email/)`
+* Change a user's password from console
+    1. `u=User.where(:email => 'usermail@example.com').first`
+    1. `u.password='userpassword'`
+    1. `u.password_confirmation='userpassword'`
+    1. `u.save`
 
 #####Gems
 * Install a gem: `gem install <gem name>`
