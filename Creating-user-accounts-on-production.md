@@ -1,4 +1,4 @@
-The following is a temporary procedure for creating user accounts on scholar.uc.edu.
+The following is a procedure for creating user accounts on scholar.uc.edu.
 
 1. `ssh vbbssh.ad.uc.edu`
 1. `ssh libhydpwl1.private`
