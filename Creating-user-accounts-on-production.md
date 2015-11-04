@@ -19,4 +19,4 @@ The following is a procedure for creating user accounts on scholar.uc.edu.
 1. `user.repository_id = person.pid`
 1. `user.save`
 
-Put the new user's credentials in a https://privnote.com and email them the link.
+Test the new user's login and then put the credentials in a https://privnote.com and email them the link.
