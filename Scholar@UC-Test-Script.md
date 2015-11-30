@@ -54,7 +54,7 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. delete a collection
 1. verify collection is not listed
 
-### Profile Curation (deleted content is covered in end_to_end_spec)
+### Profile Curation
 1. Log in as self
 1. Change your profile picture
 1. Add three URLs to your blog field
@@ -66,7 +66,7 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Delete content from your profile section
 1. Remove a profile section
 
-### Proxy (Added content to test BUG #499)
+### Proxy
 1. Add "Professor Manydeposits" as a delegate to your account: 
 1. Log in as Professor Manydeposits
 1. Add a work as Manydeposits
@@ -85,8 +85,6 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Verify Student Delegate does not have access to your work (BUG #499)
 1. Log in as yourself
 1. Remove Professor Manydeposits from your delegates
-
-### Embargo (Removed content is tested for in end_to_end_spec and embargo_mailer_spec)
 
 ### Collaborate on Private Work
 1. log in as Professor Manydeposits
@@ -130,8 +128,6 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Delete a previous file
 1. Verify changes persist
 
-### Groups (Removed content is tested in end_to_end_spec)
-
 ### Search and Discovery
 1. Test next and previous page buttons in search results
 1. Verify works and collections that are open access are discoverable via search and browse while logged out
@@ -140,6 +136,8 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Verify that works and collections that are not your own, but are marked as private are not discoverable via search or browse when you are logged in
 1. Verify that works and collections that are marked as private are not discoverable via search or browse when you are logged out.
 1. Verify that profile sections do not show up in search results
+1. Run a search that returns more than 1 work. Verify that selecting a facet does not cause your initial search to be lost. (Do this both logged in and logged out)
+1. Browse by Works and change the sort option to something other than relevance. Verify that the sort option is retained when you page forward or back. (Do this both logged in and logged out)
 
 ### Browse Everything
 1. log in
