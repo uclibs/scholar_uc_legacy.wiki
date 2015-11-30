@@ -79,13 +79,14 @@
 ### Git
 
 #####Rebase your feature branch on top of develop
-1. Change to your feature branch
+1. Change to your feature branch<br />`git checkout <your-feature-branch>`
 1. `git stash` (if you have uncommitted changes)
 1. `git checkout develop`
 1. `git pull --rebase`
-1. `git checkout <my-feature-branch>`
+1. `git checkout <your-feature-branch>`
 1. `git rebase develop`
 1. `git stash pop` (if you stashed changes earlier)
+1. Push your rebased branch up to GitHub (a force push is usually required for rebased branches<br />`git push -f origin <your-feature-branch>`
 
 #####Squash commits
 1. Make a backup or push your branch to GitHub just in case this fails.
