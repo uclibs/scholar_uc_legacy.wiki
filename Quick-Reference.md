@@ -78,7 +78,7 @@
 
 ### Git
 
-#####Rebase your feature branch on top of develop
+#####Rebase your feature branch on top of the develop branch
 1. Change to your feature branch<br />`git checkout <your-feature-branch>`
 1. `git stash` (if you have uncommitted changes)
 1. `git checkout develop`
