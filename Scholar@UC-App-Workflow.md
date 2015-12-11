@@ -1,4 +1,4 @@
-**Note:** If changes have been committed to the curate_fork, be sure to merge them into the fork's master branch.
+**Note:** If changes have been committed to the curate gem, be sure to merge them into the gem's master branch.
 
 1. Clone the scholar_uc repo<br />`git clone git@github.com:uclibs/scholar_uc.git`<br />`cd scholar_uc`
 
@@ -56,7 +56,7 @@
 
 1. Merge the **release** branch into the **master** branch AND the **develop** branch.<br />`git checkout master`<br />`git pull`<br />`git merge release`<br />`git checkout develop`<br />`git pull`<br />`git merge release`
 
-1. If changes were made to the curate_fork, update the Gemfile to point to the most recent commit in the curate_fork master branch.
+1. If changes were made to the curate gem, update the Gemfile to point to the most recent commit in the curate master branch.
 
 1. Push the master and develop branches to GitHub<br />`git checkout develop`<br />`git push origin develop`<br />`git checkout master`<br />`git push origin master`
 
@@ -64,7 +64,7 @@
 
 1. In the master branch, tag a new release in Git and push it to the remote<br />`git checkout master`<br />ex. `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
 
-1. Also tag the Curate gem master branch with the same version number<br />`cd ../curate_fork`<br />`git checkout master`<br />`git pull`<br />ex. `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
+1. Also tag the Curate gem master branch with the same version number<br />`cd ../curate`<br />`git checkout master`<br />`git pull`<br />ex. `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
 
 1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures) (**after change request has been approved**)
 
