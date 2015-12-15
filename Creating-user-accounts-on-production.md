@@ -13,10 +13,10 @@ The following is a procedure for creating user accounts on scholar.uc.edu.
 1. `bundle console`
 
 1. In the console, enter the variables below using the new user's information:
-    * >> `email = 'user@example.com'`
-    * >> `password = 'pass1234'`
-    * >> `first_name = 'John'`
-    * >> `last_name = 'Doe'`
+    * `email = 'user@example.com'`
+    * `password = 'pass1234'`
+    * `first_name = 'John'`
+    * `last_name = 'Doe'`
 
 1. `user = User.create user_does_not_require_profile_update: true, email: email, first_name: first_name, last_name: last_name, password: password, password_confirmation: password`
 
