@@ -13,9 +13,9 @@ The following is a procedure for creating user accounts on scholar.uc.edu.
     * >> `last_name = 'Doe'`
 1. >> `user = User.create user_does_not_require_profile_update: true, email: email, first_name: first_name, last_name: last_name, password: password, password_confirmation: password`
 1. >> `profile = Profile.new depositor: email`
-1. >> `person = Person.new depositor: email, email: email`    
-1. >> `person.save`         
 1. >> `profile.save`
+1. >> `person = Person.new depositor: email, email: email, profile: profile`    
+1. >> `person.save`         
 1. >> `user.repository_id = person.pid`
 1. >> `user.save`
 1. >> `exit` (quit the console)
