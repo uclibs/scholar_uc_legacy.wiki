@@ -22,17 +22,17 @@ The following is a procedure for creating user accounts on scholar.uc.edu.
 
 1. `profile = Profile.new depositor: email`
 
-1. `profile.apply_depositor_metadata(user.user_key)
+1. `profile.apply_depositor_metadata(user.user_key)`
 
-1. `profile.read_groups = [Hydra::AccessControls::AccessRight::PERMISSION_TEXT_VALUE_PUBLIC]
+1. `profile.read_groups = [Hydra::AccessControls::AccessRight::PERMISSION_TEXT_VALUE_PUBLIC]`
 
 1. `profile.save`
 
 1. `person = Person.new depositor: email, email: email, profile: profile`
 
-1. `person.apply_depositor_metadata(user.user_key)
+1. `person.apply_depositor_metadata(user.user_key)`
 
-1. `person.read_groups = [Hydra::AccessControls::AccessRight::PERMISSION_TEXT_VALUE_PUBLIC]    
+1. `person.read_groups = [Hydra::AccessControls::AccessRight::PERMISSION_TEXT_VALUE_PUBLIC]`    
 
 1. `person.save`         
 
