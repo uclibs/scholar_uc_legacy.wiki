@@ -96,6 +96,17 @@
 1. Save and exit the editor
 
 ***
+
+### SCP
+
+##### Getting your files from/to the servers
+
+1. If you've done this before you'll need to clear host fingerprint for 127.0.0.1 at: ~/.ssh/known_hosts
+1. First, on your local machine, run: `ssh -L 1234:SERVER_NAME:22 YOUR_ID@SECRET_SERVER_GATEWAY` (1234 could be any other unused port; SERVER_NAME is the target server; 22 is the standard port for ssh)
+1. In a new session on your local machine, run: `scp -P 1234 vanmiljf@127.0.0.1:/path/to/file /path/to/file`
+
+***
+
 ###Miscellaneous 
 
 #####Sync a copy of your local development files to Larry
