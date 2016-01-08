@@ -30,6 +30,7 @@
 
 #####solr
 * Reindex: `bundle exec rake solr:reindex` (background workers need to be running)
+* Reindex via the Rails console: `ActiveFedora::Base.reindex_everything`
 
 ***
 
