@@ -95,6 +95,7 @@
 1. `git rebase -i HEAD~#` (replace `#` with the number of commits)
 1. When the editor opens, leave top commit as "pick" and change the others to "squash"
 1. Save and exit the editor
+1. When you push your branch up to GitHub you will need to include a `-f` switch so it will do a force push (e.g. `git push -f origin my-branch`)
 
 ***
 
