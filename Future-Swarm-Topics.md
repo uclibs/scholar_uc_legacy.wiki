@@ -11,7 +11,7 @@
 * Penn State's work with Zotero
 * ArchiveSpace/Archivematica/BitCurator
 * Hydra and Fedora 4 - Linked Data Labels - [http://www.slideshare.net/JosephSchmoseph1/linked-data-labels-uris](http://www.slideshare.net/JosephSchmoseph1/linked-data-labels-uris)
-* Assess our accessibility
+* Review accessibility tools for integration with coding workflow (Glen)
 * Getting started with Jasmine and Ruby on Rails -[https://github.com/hectorcorrea/riceonrails](https://github.com/hectorcorrea/riceonrails)
 * Indexers, Presenters, and Forms -[http://jcoyne.github.io/forms_presenters_indexers/index.html](http://jcoyne.github.io/forms_presenters_indexers/index.html)
 
