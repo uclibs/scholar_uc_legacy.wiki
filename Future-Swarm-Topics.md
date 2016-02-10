@@ -1,6 +1,5 @@
 ### Priority
 
-* Discuss getting all tests to run together on the app/gem
 * Fedora 3 - Batch import and bags / export
 
 ### Backlog
@@ -14,8 +13,12 @@
 * Review accessibility tools for integration with coding workflow (Glen)
 * Getting started with Jasmine and Ruby on Rails -[https://github.com/hectorcorrea/riceonrails](https://github.com/hectorcorrea/riceonrails)
 * Indexers, Presenters, and Forms -[http://jcoyne.github.io/forms_presenters_indexers/index.html](http://jcoyne.github.io/forms_presenters_indexers/index.html)
+* Hycanith (James)
+* PLUM - Princeton Digital Ingest Workflow (James)
+* Large files in Fedora 3 and Fedora 4 (Thomas)
 
 ### Completed
 * Project management solution demos (Glen)
 * IIIF servers available and incorporating into Scholar@UC (Linda and ?)
 * Discuss converting our fork of Curate gem to a stand-alone repo
+* Discuss getting all tests to run together on the app/gem
