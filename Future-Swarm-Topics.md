@@ -1,9 +1,10 @@
 ### Priority
 
-* Security Tools - Brakeman (Glen)
-* Large files in Fedora 3 and Fedora 4 (Thomas)
-* Fedora 3/4 - Bagging all fedora content for APTrust (Nathan / Thomas / James)
-* Fedora 3/4 - Batch import 
+1. Security Tools - Brakeman (Glen)
+1. Large files in Fedora 3 and Fedora 4 (Thomas)
+1. Fedora 3/4 - Bagging all fedora content for APTrust (Nathan / Thomas / James)
+1. Fedora 3/4 - Batch import 
+1. Code reviews - See [UCSD protocols](https://github.com/ucsdlib/DeveloperGuides/blob/master/protocol/code_review.md) as a starting point (James) 
 
 ### Backlog
 * Demo and brainstorming of ArchiveSpace and DPLA APIs (Linda)
