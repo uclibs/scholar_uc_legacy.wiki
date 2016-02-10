@@ -1,8 +1,9 @@
 ### Priority
 
-* Fedora 3 - Batch import and bags / export (Thomas / Nathan)
-* Large files in Fedora 3 and Fedora 4 (Thomas)
 * Security Tools - Brakeman (Glen)
+* Large files in Fedora 3 and Fedora 4 (Thomas)
+* Fedora 3/4 - Bagging all fedora content for APTrust (Nathan / Thomas / James)
+* Fedora 3/4 - Batch import 
 
 ### Backlog
 * Demo and brainstorming of ArchiveSpace and DPLA APIs (Linda)
