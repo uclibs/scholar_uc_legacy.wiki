@@ -25,7 +25,6 @@
 
 #### Other
 * [Quick Reference] (Quick-Reference)
-* [Tutorials] (Tutorials)
 * [App files to review and customize] (App-files-to-review-and-customize)
 * [Batch Import Ideas] (Batch-Import-Ideas)
 * [Agile Team Process] (Agile-Team-Process)
