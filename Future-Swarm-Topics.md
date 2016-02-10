@@ -1,19 +1,21 @@
 ### Priority
-* IIIF servers available and incorporating into Scholar@UC (Linda and ?)
+
 * Discuss getting all tests to run together on the app/gem
-* Discuss converting our fork of Curate gem to a stand-alone repo
+* Fedora 3 - Batch import and bags / export
 
 ### Backlog
 * Demo and brainstorming of ArchiveSpace and DPLA APIs (Linda)
 * Solr (James)
-* Blacklight (Glen and James)
-* OAI and ResourceSync (Linda and James)
+* Blacklight (Glen and James) - Review Hydra Connect customization presentation.
+* OAI, SHARE, and ResourceSync (Linda and James)
 * Penn State's work with Zotero
-* Fedora export (Thomas) (And FedoraMigrate gem?)
-* Batch import and bags
 * ArchiveSpace/Archivematica/BitCurator
-* Hydra and Fedora 4
+* Hydra and Fedora 4 - Linked Data Labels - [http://www.slideshare.net/JosephSchmoseph1/linked-data-labels-uris](http://www.slideshare.net/JosephSchmoseph1/linked-data-labels-uris)
 * Assess our accessibility
+* Getting started with Jasmine and Ruby on Rails -[https://github.com/hectorcorrea/riceonrails](https://github.com/hectorcorrea/riceonrails)
+* Indexers, Presenters, and Forms -[http://jcoyne.github.io/forms_presenters_indexers/index.html](http://jcoyne.github.io/forms_presenters_indexers/index.html)
 
 ### Completed
 * Project management solution demos (Glen)
+* IIIF servers available and incorporating into Scholar@UC (Linda and ?)
+* Discuss converting our fork of Curate gem to a stand-alone repo
