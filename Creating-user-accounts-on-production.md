@@ -17,7 +17,7 @@ The following is a procedure for creating user accounts on scholar.uc.edu.
         email = 'user@example.com'
         password = 'pass1234'
         first_name = 'John'
-        last_name = 'Doe'`
+        last_name = 'Doe'
  
 1. Copy and paste the code block below into the console:
 
