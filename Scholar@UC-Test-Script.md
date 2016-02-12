@@ -43,6 +43,7 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. add at least 10 items to each collections, a mix of your own content and others
 1. log out 
 1. verify you can discover the publically accessible but not the other two
+1. verify that the items are listed alphabetically.
 1. login as Professor Nodeposits
 1. verify you can discover the publically accessible, the Your institution but not the private
 1. log in as self
