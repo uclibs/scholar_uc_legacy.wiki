@@ -89,12 +89,14 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 ### Collaborate on Private Work
 1. log in as Professor Manydeposits
 1. Create a private work with many files attached
-1. Add Professor Nodeposits as an Editor
+1. Add Professor Nodeposits as an Editor.
+1. Add self in Read only group.  
 1. log in as Professor Nodeposits
 1. Navigate to the work just created
 1. edit metadata
 1. replace an existing file
 1. add relationships
+1. Log in as self and confirm read access but no edit access to work.
 1. grant a group edit rights
 1. grant a group edit rights that does not exist in the system
 
@@ -151,3 +153,8 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Re-size browser window to test responsiveness 
 1. Test different browsers and platforms (Chrome, Firefox, IE, Android, iOS, etc.)
 1. Test the home page slider
+
+### Captcha and Help Form
+1. Click on Contact and confirm Captcha presence.
+1. Log in a self. 
+1. Click on Contact and confirm that Captcha is not present.
