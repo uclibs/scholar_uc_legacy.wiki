@@ -16,5 +16,5 @@ The clamav gem seems to have problems with ClamAV 0.98.4 on the Mac.
 #### After ClamAV and the virus definitions are installed, install the clamav gem:
 
 1. Change to your curate_uc app directory and do a `gem install clamav`
-    * If the gem install fails, try again using the command `gem install clamav -- --with-clamav-include=/usr/local/Cellar/clamav/0.98.3/ --with-clamav-lib=/usr/local/Cellar/clamav/0.98.3/lib/`
+    * If the gem install fails, try again using the command `gem install clamav -- --with-clamav-include=/usr/local/Cellar/clamav/0.98.3/include/ --with-clamav-lib=/usr/local/Cellar/clamav/0.98.3/lib/`
 1. Try running the app and see if everything works.
