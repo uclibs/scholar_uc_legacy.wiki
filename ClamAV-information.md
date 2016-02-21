@@ -3,9 +3,7 @@ The clamav gem seems to have problems with ClamAV 0.98.4 on the Mac.
 #### Use the instructions below to force homebrew to install ClamAV 0.98.3:
 
 1. `brew uninstall clamav` (this will uninstall your current clamav version if there is one)
-1. Go to homebrew repo and look at [clamav formula](https://github.com/Homebrew/homebrew/blob/master/Library/Formula/clamav.rb) history to get the sha for the desired version.
-1. `cd /usr/local` (this will put you in your homebrew directory)
-1. `git checkout a1a544c /usr/local/Library/Formula/clamav.rb` (based on the output of step #2, this will set you up to use 0.98.3)
+1. Replace the contents of /usr/local/Library/Formula/clamav.rb with the contents of [https://github.com/Homebrew/homebrew/blob/d74fffd597fabce4f3dcfa26b0ab81b41b45d727/Library/Formula/clamav.rb](https://github.com/Homebrew/homebrew/blob/d74fffd597fabce4f3dcfa26b0ab81b41b45d727/Library/Formula/clamav.rb)
 1. `brew install clamav` (brew should start to install clamav 0.98.3)
     * If you get an OpenSSL error, do a `brew install openssl` and then `brew link openssl --force`.  Then try the `brew install clamav` command again.
 1. Check your ClamAV version with `clamscan --version` (verify you have 0.98.3)
