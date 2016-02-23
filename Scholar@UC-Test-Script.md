@@ -8,11 +8,13 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 
 ### Create Article
 1. Log in as self
-1. Create article
-1. describe using every field except DOI
+1. Create article with private access controls
+1. describe using every field, and request a DOI
 1. add a pdf that is public
 1. add a word doc that is private
 1. add an image that is public
+1. verify it works as expected
+1. change article access controls to public - allow the system to change privacy on attached works
 1. verify it works as expected
 
 ### Edit Article
