@@ -5,7 +5,7 @@
 1. Fedora 3/4 - Bagging all fedora content for APTrust (Nathan / Thomas / James)
 1. Fedora 3/4 - Batch import 
 1. Code reviews - See [UCSD protocols](https://github.com/ucsdlib/DeveloperGuides/blob/master/protocol/code_review.md) as a starting point (James) 
-
+1. Sufia 7 wireframes -  See https://wiki.duraspace.org/display/hydra/UI+Wireframes   and https://wiki.duraspace.org/display/hydra/Sufia+Sprint+UI+Design (Linda)
 ### Backlog
 * Demo and brainstorming of ArchiveSpace and DPLA APIs (Linda)
 * Solr (James)
