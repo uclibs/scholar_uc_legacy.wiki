@@ -1,6 +1,5 @@
 ### Priority
 
-1. Security Tools - Brakeman (Glen)
 1. Large files in Fedora 3 and Fedora 4 (Thomas)
 1. Fedora 3/4 - Bagging all fedora content for APTrust (Nathan / Thomas / James)
 1. Fedora 3/4 - Batch import 
@@ -27,3 +26,4 @@
 * IIIF servers available and incorporating into Scholar@UC (Linda and ?)
 * Discuss converting our fork of Curate gem to a stand-alone repo
 * Discuss getting all tests to run together on the app/gem
+* Security Tools - Brakeman (Glen)
