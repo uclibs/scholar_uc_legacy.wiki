@@ -5,7 +5,7 @@ Scholar@UC_DEV : Development
 Scholar@UC_QA : Development  
 
 
-Troubleshooting
+**Troubleshooting**
 
 If a user is reporting an error message when using browse_everything with dropbox, then we have a hung session.
 
