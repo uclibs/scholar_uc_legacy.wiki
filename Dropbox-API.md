@@ -1,6 +1,6 @@
 We have three applications APIs hosted at dropbox:  https://www.dropbox.com/developers/apps
 
-Scholar@UC_PROD : In review  
+Scholar@UC : In review  
 Scholar@UC_DEV : Development  
 Scholar@UC_QA : Development  
 
