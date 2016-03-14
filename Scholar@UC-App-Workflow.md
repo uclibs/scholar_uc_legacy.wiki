@@ -54,7 +54,7 @@
 
 1. Complete the Change Management Form.
 
-1. Merge the **release** branch into the **master** branch AND the **develop** branch.<br />`git checkout master`<br />`git pull`<br />`git merge release`<br />`git checkout develop`<br />`git pull`<br />`git merge release`
+1. Merge the **release** branch into the **master** branch AND the **develop** branch.<br />`git checkout release`<br />`git pull`<br />`git checkout master`<br />`git pull`<br />`git merge release`<br />`git checkout develop`<br />`git pull`<br />`git merge release`
 
 1. If changes were made to the curate gem, update the Gemfile to point to the most recent commit in the curate master branch.
 
