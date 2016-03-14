@@ -10,7 +10,7 @@ The following is a procedure for creating user accounts on scholar.uc.edu.
 
 1. `export PATH=$PATH:/srv/apps/.gem/ruby/2.1.0/bin`
 
-1. `bundle console`
+1. `bundle exec rails console`
 
 1. Adjust the variables below and paste them into the console:
 
@@ -27,6 +27,8 @@ The following is a procedure for creating user accounts on scholar.uc.edu.
         profile.read_groups = [Hydra::AccessControls::AccessRight::PERMISSION_TEXT_VALUE_PUBLIC]
         profile.save
         person = Person.new depositor: email, email: email, profile: profile
+        person.first_name = first_name
+        person.last_name = last_name
         person.apply_depositor_metadata(user.user_key)
         person.read_groups = [Hydra::AccessControls::AccessRight::PERMISSION_TEXT_VALUE_PUBLIC]
         person.save
