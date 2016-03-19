@@ -14,6 +14,7 @@
 * [ClamAV Information] (ClamAV-information)
 * [Server maintenance and updates] (Server-Maintenance-and-Updates)
 * [Setting the RailsEnv Mode (development-production)] (Setting-the-RailsEnv-Mode-(development-production))
+* [Running Hailstorm Scans] (Running-Hailstorm-Scans)
 
 ##### Fedora
 * [Fedora Customization] (Fedora-Customization)
