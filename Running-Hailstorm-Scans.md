@@ -23,4 +23,4 @@
         user.repository_id = person.pid
         user.save
 
-1. Go to https://hailstorm.uc.edu and select 
+1. Go to https://hailstorm.uc.edu, select the "_Scholar 2015.08.17 as colemaj6 (manager)" application, and queue up sets A-M
