@@ -1,6 +1,6 @@
 1. [Wipe the QA environment of all content and users.] (How-to-Wipe-All-Content-in-Scholar-and-Fedora)
 
-1. Create the Hailstorm user by copying and pasting the following into the rails console on one of the QA web servers (the password is not used and doesn't matter):
+1. Create the Hailstorm user by copying and pasting the block of commands below into the **rails console**  on one of the QA web servers.  The entire block can be copied and pasted at the same time to the console prompt. (the password is not used and doesn't matter):
 
         email = 'jsmith20@kelev.biz'
         password = 'pass1234'
