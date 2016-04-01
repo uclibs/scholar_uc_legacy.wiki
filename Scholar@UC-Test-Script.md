@@ -73,6 +73,7 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Add "Professor Manydeposits" as a delegate to your account: 
 1. Log in as Professor Manydeposits
 1. Add a work as Manydeposits
+1. Make sure the Author field is listed as Manydeposits, Professor.
 1. Add "Student Delegate" as a delegate to Professor Manydeposit's account
 1. Log in as Student Delegate
 1. Verify you can edit Professor Manydeposits work
