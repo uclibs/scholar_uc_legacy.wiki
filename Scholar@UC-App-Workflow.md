@@ -60,8 +60,6 @@
 
 1. Push the master and develop branches to GitHub<br />`git checkout develop`<br />`git push origin develop`<br />`git checkout master`<br />`git push origin master`
 
-1. Delete the local and remote **release** branches.<br />`git branch -d release`<br />`git push origin :release`
-
 1. In the master branch, tag a new release in Git and push it to the remote<br />`git checkout master`<br />ex. `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
 
 1. Also tag the Curate gem master branch with the same version number<br />`cd ../curate`<br />`git checkout master`<br />`git pull`<br />ex. `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
@@ -69,6 +67,8 @@
 1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures) (**after change request has been approved**)
 
 1. Post announcement to ScholarBlog
+
+1. Delete the local and remote **release** branches.<br />`git branch -d release`<br />`git push origin :release`
 
 1. [Close the milestone if not already done](https://github.com/uclibs/scholar_uc/milestones)
 
