@@ -30,6 +30,7 @@
 * [Batch Import Ideas] (Batch-Import-Ideas)
 * [Agile Team Process] (Agile-Team-Process)
 * [Shibboleth/Name migration] (shibboleth-name-migration)
+* [Sufia 7 Developer Notes] (sufia-7-Developer-Notes)
 
 #### APIs
 * [Dropbox API](https://github.com/uclibs/scholar_uc/wiki/Dropbox-API) 
