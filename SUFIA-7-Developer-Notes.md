@@ -2,7 +2,7 @@
 
 ---
 
-/tmp/minter-state file - deleting it whenever you are switching from Sufia development to Curate (app or gem) development.
+`/tmp/minter-state` file - deleting it whenever you are switching from Sufia development to Curate (app or gem) development. It doesn't look like it's a yaml file anymore, and the libraries in Curate are expecting it to be.
 
 ---
 
