@@ -28,7 +28,7 @@ bundle install
 -load "#{af_noid.gem_dir}/lib/tasks/noid_tasks.rake"
 +load "PATH_TO_GEM/lib/tasks/noid_tasks.rake"
 
-rake enginecate:generate
+rake engine_cart:generate
 
 cd .internal_test_app
 
