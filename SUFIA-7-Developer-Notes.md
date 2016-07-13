@@ -6,15 +6,6 @@
 
 ---
 
-After an error while running the engine_cart generate, I had to edit `/tasks/noid.rake` thusly to get it to work (replace the gem path accordingly):
-
-```diff
--load "#{af_noid.gem_dir}/lib/tasks/noid_tasks.rake"
-+load "/Users/vanmiljf/.rvm/gems/ruby-2.3.1@sufia-dev/gems/active_fedora-noid-1.1.1/lib/tasks/noid_tasks.rake"
-```
-
----
-
 Getting specs running for Sufia 7
 
 ```
@@ -32,8 +23,10 @@ gem install rails -v 4.2.6
 
 bundle install
 
-edit tasks/noid.rake (edit file to use the path to noid_tasks.rake on your machine)
-- load "/home/vagrant/.rvm/gems/ruby-2.3.1/gems/active_fedora-noid-2.0.0.beta1/lib/tasks/noid_tasks.rake"
+# edit tasks/noid.rake (edit file to use the path to noid_tasks.rake on your machine) - to get gem path, use:
+# bundle show active_fedora-noid
+-load "#{af_noid.gem_dir}/lib/tasks/noid_tasks.rake"
++load "PATH_TO_GEM/lib/tasks/noid_tasks.rake"
 
 rake enginecate:generate
 
