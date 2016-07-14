@@ -30,15 +30,24 @@ bundle install
 
 rake engine_cart:generate
 
-cd .internal_test_app
+# the wrappers for solr and fedora as well as redis need to be run in separate terminals. Open three additional windows.
+
+#start redis in any terminal, working directory doesn't matter
+redis-server
+
+cd .internal_test_app # in a new terminal
 
 solr_wrapper -d solr/config/ --collection_name hydra-test -p 8985
 
-cd ../..
+#navigate to sufia's parent directory (i.e. workspace/) in a new terminal and run:
 
 fcrepo_wrapper -p 8986
 
+#in your final terminal change to sufia's directory
+
 cd sufia
+
+#run specs
 
 rake spec
 ```
