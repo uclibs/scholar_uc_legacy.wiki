@@ -14,6 +14,7 @@ Getting specs running for Sufia 7
 * Rails Apps location : /opt/rails-apps
 * Create webapp user 
 * install phantomjs: https://smallbigcrazyblog.blogspot.com/
+   * change 1.97 -> 2.1.1
 * install RVM:
 * install GIT:
 * install nodejs: 
