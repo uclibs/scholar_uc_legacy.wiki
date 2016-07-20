@@ -15,7 +15,10 @@ Getting specs running for Sufia 7
 * Rails Apps location : /opt/rails-apps
 * Create webapp user 
 * install FITS:
-* install ImageMagick:
+   * http://projects.iq.harvard.edu/fits/downloads (0.8.5)
+   * fits.sh as executable: chmod a+x fits.sh
+   * Adding the full fits.sh path to your PATH (e.g., in your .bash_profile)
+* install ImageMagick: yum install ImageMagick
 * install phantomjs: https://smallbigcrazyblog.blogspot.com/
    * change 1.9.7 -> 2.1.1
 * install RVM:
@@ -58,11 +61,13 @@ Getting specs running for Sufia 7
 
 1. Start Solr in a new terminal
     1. `cd .internal_test_app` 
-    1. `solr_wrapper -d solr/config/ --collection_name hydra-test -p 8985`
+    1. test : `solr_wrapper -d solr/config/ --collection_name hydra-test -p 8985 &`
+    1. development : `solr_wrapper -d solr/config/ --collection_name hydra-development -p 8983 &`
 
 1. Start Fedora in a new window
     1. navigate to sufia's parent directory 
-    1. `fcrepo_wrapper -p 8986`
+    1. test : `fcrepo_wrapper -p 8986 &`
+    1. development : `fcrepo_wrapper -p 8984 &`
 
 1. `cd sufia`
 
