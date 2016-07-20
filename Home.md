@@ -1,6 +1,7 @@
 #### Scholar 2.X
-    *Fedora
-      [Access Fedora Management Tools](https://github.com/uclibs/scholar_uc/blob/develop/docs/Access-the-Fedora-Manager-Tools.md)
+    * Fedora
+       * [Access Fedora Management Tools](https://github.com/uclibs/scholar_uc/blob/develop/docs/Access-the-Fedora-Manager-Tools.md)
+    
 
 
 #### Application
