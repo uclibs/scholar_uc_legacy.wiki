@@ -4,13 +4,33 @@
 
 `/tmp/minter-state` file - deleting it whenever you are switching from Sufia development to Curate (app or gem) development. It doesn't look like it's a yaml file anymore, and the libraries in Curate are expecting it to be.
 
+Curate:  Ruby 2.1.6 - Rails 4.0.13
+Sufia7:  Ruby 2.3.0 - Rails 4.2.6  - Redhat 6.7 - Solr 6.1 - Fedora 4.5.1
+
 ---
 
 ### Prerequisites
 Getting specs running for Sufia 7
+* Rails Apps location : /opt/rails-apps
+* Create webapp user 
 * install phantomjs: http://phantomjs.org
+* install RVM:
+* install GIT:
+* install nodejs: 
+** curl --silent --location https://rpm.nodesource.com/setup | bash -
+** sudo yum install nodejs
+* install redis:
+** rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
+** yum install redis
+* install java8: 
+** sudo yum install java-1.8.0-openjdk-devel
+** /usr/sbin/alternatives --config java
+** sudo /usr/sbin/alternatives --config javac
+
+
 
 ### Install Sufia 7 and Run Tests
+1.  sudo su - webapp
 1. `git clone git@github.com:projecthydra/sufia.git`
 
 1. `cd sufia`
@@ -23,13 +43,14 @@ Getting specs running for Sufia 7
 
 1. `bundle install`
 
-1. edit tasks/noid.rake (edit file to use the path to noid_tasks.rake on your machine) 
+1. (local) edit tasks/noid.rake (edit file to use the path to noid_tasks.rake on your machine) 
     * to get gem path, use: `bundle show active_fedora-noid`
     * +load "PATH_TO_GEM/lib/tasks/noid_tasks.rake"
 
 1. `rake engine_cart:generate`
 
-1. start redis in a new window, working directory doesn't matter: `redis-server`
+1. start redis in a new window, working directory doesn't matter: `redis-server`  
+    1. sudo service redis start
 
 1. Start Solr in a new terminal
     1. `cd .internal_test_app` 
