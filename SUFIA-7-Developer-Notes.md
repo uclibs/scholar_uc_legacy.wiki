@@ -6,50 +6,39 @@
 
 ---
 
+### Prerequisites
 Getting specs running for Sufia 7
+* install phantomjs: http://phantomjs.org
 
-```
-(install phantomjs first)
+### Install Sufia 7 and Run Tests
+1. `git clone git@github.com:projecthydra/sufia.git`
 
-git clone git@github.com:projecthydra/sufia.git
+1. `cd sufia`
 
-cd sufia
+1. `git checkout master`
 
-git checkout tags/v7.0.0.beta4
+1. `rvm use 2.3.1`
 
-rvm use 2.3.1
+1. `gem install rails -v 4.2.6`
 
-gem install rails -v 4.2.6
+1. `bundle install`
 
-bundle install
+1. edit tasks/noid.rake (edit file to use the path to noid_tasks.rake on your machine) 
+    * to get gem path, use: `bundle show active_fedora-noid`
+    * +load "PATH_TO_GEM/lib/tasks/noid_tasks.rake"
 
-# edit tasks/noid.rake (edit file to use the path to noid_tasks.rake on your machine) - to get gem path, use:
-# bundle show active_fedora-noid
--load "#{af_noid.gem_dir}/lib/tasks/noid_tasks.rake"
-+load "PATH_TO_GEM/lib/tasks/noid_tasks.rake"
+1. `rake engine_cart:generate`
 
-rake engine_cart:generate
+1. start redis in a new window, working directory doesn't matter: `redis-server`
 
-# the wrappers for solr and fedora as well as redis need to be run in separate terminals. Open three additional windows.
+1. Start Solr in a new terminal
+    1. `cd .internal_test_app` 
+    1. `solr_wrapper -d solr/config/ --collection_name hydra-test -p 8985`
 
-#start redis in any terminal, working directory doesn't matter
-redis-server
+1. Start Fedora in a new window
+    1. navigate to sufia's parent directory 
+    1. `fcrepo_wrapper -p 8986`
 
-cd .internal_test_app # in a new terminal
+1. `cd sufia`
 
-solr_wrapper -d solr/config/ --collection_name hydra-test -p 8985
-
-#navigate to sufia's parent directory (i.e. workspace/) in a new terminal and run:
-
-fcrepo_wrapper -p 8986
-
-#in your final terminal change to sufia's directory
-
-cd sufia
-
-#run specs
-
-rake spec
-```
-
----
+1. `rake spec`
