@@ -14,6 +14,8 @@ Getting specs running for Sufia 7
 * Reference : https://github.com/projecthydra/sufia/blob/master/.travis.yml
 * Rails Apps location : /opt/rails-apps
 * Create webapp user 
+* install FITS:
+* install ImageMagick:
 * install phantomjs: https://smallbigcrazyblog.blogspot.com/
    * change 1.9.7 -> 2.1.1
 * install RVM:
