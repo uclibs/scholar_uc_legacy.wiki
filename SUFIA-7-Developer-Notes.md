@@ -27,8 +27,11 @@ Getting specs running for Sufia 7
    * curl --silent --location https://rpm.nodesource.com/setup | bash -
    * sudo yum install nodejs
 * install redis:
-   * rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
-   * yum install redis
+   * wget http://download.redis.io/releases/redis-2.8.3.tar.gz
+   * tar xzvf redis-2.8.3.tar.gz
+   * cd redis-2.8.3
+   * make
+   * sudo make install
 * install java8: 
    * sudo yum install java-1.8.0-openjdk-devel
    * /usr/sbin/alternatives --config java
