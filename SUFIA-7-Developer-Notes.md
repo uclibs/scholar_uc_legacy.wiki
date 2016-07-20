@@ -11,6 +11,7 @@
 
 ### Prerequisites
 Getting specs running for Sufia 7
+* Reference : https://github.com/projecthydra/sufia/blob/master/.travis.yml
 * Rails Apps location : /opt/rails-apps
 * Create webapp user 
 * install phantomjs: https://smallbigcrazyblog.blogspot.com/
