@@ -8,9 +8,9 @@ _(all links update to point to docs folder on Scholar)_
 
 #### Application
 * [Scholar@UC App Workflow] (../blob/develop/docs/Scholar%40UC-App-Workflow.md)
-* [Scholar@UC App Deployment Procedures] (Scholar@UC-App-Deployment-Procedures)
-* [Scholar@UC Test Script] (Scholar@UC-Test-Script)
-* [Sandbox Application Updates] (Sandbox-Application-Updates)
+* [Scholar@UC App Deployment Procedures] (../blob/develop/docsScholar@UC-App-Deployment-Procedures.md)
+* [Scholar@UC Test Script] (../blob/develop/docsScholar@UC-Test-Script)
+* [Sandbox Application Updates] (../blob/develop/docsSandbox-Application-Updates)
 
 #### Accounts
 * [Creating user accounts on production] (Creating-user-accounts-on-production)
