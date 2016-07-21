@@ -1,4 +1,10 @@
 #### Scholar 2.X
+
+#### Scholar 3.X
+
+* [Sufia 7 Developer Notes] (sufia-7-Developer-Notes)
+
+#### Scholar 2.X
 * Fedora
    * [Access Fedora Management Tools](https://github.com/uclibs/scholar_uc/blob/develop/docs/Access-the-Fedora-Manager-Tools.md)
       
@@ -33,6 +39,4 @@
 * [Agile Team Process] (Agile-Team-Process)
 * [Shibboleth/Name migration] (shibboleth-name-migration)
 
-#### Scholar 3.X
 
-* [Sufia 7 Developer Notes] (sufia-7-Developer-Notes)
