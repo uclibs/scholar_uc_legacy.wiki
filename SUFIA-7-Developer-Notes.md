@@ -5,7 +5,7 @@
 `/tmp/minter-state` file - deleting it whenever you are switching from Sufia development to Curate (app or gem) development. It doesn't look like it's a yaml file anymore, and the libraries in Curate are expecting it to be.
 
 * Curate:  Ruby 2.1.6 - Rails 4.0.13
-* Sufia7:  Ruby 2.3.0 - Rails 4.2.6  - Redhat 6.7 - Solr 6.1 - Fedora 4.5.1
+* Sufia7:  Ruby 2.2.0 - Rails 4.2.6  - Redhat 6.7 - Solr 6.1 - Fedora 4.5.1
 
 ---
 
@@ -47,7 +47,7 @@ Getting specs running for Sufia 7
 
 1. `git checkout master`
 
-1. `rvm use 2.3.1`
+1. `rvm use 2.2`
 
 1. `gem install rails -v 4.2.6`
 
