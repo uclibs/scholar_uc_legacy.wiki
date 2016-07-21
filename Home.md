@@ -1,17 +1,9 @@
-#### Scholar 3.X
+## Scholar 3.X
 
 * [Sufia 7 Developer Notes] (sufia-7-Developer-Notes)
 
-#### Scholar 2.X 
+##Scholar 2.X 
 _(all links update to point to docs folder on Scholar)_
-
-* Application
-
-***Fedora
-   * [Access Fedora Management Tools](https://github.com/uclibs/scholar_uc/blob/develop/docs/Access-the-Fedora-Manager-Tools.md)
-      
-    
-
 
 #### Application
 * [Scholar@UC App Workflow] (Scholar@UC-App-Workflow)
@@ -29,6 +21,7 @@ _(all links update to point to docs folder on Scholar)_
 * [Running Hailstorm Scans] (Running-Hailstorm-Scans)
 
 ##### Fedora
+* [Access Fedora Management Tools](https://github.com/uclibs/scholar_uc/blob/develop/docs/Access-the-Fedora-Manager-Tools.md)
 * [Fedora Customization] (Fedora-Customization)
 * [How to Wipe All Content in Scholar and Fedora] (How-to-Wipe-All-Content-in-Scholar-and-Fedora)
 * [Restarting Fedora on production/QA/dev] (Restarting-Fedora-on-production,-QA,-or-dev)
