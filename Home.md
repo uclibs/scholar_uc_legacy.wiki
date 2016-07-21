@@ -1,5 +1,3 @@
-#### Scholar 2.X
-
 #### Scholar 3.X
 
 * [Sufia 7 Developer Notes] (sufia-7-Developer-Notes)
