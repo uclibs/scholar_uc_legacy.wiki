@@ -4,31 +4,30 @@
 ***
 
 ##Scholar 2.X 
-_(all links update to point to docs folder on Scholar)_
 
-#### Application
+### Application
 * [Scholar@UC App Workflow] (../blob/develop/docs/Scholar%40UC-App-Workflow.md)
 * [Scholar@UC App Deployment Procedures] (../blob/develop/docs/Scholar@UC-App-Deployment-Procedures.md)
 * [Scholar@UC Test Script] (../blob/develop/docs/Scholar@UC-Test-Script.md)
 * [Sandbox Application Updates] (../blob/develop/docs/Sandbox-Application-Updates.md)
 
-#### Accounts
+### Accounts
 * [Creating user accounts on production] (../blob/develop/docs/Creating-user-accounts-on-production.md)
 * [Deleting user accounts] (../blob/develop/docs/Deleting-user-accounts.md)
 
-#### Server Environment
+### Server Environment
 * [Server log information] (../blob/develop/docs/Server-Log-Information.md)
 * [Server maintenance and updates] (../blob/develop/docs/Server-Maintenance-and-Updates.md)
 * [Running Hailstorm Scans] (../blob/develop/docs/Running-Hailstorm-Scans.md)
 
-##### Fedora
+#### Fedora
 * [Access Fedora Management Tools](../blob/develop/docs/Access-the-Fedora-Manager-Tools.md)
 * [Fedora Customization] (../blob/develop/docs/Fedora-Customization.md)
 * [How to Wipe All Content in Scholar and Fedora] (../blob/develop/docs/How-to-Wipe-All-Content-in-Scholar-and-Fedora.md)
 * [Restarting Fedora on production/QA/dev] (../blob/develop/docs/Restarting-Fedora-on-production,-QA,-or-dev.md)
 * [Accessing the Fedora Management Tools] (../blob/develop/docs/Access-the-Fedora-Manager-Tools.md)
 
-#### Other
+### Other
 * [Quick Reference] (../blob/develop/docs/Quick-Reference.md)
 * [App files to review and customize] (../blob/develop/docs/App-files-to-review-and-customize.md)
 * [Batch Import Ideas] (../blob/develop/docs/Batch-Import-Ideas.md)
