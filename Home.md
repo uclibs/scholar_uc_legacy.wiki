@@ -1,12 +1,11 @@
 ## Scholar 3.X
-
 * [Sufia 7 Developer Notes] (sufia-7-Developer-Notes)
-
+---
 ##Scholar 2.X 
 _(all links update to point to docs folder on Scholar)_
 
 #### Application
-* [Scholar@UC App Workflow] (Scholar@UC-App-Workflow)
+* [Scholar@UC App Workflow] (https://github.com/uclibs/scholar_uc/blob/develop/docs/Scholar%40UC-App-Workflow.md)
 * [Scholar@UC App Deployment Procedures] (Scholar@UC-App-Deployment-Procedures)
 * [Scholar@UC Test Script] (Scholar@UC-Test-Script)
 * [Sandbox Application Updates] (Sandbox-Application-Updates)
