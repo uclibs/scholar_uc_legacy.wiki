@@ -20,7 +20,7 @@
 * [Server maintenance and updates] (../blob/develop/docs/Server-Maintenance-and-Updates.md)
 * [Running Hailstorm Scans] (../blob/develop/docs/Running-Hailstorm-Scans.md)
 
-#### Fedora
+### Fedora
 * [Access Fedora Management Tools](../blob/develop/docs/Access-the-Fedora-Manager-Tools.md)
 * [Fedora Customization] (../blob/develop/docs/Fedora-Customization.md)
 * [How to Wipe All Content in Scholar and Fedora] (../blob/develop/docs/How-to-Wipe-All-Content-in-Scholar-and-Fedora.md)
