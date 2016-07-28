@@ -11,35 +11,40 @@
 
 ### Prerequisites
 Getting specs running for Sufia 7
-* Reference : https://github.com/projecthydra/sufia/blob/master/.travis.yml
-* Rails Apps location : /opt/rails-apps
-* Create webapp user 
-* install FITS:
-   * http://projects.iq.harvard.edu/fits/downloads (0.8.5)
-   * fits.sh as executable: chmod a+x fits.sh
-   * Adding the full fits.sh path to your PATH (e.g., in your .bash_profile)
-* install ImageMagick: yum install ImageMagick
-* install phantomjs: https://smallbigcrazyblog.blogspot.com/
-   * change 1.9.7 -> 2.1.1
-* install RVM:
-* install GIT:
+* Create webapp user and switch to it
+    * `sudo su - webapp`
+* Install FITS:
+    1. http://projects.iq.harvard.edu/fits/downloads (0.8.5)
+    1. Extract to webapp user's home directory 
+    1. Make fits.sh executable: `chmod a+x fits.sh`
+    1. Add fits.sh to the webapp user's path (put in .bash_profile)
+* Install ImageMagick: `sudo yum install ImageMagick`
+* Install phantomjs (2.1.1):
+    1. Download https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-2.1.1-linux-x86_64.tar.bz2
+    1. `tar -xvf phantomjs-2.1.1-linux-x86_64.tar.bz2`
+    1. `cd phantomjs-2.1.1-linux-x86_64`
+    1. `sudo cp phantomjs /usr/bin`
+    1. Test with `phantomjs -v`
+* install RVM
+* install GIT
 * install nodejs: 
-   * curl --silent --location https://rpm.nodesource.com/setup | bash -
-   * sudo yum install nodejs
+   1. curl --silent --location https://rpm.nodesource.com/setup | bash -
+   1. `sudo yum install nodejs`
 * install redis:
-   * wget http://download.redis.io/releases/redis-2.8.3.tar.gz
-   * tar xzvf redis-2.8.3.tar.gz
-   * cd redis-2.8.3
-   * make
-   * sudo make install
-* install java8: 
-   * sudo yum install java-1.8.0-openjdk-devel
-   * /usr/sbin/alternatives --config java
-   * sudo /usr/sbin/alternatives --config javac
+   1. Download http://download.redis.io/releases/redis-2.8.3.tar.gz
+   1. `tar xzvf redis-2.8.3.tar.gz`
+   1. cd redis-2.8.3`
+   1. `make`
+   1. `sudo make install`
+   1. Start redis with `sudo /usr/local/bin/redis-server --daemonize yes`
+* install Java 8: 
+   * `sudo yum install java-1.8.0-openjdk-devel`
+   * `sudo /usr/sbin/alternatives --config java`
+   * `sudo /usr/sbin/alternatives --config javac`
 
+### Install Sufia 7 and Run Tests on Curly
+* Rails Apps location : /opt/rails-apps
 
-
-### Install Sufia 7 and Run Tests
 1.  sudo su - webapp
 1. `git clone git@github.com:projecthydra/sufia.git`
 
