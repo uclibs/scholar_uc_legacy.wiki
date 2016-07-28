@@ -33,7 +33,7 @@ Getting specs running for Sufia 7
 * install redis:
    1. Download http://download.redis.io/releases/redis-2.8.3.tar.gz
    1. `tar xzvf redis-2.8.3.tar.gz`
-   1. cd redis-2.8.3`
+   1. `cd redis-2.8.3`
    1. `make`
    1. `sudo make install`
    1. Start redis with `sudo /usr/local/bin/redis-server --daemonize yes`
@@ -45,7 +45,7 @@ Getting specs running for Sufia 7
 ### Install Sufia 7 and Run Tests on Curly
 * Rails Apps location : /opt/rails-apps
 
-1.  sudo su - webapp
+1. `sudo su - webapp`
 1. `git clone git@github.com:projecthydra/sufia.git`
 
 1. `cd sufia`
