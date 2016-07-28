@@ -67,7 +67,7 @@ Getting specs running for Sufia 7
 1. Start Solr in a new terminal
     * `solr_wrapper -d solr/config/ --collection_name hydra-test -p 8985 &`
 
-1. Start Fedora in a new window
+1. Start Fedora in a new terminal
     * test : `fcrepo_wrapper -no-jms -p 8986 &`
 
 1. `bundle exec rake spec`
