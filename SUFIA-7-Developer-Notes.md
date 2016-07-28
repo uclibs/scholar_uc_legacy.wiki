@@ -44,8 +44,10 @@ Getting specs running for Sufia 7
 
 ### Install Sufia 7 and Run Tests on Curly
 * Rails Apps location : /opt/rails-apps
-
 1. `sudo su - webapp`
+
+1. `cd /opt/rails-apps`
+
 1. `git clone git@github.com:projecthydra/sufia.git`
 
 1. `cd sufia`
@@ -54,29 +56,18 @@ Getting specs running for Sufia 7
 
 1. `rvm use 2.2`
 
-1. `gem install rails -v 4.2.6`
+1. `gem install bundler -v 1.7.9`
 
 1. `bundle install`
 
-1. (local) edit tasks/noid.rake (edit file to use the path to noid_tasks.rake on your machine) 
-    * to get gem path, use: `bundle show active_fedora-noid`
-    * +load "PATH_TO_GEM/lib/tasks/noid_tasks.rake"
+1. `bundle exec rake engine_cart:generate`
 
-1. `rake engine_cart:generate`
-
-1. start redis in a new window, working directory doesn't matter: `redis-server`  
-    1. sudo service redis start
+1. Make sure redis is started (see above)
 
 1. Start Solr in a new terminal
-    1. `cd .internal_test_app` 
-    1. test : `solr_wrapper -d solr/config/ --collection_name hydra-test -p 8985 &`
-    1. development : `solr_wrapper -d solr/config/ --collection_name hydra-development -p 8983 &`
+    * `solr_wrapper -d solr/config/ --collection_name hydra-test -p 8985 &`
 
 1. Start Fedora in a new window
-    1. navigate to sufia's parent directory 
-    1. test : `fcrepo_wrapper -p 8986 &`
-    1. development : `fcrepo_wrapper -p 8984 &`
+    * test : `fcrepo_wrapper -p 8986 &`
 
-1. `cd sufia`
-
-1. `rake spec`
+1. `bundle exec rake spec`
