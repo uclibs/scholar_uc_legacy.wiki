@@ -7,8 +7,8 @@
 
 ### Application
 * [Scholar@UC App Workflow] (../blob/develop/docs/Scholar%40UC-App-Workflow.md)
-* [Scholar@UC App Deployment Procedures] (../blob/develop/docs/Scholar@UC-App-Deployment-Procedures.md)
-* [Scholar@UC Test Script] (../blob/develop/docs/Scholar@UC-Test-Script.md)
+* [Scholar@UC App Deployment Procedures] (../blob/develop/docs/Scholar@%40C-App-Deployment-Procedures.md)
+* [Scholar@UC Test Script] (../blob/develop/docs/Scholar@%40UC-Test-Script.md)
 * [Sandbox Application Updates] (../blob/develop/docs/Sandbox-Application-Updates.md)
 
 ### Accounts
