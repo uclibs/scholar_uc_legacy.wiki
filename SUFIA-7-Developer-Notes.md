@@ -54,7 +54,7 @@ Getting specs running for Sufia 7
 
 1. `git checkout master`
 
-1. `rvm use 2.2`
+1. `rvm use 2.2.0`
 
 1. `gem install bundler -v 1.7.9`
 
