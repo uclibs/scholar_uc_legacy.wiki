@@ -48,7 +48,7 @@ Getting specs running for Sufia 7
 
 1. `cd /opt/rails-apps`
 
-1. `git clone git@github.com:projecthydra/sufia.git`
+1. `git clone https://github.com/projecthydra/sufia.git`
 
 1. `cd sufia`
 
