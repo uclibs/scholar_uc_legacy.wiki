@@ -9,7 +9,7 @@
 * [Scholar@UC App Workflow] (../blob/develop/docs/Scholar%40UC-App-Workflow.md)
 * [Scholar@UC App Deployment Procedures] (../blob/develop/docs/Scholar%40UC App Deployment Procedures.md)
 * [Scholar@UC Test Script] (../blob/develop/docs/Scholar%40UC-Test-Script.md)
-* [Sandbox Application Updates] (../blob/develop/docs/Sandbox-Application-Updates.md)
+* [Sandbox Application Updates] (../blob/develop/docs/Sandbox Application Updates.md)
 
 ### Accounts
 * [Creating user accounts on production] (../blob/develop/docs/Creating-user-accounts-on-production.md)
