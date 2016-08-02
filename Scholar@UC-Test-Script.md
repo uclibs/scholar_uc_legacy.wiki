@@ -6,10 +6,10 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 * Professor Nodeposits = nodeposits@example.com
 * Professor Manydeposits = manydeposits@example.com
 
-### Create {~~Article~>Work~~}
+### Create Article
 1. Log in as self
 1. Create article with private access controls
-1. describe using every field{--, and request a DOI --}
+1. describe using every field
 1. add a pdf that is public
 1. add a word doc that is private
 1. add an image that is public
