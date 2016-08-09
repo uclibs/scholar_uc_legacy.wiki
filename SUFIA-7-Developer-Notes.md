@@ -65,7 +65,7 @@ Getting specs running for Sufia 7
 ### Run the Sufia tests
 1. Start Fedora: `fcrepo_wrapper --no-jms -p 8986 &`
 1. Start Solr test instance:
-    1. `cd internal_test_app`
+    1. `cd .internal_test_app`
     1. `solr_wrapper -d solr/config/ --collection_name hydra-test -p 8985 &`
 1. `cd ..`
 1. `bundle exec rake spec`
@@ -73,7 +73,7 @@ Getting specs running for Sufia 7
 ### Run the test app
 1. Start Fedora: `fcrepo_wrapper --no-jms -p 8986 &`
 1. Start Solr development instance:
-    1. `cd internal_test_app`
+    1. `cd .internal_test_app`
     1. `solr_wrapper -d solr/config/ --collection_name hydra-development -p 8985 &`
 1. `RAILS_ENV=development rails server -p 4000 -b 0.0.0.0 -d`
 1. In your browser navigate to `http://curly.libraries.uc.edu:4000`
