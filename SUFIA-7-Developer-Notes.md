@@ -42,7 +42,7 @@ Getting specs running for Sufia 7
    * `sudo /usr/sbin/alternatives --config java`
    * `sudo /usr/sbin/alternatives --config javac`
 
-### Install Sufia 7 and Run Tests on Curly
+### Install Sufia 7 Test App
 * Rails Apps location : /opt/rails-apps
 1. `sudo su - webapp`
 
@@ -62,15 +62,21 @@ Getting specs running for Sufia 7
 
 1. `bundle exec rake engine_cart:generate`
 
-1. Make sure redis is started (see above)
-
-1. Start Solr in a new terminal
-    * `solr_wrapper -d solr/config/ --collection_name hydra-test -p 8985 &`
-
-1. Start Fedora in a new terminal
-    * test : `fcrepo_wrapper --no-jms -p 8986 &`
-
+### Run the Sufia tests
+1. Start Fedora: `fcrepo_wrapper --no-jms -p 8986 &`
+1. Start Solr test instance:
+    1. cd `internal_test_app`
+    1. `solr_wrapper -d solr/config/ --collection_name hydra-test -p 8985 &`
+1. `cd ..`
 1. `bundle exec rake spec`
+
+### Run the test app
+1. Start Fedora: `fcrepo_wrapper --no-jms -p 8986 &`
+1. Start Solr development instance:
+    1. cd `internal_test_app`
+    1. `solr_wrapper -d solr/config/ --collection_name hydra-development -p 8985 &`
+1. `RAILS_ENV=development rails server -p 4000 -b 0.0.0.0 -d`
+1. In your browser navigate to `http://curly.libraries.uc.edu:4000`
 
 ###Sufia Features
 
