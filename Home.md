@@ -1,7 +1,7 @@
 ## Scholar 3.X
 * [Sufia 7 Developer Notes] (sufia-7-Developer-Notes)
 * [Sufia 7 Manual Test Script] (Scholar@UC-Test-Script)
-
+* Coveralls Coverage: [![Coverage Status](https://coveralls.io/repos/github/uclibs/scholar_uc/badge.svg?branch=develop)](https://coveralls.io/github/uclibs/scholar_uc?branch=develop)
 ***
 
 ##Scholar 2.X 
