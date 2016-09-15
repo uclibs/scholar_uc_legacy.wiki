@@ -2,7 +2,7 @@
 * [Sufia 7 Developer Notes] (sufia-7-Developer-Notes)
 * [Sufia 7 Manual Test Script] (Scholar@UC-Test-Script)
 * [Scholar Admin User] (Administrative-User)
-* Dashboard Documentation
+* [Sufia-Dashboard--Documentation](Sufia-Dashboard--Documentation)
 
 ***
 
