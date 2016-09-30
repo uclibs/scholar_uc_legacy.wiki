@@ -41,24 +41,24 @@ Final result (relationships)
        * ■ book/
 
 Final result (relationships)
-<cover> pcdm:hasFile <cover.jpg>
-<cover> pcdm:hasFile <cover.tiff>
-<book> pcdm:hasMember <cover>
-<favorites> pcdm:hasMember <book>
+  * <cover> pcdm:hasFile <cover.jpg>
+  * <cover> pcdm:hasFile <cover.tiff>
+  * <book> pcdm:hasMember <cover>
+  * <favorites> pcdm:hasMember <book>
 
+# SPARQL Create Queries
 
+## Create a “cover” Container
 
-Create a “cover” Container
-PUT vs. POST
-Make “cover” a pcdm:Object
-PREFIX pcdm: <http://pcdm.org/models#>
-INSERT {
- <http://localhost:8080/fcrepo/rest/cover>
- rdf:type
- pcdm:Object
-}
-WHERE { }
-REDUX
+### Make “cover” a pcdm:Object
+  * PREFIX pcdm: <http://pcdm.org/models#>
+  * INSERT {
+    * <http://localhost:8080/fcrepo/rest/cover>
+    * rdf:type
+    * pcdm:Object
+  * }
+  * WHERE { }
+
 
 Make “cover” a pcdm:Object
 PREFIX pcdm: <http://pcdm.org/models#>
