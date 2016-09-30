@@ -1,8 +1,8 @@
-Document  Objectives
-Explore core and external features
-Explore Fedora HTML UI
-Gain insight into content modeling (PCDM)
-Gain insight into interaction models (LDP)
+#Document  Objectives
+1.Explore core and external features
+1.Explore Fedora HTML UI
+1.Gain insight into content modeling (PCDM)
+1.Gain insight into interaction models (LDP)
 
 Fedora Vagrant Components
 Solr
