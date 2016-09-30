@@ -51,13 +51,13 @@ Final result (relationships)
 ## Create a “cover” Container
 
 ### Make “cover” a pcdm:Object
-  * PREFIX pcdm: <http://pcdm.org/models#>
-  * INSERT {
-    * <http://localhost:8080/fcrepo/rest/cover>
-    * rdf:type
-    * pcdm:Object
-  * }
-  * WHERE { }
+    PREFIX pcdm: <http://pcdm.org/models#>
+    INSERT {
+        <http://localhost:8080/fcrepo/rest/cover>
+        rdf:type
+        pcdm:Object
+    }
+    WHERE { }
 
 
 Make “cover” a pcdm:Object
