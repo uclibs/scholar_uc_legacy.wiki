@@ -4,15 +4,15 @@
 1. Gain insight into content modeling (PCDM)
 1. Gain insight into interaction models (LDP)
 
-Fedora Vagrant Components
-Solr
-Triplestore
-(Fuseki, Sesame)
-● Audit Service
-● SPARQL-Query
-F4
-LDP / WebAC?? / Memento??
-Apache Camel
+#Fedora Vagrant Components
+1. Solr
+1. Triplestore
+  1.(Fuseki, Sesame)
+    ● Audit Service
+    ● SPARQL-Query
+1. F4
+1. LDP / WebAC?? / Memento??
+1. Apache Camel
 
 Final result (structure)
 ● cover/
