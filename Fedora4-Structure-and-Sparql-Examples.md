@@ -59,155 +59,151 @@ Final result (relationships)
     }
     WHERE { }
 
+### Make “cover” a pcdm:Object
+    PREFIX pcdm: <http://pcdm.org/models#>
+    INSERT { <> a pcdm:Object }
+    WHERE { }
 
-Make “cover” a pcdm:Object
-PREFIX pcdm: <http://pcdm.org/models#>
-INSERT { <> a pcdm:Object }
-WHERE { }
-Create “files” Container
-...contained inside “cover”
-Make “files” an ldp:DirectContainer
-PREFIX ldp: <http://www.w3.org/ns/ldp#>
-PREFIX pcdm: <http://pcdm.org/models#>
-INSERT {
- </fcrepo/rest/cover/files/> rdf:type ldp:DirectContainer .
- <> rdf:type pcdm:Object .
- <> ldp:membershipResource </fcrepo/rest/cover/> .
- <> ldp:hasMemberRelation pcdm:hasFile .
-}
-WHERE { }
-REDUX
+## Create “files” Container  ...contained inside “cover”
 
-Make “files” an ldp:DirectContainer
-PREFIX ldp: <http://www.w3.org/ns/ldp#>
-PREFIX pcdm: <http://pcdm.org/models#>
-INSERT {
- <> a ldp:DirectContainer, pcdm:Object ;
- ldp:membershipResource </fcrepo/rest/cover/> ;
- ldp:hasMemberRelation pcdm:hasFile .
-}
-WHERE { }
+### Make “files” an ldp:DirectContainer
+    PREFIX ldp: <http://www.w3.org/ns/ldp#>
+    PREFIX pcdm: <http://pcdm.org/models#>
+    INSERT {
+        </fcrepo/rest/cover/files/> rdf:type ldp:DirectContainer .
+        <> rdf:type pcdm:Object .
+        <> ldp:membershipResource </fcrepo/rest/cover/> .
+        <> ldp:hasMemberRelation pcdm:hasFile .
+    }
+    WHERE { }
 
-Create some cover binaries
-...contained inside “files”
-cover.jpg
-cover.tif
+### Make “files” an ldp:DirectContainer
+    PREFIX ldp: <http://www.w3.org/ns/ldp#>
+    PREFIX pcdm: <http://pcdm.org/models#>
+    INSERT {
+       <> a ldp:DirectContainer, pcdm:Object ;
+       ldp:membershipResource </fcrepo/rest/cover/> ;
+       ldp:hasMemberRelation pcdm:hasFile .
+    }
+    WHERE { }
+
+## Create some cover binaries... contained inside “files”
+* cover.jpg
+* cover.tif
 * See auto-generated relationship on “cover”
 * Fixity
 
-Create a “book” Container
-Make “book” a pcdm:Object
-PREFIX pcdm: <http://pcdm.org/models#>
-INSERT { <> a pcdm:Object }
-WHERE { }
+## Create a “book” Container
 
-Create a “members” Container
-...contained inside “book”
-Make “members” an ldp:IndirectContainer
-PREFIX ldp: <http://www.w3.org/ns/ldp#>
-PREFIX pcdm: <http://pcdm.org/models#>
-PREFIX ore: <http://www.openarchives.org/ore/terms/>
-INSERT {
- <> a ldp:IndirectContainer, pcdm:Object ;
- ldp:membershipResource </fcrepo/rest/book/> ;
- ldp:hasMemberRelation pcdm:hasMember ;
- ldp:insertedContentRelation ore:proxyFor .
-}
-WHERE { }
+### Make “book” a pcdm:Object
+    PREFIX pcdm: <http://pcdm.org/models#>
+    INSERT { <> a pcdm:Object }
+    WHERE { }
 
-Create a “coverProxy” Container
-...contained inside “members”
-Make “coverProxy” proxy for...
-PREFIX pcdm: <http://pcdm.org/models#>
-PREFIX ore: <http://www.openarchives.org/ore/terms/>
-INSERT {
- <> a pcdm:Object ;
- ore:proxyFor </fcrepo/rest/cover/> ;
- ore:proxyIn </fcrepo/rest/book/> .
-}
-WHERE { }
-Bask in the magic...
-...Generated relationship on “book”
+## Create a “members” Container...contained inside “book”
 
-Create a “favorites” Container
-...Just like “book”, except a pcdm:Collection
-Make “favorites” a pcdm:Collection
-PREFIX pcdm: <http://pcdm.org/models#>
-INSERT { <> a pcdm:Collection }
-WHERE { }
+### Make “members” an ldp:IndirectContainer
+    PREFIX ldp: <http://www.w3.org/ns/ldp#>
+    PREFIX pcdm: <http://pcdm.org/models#>
+    PREFIX ore: <http://www.openarchives.org/ore/terms/>
+    INSERT {
+        <> a ldp:IndirectContainer, pcdm:Object ;
+        ldp:membershipResource </fcrepo/rest/book/> ;
+        ldp:hasMemberRelation pcdm:hasMember ;
+        ldp:insertedContentRelation ore:proxyFor .
+    }
+    WHERE { }
 
-Create a “members” Container
-...contained inside “favorites”
-Make “members” an ldp:IndirectContainer
-PREFIX ldp: <http://www.w3.org/ns/ldp#>
-PREFIX pcdm: <http://pcdm.org/models#>
-PREFIX ore: <http://www.openarchives.org/ore/terms/>
-INSERT {
- <> a ldp:IndirectContainer, pcdm:Object ;
- ldp:membershipResource </fcrepo/rest/favorites/> ;
- ldp:hasMemberRelation pcdm:hasMember ;
- ldp:insertedContentRelation ore:proxyFor .
-}
-WHERE { }
-Create a “bookProxy” Container
-...contained inside “members”
-Make “bookProxy” proxy for...
-PREFIX pcdm: <http://pcdm.org/models#>
-PREFIX ore: <http://www.openarchives.org/ore/terms/>
-INSERT {
- <> a pcdm:Object ;
- ore:proxyFor </fcrepo/rest/book/> ;
- ore:proxyIn </fcrepo/rest/favorites/> .
-}
-WHERE { }
-Success!
+## Create a “coverProxy” Container...contained inside “members”
 
-...See auto-created relationship on “favorites”
-Other Features
+### Make “coverProxy” proxy for...
+    PREFIX pcdm: <http://pcdm.org/models#>
+    PREFIX ore: <http://www.openarchives.org/ore/terms/>
+    INSERT {
+       <> a pcdm:Object ;
+       ore:proxyFor </fcrepo/rest/cover/> ;
+       ore:proxyIn </fcrepo/rest/book/> .
+    }
+    WHERE { }
+
+## Create a “favorites” Container...Just like “book”, except a pcdm:Collection
+
+### Make “favorites” a pcdm:Collection
+    PREFIX pcdm: <http://pcdm.org/models#>
+    INSERT { <> a pcdm:Collection }
+    WHERE { }
+
+## Create a “members” Container...contained inside “favorites”
+
+### Make “members” an ldp:IndirectContainer
+    PREFIX ldp: <http://www.w3.org/ns/ldp#>
+    PREFIX pcdm: <http://pcdm.org/models#>
+    PREFIX ore: <http://www.openarchives.org/ore/terms/>
+    INSERT {
+       <> a ldp:IndirectContainer, pcdm:Object ;
+       ldp:membershipResource </fcrepo/rest/favorites/> ;
+       ldp:hasMemberRelation pcdm:hasMember ;
+       ldp:insertedContentRelation ore:proxyFor .
+    }
+    WHERE { }
+
+## Create a “bookProxy” Container...contained inside “members”
+
+### Make “bookProxy” proxy for...
+    PREFIX pcdm: <http://pcdm.org/models#>
+    PREFIX ore: <http://www.openarchives.org/ore/terms/>
+    INSERT {
+       <> a pcdm:Object ;
+       ore:proxyFor </fcrepo/rest/book/> ;
+       ore:proxyIn </fcrepo/rest/favorites/> .
+    }
+    WHERE { }
+
+# Other Features
 * Versioning
 * Transactions
 * Transform
 * Authorization
 
-# SPARQL Queries
+# SPARQL SEARCH Queries
 
-Find Collections
-prefix pcdm: <http://pcdm.org/models#>
-select ?r where {
-?r a pcdm:Collection
-}
+## Find Collections
+    prefix pcdm: <http://pcdm.org/models#>
+    select ?r where {
+        ?r a pcdm:Collection
+    }
 
-Find Resources with Members
-prefix pcdm: <http://pcdm.org/models#>
-select ?r ?m where {
-?r pcdm:hasMember ?m
-}
+## Find Resources with Members
+    prefix pcdm: <http://pcdm.org/models#>
+    select ?r ?m where {
+       ?r pcdm:hasMember ?m
+    }
 
-Find Resources with TIF files
-prefix pcdm: <http://pcdm.org/models#>
-prefix fedora: <http://fedora.info/definitions/v4/repository#>
-prefix xsd: <http://www.w3.org/2001/XMLSchema#>
-select ?r ?m ?f where {
-?r pcdm:hasMember ?m .
-?m pcdm:hasFile ?f .
-?f fedora:mimeType "image/tiff"^^xsd:string
-}
+## Find Resources with TIF files
+    prefix pcdm: <http://pcdm.org/models#>
+    prefix fedora: <http://fedora.info/definitions/v4/repository#>
+    prefix xsd: <http://www.w3.org/2001/XMLSchema#>
+    select ?r ?m ?f where {
+        ?r pcdm:hasMember ?m .
+        ?m pcdm:hasFile ?f .
+        ?f fedora:mimeType "image/tiff"^^xsd:string
+    }
 
-Find Resources with nested TIF files
-prefix pcdm: <http://pcdm.org/models#>
-prefix fedora: <http://fedora.info/definitions/v4/repository#>
-prefix xsd: <http://www.w3.org/2001/XMLSchema#>
-select ?r ?m ?f where {
-?r pcdm:hasMember+ ?m .
-?m pcdm:hasFile ?f .
-?f fedora:mimeType "image/tiff"^^xsd:string
-}
+## Find Resources with nested TIF files
+    prefix pcdm: <http://pcdm.org/models#>
+    prefix fedora: <http://fedora.info/definitions/v4/repository#>
+    prefix xsd: <http://www.w3.org/2001/XMLSchema#>
+    select ?r ?m ?f where {
+        ?r pcdm:hasMember+ ?m .
+        ?m pcdm:hasFile ?f .
+        ?f fedora:mimeType "image/tiff"^^xsd:string
+    }
 
-Find Binary larger than 1-MB
-prefix premis: <http://www.loc.gov/premis/rdf/v1#>
-prefix fedora: <http://fedora.info/definitions/v4/repository#>
-select ?r ?s where {
-?r a fedora:Binary .
-?r premis:hasSize ?s .
-FILTER (?s > 100000)
-}
+## Find Binary larger than 1-MB
+    prefix premis: <http://www.loc.gov/premis/rdf/v1#>
+    prefix fedora: <http://fedora.info/definitions/v4/repository#>
+    select ?r ?s where {
+       ?r a fedora:Binary .
+       ?r premis:hasSize ?s .
+    FILTER (?s > 100000)
+    }
