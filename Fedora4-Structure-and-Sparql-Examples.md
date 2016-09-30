@@ -7,9 +7,9 @@
 #Fedora Vagrant Components
 1. Solr
 1. Triplestore
-  1.(Fuseki, Sesame)
-    ● Audit Service
-    ● SPARQL-Query
+  * (Fuseki, Sesame)
+    * Audit Service
+    * SPARQL-Query
 1. F4
 1. LDP / WebAC?? / Memento??
 1. Apache Camel
