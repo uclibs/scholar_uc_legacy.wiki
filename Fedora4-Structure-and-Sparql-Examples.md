@@ -17,28 +17,28 @@
 # Fedora 4 PCDM Modeling
 
 Final result (structure)
-  *● cover/
-    *○ files/
-      *■ cover.jpg
-      *■ cover.tiff
-  *● book/
-    *○ members/
-      *■ coverProxy
-         *● favorites/
-            *○ members/
-              *■ bookProxy
+  * ● cover/
+    * ○ files/
+      * ■ cover.jpg
+      * ■ cover.tiff
+  * ● book/
+    * ○ members/
+      * ■ coverProxy
+         * ● favorites/
+            * ○ members/
+              * ■ bookProxy
 
 Final result (relationships)
-  *● cover/
-     *○ pcdm:hasFile
-       *■ cover.jpg
-       *■ cover.tiff
-  *● book/
-     *○ pcdm:hasMember
-       *■ cover/
-  *● favorites/
-     *○ pcdm:hasMember
-       *■ book/
+  * ● cover/
+     * ○ pcdm:hasFile
+       * ■ cover.jpg
+       * ■ cover.tiff
+  * ● book/
+     * ○ pcdm:hasMember
+       * ■ cover/
+  * ● favorites/
+     * ○ pcdm:hasMember
+       * ■ book/
 
 Final result (relationships)
 <cover> pcdm:hasFile <cover.jpg>
