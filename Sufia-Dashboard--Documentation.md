@@ -30,6 +30,6 @@
 As discussed, while similar, the Catalog and Dashboard are designed to be two entirely separate parts of the site filling two different functions. The Dashboard is for logged-in users to manage literally everything about their content in Scholar. This includes creating works/collections, and adding works to those collections.
 
 **List of features available from the Dashboard:**
-*Basic CRUD of database objects (Collections/Works, etc.)
-*Metadata of submitted items
-**test
+* Basic CRUD of database objects (Collections/Works, etc.)
+* Metadata of submitted items
+** test
