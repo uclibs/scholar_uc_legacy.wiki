@@ -31,5 +31,7 @@ As discussed, while similar, the Catalog and Dashboard are designed to be two en
 
 **List of features available from the Dashboard:**
 * Basic CRUD of database objects (Collections/Works, etc.)
-* Metadata of submitted items
-** test
+* Metadata of submitted items(how many works/collections, downloads from attached files, work views), followers of your profile, etc.
+* Notification centers for User Activity (User X has submitted/edited/deleted Work Y)
+* Proxy depositor management
+* Work ownership transfer management
