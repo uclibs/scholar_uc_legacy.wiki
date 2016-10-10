@@ -37,3 +37,5 @@ As discussed, while similar, the Catalog and Dashboard are designed to be two en
 * Notification centers for User Activity (User X has submitted/edited/deleted Work Y)
 * Proxy depositor management
 * Work ownership transfer management
+
+The dashboard is only viewable to logged-in users and for the most part acts as the catalog would. The actual catalog view is the only way for non logged-in users to browse the content hosted on Scholar, so it would be inappropriate to integrate CRUD functionality there. We should strive to keep that functionality confined in the dashboard as the more appropriate location
