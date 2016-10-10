@@ -1,4 +1,5 @@
-
+# Dashboard Documentation and Breakdown
+**views and layout**
 
 ## sufia/config/locales/sufia.en.yml - 
 * config for menu and icons; 
