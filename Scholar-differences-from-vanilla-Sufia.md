@@ -1,8 +1,7 @@
+**UC Style, Images, Text**
 Modifys sufia.en.yml to include UC information. : https://github.com/uclibs/scholar_uc/commit/e29bbe45cb0b71fc11e5ac459abea47ec9e66d14
 
 Adds UC red to stylesheet : https://github.com/uclibs/scholar_uc/commit/ad6bc890053cec9bfd76675f9df0a2c89a693e70
-
-Adds Brakeman and Coveralls: https://github.com/uclibs/scholar_uc/commit/00907e53ed5bc2065ebbef6a06c5119740acd059
 
 UC Logo links to uc.edu : https://github.com/uclibs/scholar_uc/commit/b90299648ed33d1027c5613d8355c37c1040907a
 
@@ -12,6 +11,10 @@ Update Deposit Agreement and Terms of Use: https://github.com/uclibs/scholar_uc/
 
 Add UC Image to Home Header: https://github.com/uclibs/scholar_uc/commit/cebe62714027ec6a226aa1e9d4b7c7a2715bcf33
 
+**Test and Development**
+Adds Brakeman and Coveralls: https://github.com/uclibs/scholar_uc/commit/00907e53ed5bc2065ebbef6a06c5119740acd059
+
 Add Application Test: https://github.com/uclibs/scholar_uc/commit/112394a3deb9f56c52616e829e04d0d4ebee2907
 
+**Feature**
 Add Hydra-Roles for Admin User: https://github.com/uclibs/scholar_uc/commit/4cf0b96e2df9ca043cc17e2e21c9f19b0f3b2832
