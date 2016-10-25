@@ -1,4 +1,5 @@
 **UC Style, Images, Text**
+
 1. Modifys sufia.en.yml to include UC information. : https://github.com/uclibs/scholar_uc/commit/e29bbe45cb0b71fc11e5ac459abea47ec9e66d14
 
 1. Adds UC red to stylesheet : https://github.com/uclibs/scholar_uc/commit/ad6bc890053cec9bfd76675f9df0a2c89a693e70
