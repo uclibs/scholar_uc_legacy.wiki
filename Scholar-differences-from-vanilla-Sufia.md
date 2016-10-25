@@ -13,9 +13,11 @@
 1. Add UC Image to Home Header: https://github.com/uclibs/scholar_uc/commit/cebe62714027ec6a226aa1e9d4b7c7a2715bcf33
 
 **Test and Development**
+
 2. Adds Brakeman and Coveralls: https://github.com/uclibs/scholar_uc/commit/00907e53ed5bc2065ebbef6a06c5119740acd059
 
 2. Add Application Test: https://github.com/uclibs/scholar_uc/commit/112394a3deb9f56c52616e829e04d0d4ebee2907
 
 **Feature**
+
 3. Add Hydra-Roles for Admin User: https://github.com/uclibs/scholar_uc/commit/4cf0b96e2df9ca043cc17e2e21c9f19b0f3b2832
