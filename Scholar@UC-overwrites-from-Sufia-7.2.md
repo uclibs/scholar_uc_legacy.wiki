@@ -27,3 +27,6 @@
 **Fix**
 
 4. Make rights field a non-repeatable field: https://github.com/uclibs/scholar_uc/commit/36078804e54d70b628841861478bd559403bb50f
+
+4. Style cleanup on + Add Additional:
+https://github.com/uclibs/scholar_uc/commit/0f2838e6dac3c0055288906d0d2e08462ce0c716
