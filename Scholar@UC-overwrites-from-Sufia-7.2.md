@@ -12,6 +12,8 @@
 
 1. Add UC Image to Home Header: https://github.com/uclibs/scholar_uc/commit/cebe62714027ec6a226aa1e9d4b7c7a2715bcf33
 
+1. Modify contact form: https://github.com/uclibs/scholar_uc/commit/727d64bfc818bbc7853a7af9775935887cc9ecd2
+
 **Test and Development**
 
 2. Adds Brakeman and Coveralls: https://github.com/uclibs/scholar_uc/commit/00907e53ed5bc2065ebbef6a06c5119740acd059
