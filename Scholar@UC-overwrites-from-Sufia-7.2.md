@@ -22,6 +22,8 @@
 
 2. Add Application Test: https://github.com/uclibs/scholar_uc/commit/112394a3deb9f56c52616e829e04d0d4ebee2907
 
+2. Seed admin role and user for dev: https://github.com/uclibs/scholar_uc/commit/9828713beefbe82d6f250fe72b984074d339dd2e
+
 **Feature**
 
 3. Add Hydra-Roles for Admin User: https://github.com/uclibs/scholar_uc/commit/4cf0b96e2df9ca043cc17e2e21c9f19b0f3b2832
