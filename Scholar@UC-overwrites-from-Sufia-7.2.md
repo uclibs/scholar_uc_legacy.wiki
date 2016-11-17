@@ -14,6 +14,8 @@
 
 1. Modify contact form: https://github.com/uclibs/scholar_uc/commit/727d64bfc818bbc7853a7af9775935887cc9ecd2
 
+1. Add static help pages: https://github.com/uclibs/scholar_uc/commit/664bc07b0da601e7bcd44fa428b5a5bce6ebdab5
+
 **Test and Development**
 
 2. Adds Brakeman and Coveralls: https://github.com/uclibs/scholar_uc/commit/00907e53ed5bc2065ebbef6a06c5119740acd059
@@ -24,9 +26,17 @@
 
 3. Add Hydra-Roles for Admin User: https://github.com/uclibs/scholar_uc/commit/4cf0b96e2df9ca043cc17e2e21c9f19b0f3b2832
 
+3. Add recpatcha to contact form for non-authenticated users: https://github.com/uclibs/scholar_uc/commit/6ca1decdae8205f9142b4bb40a638053194b5289
+
+
 **Fix**
 
 4. Make rights field a non-repeatable field: https://github.com/uclibs/scholar_uc/commit/36078804e54d70b628841861478bd559403bb50f
 
 4. Style cleanup on + Add Additional:
 https://github.com/uclibs/scholar_uc/commit/0f2838e6dac3c0055288906d0d2e08462ce0c716
+
+4. Make new work visibility default to public: https://github.com/uclibs/scholar_uc/commit/1e5d650679ff315c977d97444d758b60f94d7e01
+
+4.  Fix floating footer bug and affix to bottom of browser window at all times: https://github.com/uclibs/scholar_uc/commit/c041c656889743aacc1c3566cfdc4c23ed6cf364
+ 
