@@ -1,3 +1,8 @@
+#Install Blazegraph
+1. Blazegraph : https://superb-dca2.dl.sourceforge.net/project/bigdata/bigdata/2.1.1/blazegraph.jar
+1. java -server -Xmx4g -jar blazegraph.jar 
+
+
 #Document  Objectives
 1. Explore core and external features
 1. Explore Fedora HTML UI
