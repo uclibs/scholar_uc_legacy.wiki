@@ -1,61 +1,64 @@
-Woodman Large File Ingest Notes
+# Woodman Large File Ingest Notes
 
-•	-move files to fedora server
-•	come up with way to kick off 
-•	ftp file to fedora production
+## Overview
+* move files to fedora server
+* come up with way to kick off 
+* ftp file to fedora production
 
-Process
-•	ssh to production fedora	 
-•	sudo su – tomcat (become tomcat user- note spaces before and after tomcata)
-o	cd-  /mnt/hydra/staging
-o	(upload is temp)
-o	(data is where things permanantely stored)
-o	(logs, tomcat-logs can get pbig)
-o	(staging- used for bagging)
-•	sftp useraccount liblunap1.private- sftp to luna server
-•	cd /mnt/isilon/scholar@uc/woodman/SCHOLAR_UPLOADS/
-•	get filename (no autocomplete)
-•	exit SFTP
-•	(make local file – dummy file- on local computer )
-•	login as repo manager
-•	cd /mnt/hydra/staging/tempfile
-•	Make Dummy file  small, but same name
-•	Echo  dummy file name
-•	Select dummy file from local
-•	Attach file to work
-•	Then to to file show page
-•	(As tomcat user)
-•	Then to console, run Glen’s script with parameters on one line
-o	Script Location: Git (scholar-fedora-ingest)
-•	Move to server: on Git, go to raw , copy- wget  paste in raw script
-•	./ingest-file.sh (Change script  to executable (.sh))
-o	(Notes-Glenn’s Script- Parameters)
-♣	sufia PID, (have sufia in front of it)
-♣	Filename (same as dummy)
-♣	Mime-type: (for mov files) video/quicktime
-♣	Fedora user/password)
-•	Enter (deletes file attached and replaces with local file)
-•	Should see messages “delete datastream”… “creating new content stream”
-•	Go to production web server: change to curate…
-•	cd curate_uc
-•	(Enter export PATH to gem)
-•	export PATH=$PATH:srv/apps/.gem/ruby/2.1.0/bin
-•	Bundle exec rake rails console production
-•	(find file) GenericFIle.find(‘PID’)
-•	 (next steps in rails console to update characterization)
-•	work=find.Video (sufia: PID)
-•	Change file owner from repo manager:
-file.owner=(owner email address)
-•	file.to_solr (inscript now?)
-o	Charaterize:
-•	Sufia.queue.push(CharcterizeJob.new(‘sufia.PID’))
-o	 (background job spawned)
-•	on download, will see blank screen as file is moved to fedora to web server
-•	(on luna server to compare with characterization)
-o	shasum –a 256 ‘filename ‘ 
-or
-o	md5
+## Process
+* ssh to production fedora	 
+    *    sudo su – tomcat (become tomcat user- note spaces before and after tomcata)
+    *    cd-  /mnt/hydra/staging
+    *    (upload is temp) 
+    *    (data is where things permanantely stored)
+    *    (logs, tomcat-logs can get pbig)
+    *    (staging- used for bagging)
+* sftp useraccount liblunap1.private- sftp to luna server
+* cd /mnt/isilon/scholar@uc/woodman/SCHOLAR_UPLOADS/
+* get filename (no autocomplete)
+* exit SFTP
+* (make local file – dummy file- on local computer )
+* login as repo manager
+* cd /mnt/hydra/staging/tempfile
+* Make Dummy file  small, but same name
+* Echo  dummy file name
+* Select dummy file from local
+* Attach file to work
+* Then to to file show page
+* (As tomcat user) Then to console, run Glen’s script with parameters on one line
+    * Script Location: Git (scholar-fedora-ingest)
+* Move to server: 
+    * on Git, 
+    * go to raw , 
+    * copy- wget  
+    * paste in raw script
+* ./ingest-file.sh (Change script  to executable (.sh))
+* (Notes-Glenn’s Script- Parameters)
+    * sufia PID, (have sufia in front of it)
+    * Filename (same as dummy)
+    * Mime-type: (for mov files) video/quicktime
+    * Fedora user/password)
+* Enter (deletes file attached and replaces with local file)
+* Should see messages “delete datastream”… “creating new content stream”
+* Go to production web server: change to curate…
+* cd curate_uc
+* (Enter export PATH to gem)
+* export **PATH=$PATH:srv/apps/.gem/ruby/2.1.0/bin**
+* Bundle exec rake rails console production
+* (find file) GenericFIle.find(‘PID’)
+* (next steps in rails console to update characterization)
+* work=find.Video (sufia: PID)
+* Change file owner from repo manager:
+    **file.owner=(owner email address)**
+* file.to_solr _(inscript now?)_
+    * Characterize:
+    **Sufia.queue.push(CharcterizeJob.new(‘sufia.PID’))**
+     _(background job spawned)_
+* on download, will see blank screen as file is moved to fedora to web server
+* (on luna server to compare with characterization)
+    * shasum –a 256 ‘filename ‘ 
+    or  md5
 
 
-*might have to do something to change file ownership to user, not repo manager
+
 
