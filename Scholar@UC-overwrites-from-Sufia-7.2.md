@@ -18,27 +18,30 @@
 
 **Test and Development**
 
-2. Adds Brakeman and Coveralls: https://github.com/uclibs/scholar_uc/commit/00907e53ed5bc2065ebbef6a06c5119740acd059
+1. Adds Brakeman and Coveralls: https://github.com/uclibs/scholar_uc/commit/00907e53ed5bc2065ebbef6a06c5119740acd059
 
-2. Add Application Test: https://github.com/uclibs/scholar_uc/commit/112394a3deb9f56c52616e829e04d0d4ebee2907
+1. Add Application Test: https://github.com/uclibs/scholar_uc/commit/112394a3deb9f56c52616e829e04d0d4ebee2907
 
-2. Seed admin role and user for dev: https://github.com/uclibs/scholar_uc/commit/9828713beefbe82d6f250fe72b984074d339dd2e
+1. Seed admin role and user for dev: https://github.com/uclibs/scholar_uc/commit/9828713beefbe82d6f250fe72b984074d339dd2e
 
 **Feature**
 
-3. Add Hydra-Roles for Admin User: https://github.com/uclibs/scholar_uc/commit/4cf0b96e2df9ca043cc17e2e21c9f19b0f3b2832
+1. Add Hydra-Roles for Admin User: https://github.com/uclibs/scholar_uc/commit/4cf0b96e2df9ca043cc17e2e21c9f19b0f3b2832
 
-3. Add recpatcha to contact form for non-authenticated users: https://github.com/uclibs/scholar_uc/commit/6ca1decdae8205f9142b4bb40a638053194b5289
+1. Add recpatcha to contact form for non-authenticated users: https://github.com/uclibs/scholar_uc/commit/6ca1decdae8205f9142b4bb40a638053194b5289
+
+1. Add auto-populate for creator (over-writes guts_4_form to publish user names in the DOM):
+https://github.com/uclibs/scholar_uc/pull/1005/commits/b9aff424abe1bd9b6b1a528e924e07810107f0cd
 
 
 **Fix**
 
-4. Make rights field a non-repeatable field: https://github.com/uclibs/scholar_uc/commit/36078804e54d70b628841861478bd559403bb50f
+1. Make rights field a non-repeatable field: https://github.com/uclibs/scholar_uc/commit/36078804e54d70b628841861478bd559403bb50f
 
-4. Style cleanup on + Add Additional:
+1. Style cleanup on + Add Additional:
 https://github.com/uclibs/scholar_uc/commit/0f2838e6dac3c0055288906d0d2e08462ce0c716
 
-4. Make new work visibility default to public: https://github.com/uclibs/scholar_uc/commit/1e5d650679ff315c977d97444d758b60f94d7e01
+1. Make new work visibility default to public: https://github.com/uclibs/scholar_uc/commit/1e5d650679ff315c977d97444d758b60f94d7e01
 
-4.  Fix floating footer bug and affix to bottom of browser window at all times: https://github.com/uclibs/scholar_uc/commit/c041c656889743aacc1c3566cfdc4c23ed6cf364
+1.  Fix floating footer bug and affix to bottom of browser window at all times: https://github.com/uclibs/scholar_uc/commit/c041c656889743aacc1c3566cfdc4c23ed6cf364
  
