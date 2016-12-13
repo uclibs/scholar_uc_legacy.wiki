@@ -6,6 +6,7 @@
 - Rake task to generate users (for migrating content)
 - Display welcome page to user when they log in first time
 - Email welcome message to user when they log in first time
+- Allow users to change their password
 
 ### Collections
 - Create collections within collections
