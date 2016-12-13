@@ -40,7 +40,7 @@
 - Log error details and send notification
 - Set fedora timeout for larger files
 
-Accessibility fixes
+### Accessibility fixes
 - Pages with PDFs include link to download Adobe Reader
 - Add legends to all fieldset tags
 - Add image alt text to thumbnails
