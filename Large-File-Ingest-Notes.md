@@ -13,11 +13,10 @@
     *    (data is where things permanantely stored)
     *    (logs, tomcat-logs can get pbig)
     *    (staging- used for bagging)
-* sftp useraccount liblunap1.private- sftp to luna server
+* sftp _useraccount_ liblunap1.private- sftp to luna server
 * cd /mnt/isilon/scholar@uc/woodman/SCHOLAR_UPLOADS/
 * get filename (no autocomplete)
 * exit SFTP
-* (make local file – dummy file- on local computer )
 * login as repo manager
 * cd /mnt/hydra/staging/tempfile
 * Make Dummy file  small, but same name
