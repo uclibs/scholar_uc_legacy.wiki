@@ -43,7 +43,7 @@
 * cd curate_uc
 * (Enter export PATH to gem)
 * export **PATH=$PATH:srv/apps/.gem/ruby/2.1.0/bin**
-* Bundle exec rake rails console production
+* Bundle exec rails c production
 * (find file) GenericFIle.find(‘PID’)
 * (next steps in rails console to update characterization)
 * work=find.Video (sufia: PID)
