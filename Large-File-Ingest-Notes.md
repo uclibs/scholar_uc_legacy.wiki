@@ -39,8 +39,9 @@
     * Fedora user/password
 * Enter (deletes file attached and replaces with local file)
 * Should see messages “delete datastream”… “creating new content stream”
-* Go to production web server: change to curate…
-* cd curate_uc
+* (Go to production web server, change to curate…) 
+    * Command: sudo  su –curate
+    * cd curate_uc
 * (Enter export PATH to gem)
 * export **PATH=$PATH:srv/apps/.gem/ruby/2.1.0/bin**
 * Bundle exec rails c production
