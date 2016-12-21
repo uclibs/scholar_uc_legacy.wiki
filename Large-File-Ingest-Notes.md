@@ -19,24 +19,24 @@
 * exit SFTP
 * login as repo manager
 * cd /mnt/hydra/staging/tempfile
-* Make Dummy file  small, but same name
-* Echo  dummy file name
+* Make Dummy file small, but same name
+* Command: echo "test" _dummy file name_
 * Select dummy file from local
 * Attach file to work
 * Then to to file show page
-* (As tomcat user) Then to console, run Glen’s script with parameters on one line
-    * Script Location: Git (scholar-fedora-ingest)
+* (As tomcat user)Go to console, run Glen’s script with parameters on one line
+    * (Script Location: Git (scholar-fedora-ingest)or on server under tmp directory)
 * Move to server: 
     * on Git, 
     * go to raw , 
     * copy- wget  
     * paste in raw script
 * ./ingest-file.sh (Change script  to executable (.sh))
-* (Notes-Glenn’s Script- Parameters)
+* (Notes-Glenn’s Script- Parameters are:)
     * sufia PID, (have sufia in front of it)
     * Filename (same as dummy)
-    * Mime-type: (for mov files) video/quicktime
-    * Fedora user/password)
+    * Mime-type: (for mov files video/quicktime) for (mp4 video/mp4)
+    * Fedora user/password
 * Enter (deletes file attached and replaces with local file)
 * Should see messages “delete datastream”… “creating new content stream”
 * Go to production web server: change to curate…
