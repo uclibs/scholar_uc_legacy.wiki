@@ -1,8 +1,8 @@
 ### Users
-- Hide users until they have contributed content. (in Github)
+- Hide users until they have contributed content. 
   - TS: Users are not displayed in the catalog view in Sufia
   - See Github Scholar/[#1049](https://github.com/uclibs/scholar_uc/issues/1049)
-- Hide users with the admin (manager) role  (LN: evaluate whether admin role is different with functionality in Sufia 7.x) (in Github) 
+- Hide users with the admin (manager) role  (LN: evaluate whether admin role is different with functionality in Sufia 7.x) 
   - TS: Users are not displayed in the catalog view in Sufia
   - See Github Scholar/[#1050](https://github.com/uclibs/scholar_uc/issues/1050)
 - ~~Add new admins by adding them to a .yml file.~~
@@ -10,6 +10,7 @@
 - Implement an ETD manager role  
   - LN: - I assume that this is to limit the ability to submit a particular work type to a particular account, the ETD manager. 
   - JV: Correct
+  - Architecture Huddle
 - Rake task to generate users (for migrating content)
   - SC: This is a low priority 3.x task
 - Display welcome page to user when they log in first time
