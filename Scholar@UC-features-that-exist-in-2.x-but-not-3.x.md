@@ -1,7 +1,6 @@
 ### Users
 - Hide users until they have contributed content
 - Hide users with the admin (manager) role  (LN: evaluate whether admin role is different with functionality in Sufia 7.x)
-- Add new admins by adding them to a .yml file
 - Implement an ETD manager role  (LN: - I assume that this is to limit the ability to submit a particular work type to a particular account, the ETD manager. (JV: Correct))
 - Rake task to generate users (for migrating content)
 - Display welcome page to user when they log in first time
@@ -50,7 +49,9 @@
 
 Get Hailstorm to pass (LN: or whatever tool may have replaced it at the time of moving to production)
 
+### Completed
 
+- Users: Add new admins by adding them to a .yml file. See: - https://github.com/uclibs/scholar_uc/wiki/Administrative-User
 
 
 
