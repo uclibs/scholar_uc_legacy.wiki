@@ -20,6 +20,7 @@
   - See https://trello.com/c/0nnHoZWH/63-as-a-new-user-i-want-to-receive-and-email-notification-on-my-first-login-advise-on-content-of-email
 - Allow users to change their password  
   - LN: non-shibboleth users
+  - See https://trello.com/c/y3T1xMMF/64-as-a-non-uc-user-i-want-to-be-able-to-change-my-password-should-we-change-labeling-on-forget-password-mechanism-or-should-we-pro
 
 ### Collections
 - Create collections within collections
