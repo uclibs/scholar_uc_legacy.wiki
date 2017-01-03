@@ -17,6 +17,7 @@
 - Display welcome page to user when they log in first time
   - See https://trello.com/c/fDg3xVz0/62-as-a-new-user-i-want-to-receive-a-welcome-page-with-useful-information-please-advise-on-content-and-redirection-after-click-thro
 - Email welcome message to user when they log in first time
+  - See https://trello.com/c/0nnHoZWH/63-as-a-new-user-i-want-to-receive-and-email-notification-on-my-first-login-advise-on-content-of-email
 - Allow users to change their password  
   - LN: non-shibboleth users
 
