@@ -67,6 +67,7 @@
 - Modify scripts that start/check services
   - See https://github.com/uclibs/scholar_uc/issues/1061
 - Set bamboo variables in our code
+  - See https://github.com/uclibs/scholar_uc/issues/1062
 - Date and time of last deploy displayed in the footer
 
 ### Needed for production
