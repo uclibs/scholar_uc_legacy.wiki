@@ -21,6 +21,7 @@
 
 ### Content
 - Add external links to works
+  - TS:  We have related URL in our metadata that might cover this
 - Seed content for test data
 - Limit maximum upload/download size to 3GB per file
 
