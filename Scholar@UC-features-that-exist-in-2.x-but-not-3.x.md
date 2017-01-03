@@ -69,6 +69,7 @@
 - Set bamboo variables in our code
   - See https://github.com/uclibs/scholar_uc/issues/1062
 - Date and time of last deploy displayed in the footer
+  - See https://github.com/uclibs/scholar_uc/issues/1063
 
 ### Needed for production
 - robots.txt file
