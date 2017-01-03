@@ -36,6 +36,7 @@
 - Allow admins to change the owner of a work via GUI
   - See https://github.com/uclibs/scholar_uc/issues/1053
 - Implement groups (groups in Sufia cannot currently be created by users)
+  - See https://trello.com/c/09fW1GcR/67-as-a-repository-user-i-want-to-be-able-to-make-user-groups-for-managing-of-works-do-we-want-need-this
 
 ### Content
 - Add external links to works
