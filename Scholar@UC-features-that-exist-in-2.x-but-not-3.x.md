@@ -73,10 +73,15 @@
 
 ### Needed for production
 - robots.txt file
+  - See https://github.com/uclibs/scholar_uc/issues/1064
 - Integrate Google Analytics
+  - See https://github.com/uclibs/scholar_uc/issues/1065
 - Move minter state file to safe location
+  - See https://github.com/uclibs/scholar_uc/issues/1066
 - Log error details and send notification
+  - See https://github.com/uclibs/scholar_uc/issues/1067
 - Set fedora timeout for larger files
+  - See https://github.com/uclibs/scholar_uc/issues/1068
 
 ### Accessibility fixes
 - Pages with PDFs include link to download Adobe Reader
