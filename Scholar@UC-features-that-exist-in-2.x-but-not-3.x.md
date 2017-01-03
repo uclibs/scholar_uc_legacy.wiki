@@ -26,6 +26,7 @@
 - Create collections within collections
 - Browse within collections (button)
   - TS:  We have browse and search capabilities in the Collection Show page:  http://curly.libraries.uc.edu:3001/collections/x633f100h
+  - See https://trello.com/c/EYIat25H/65-as-a-collection-browser-i-want-to-be-able-view-a-collection-in-a-catalog-experience-with-facets-and-limits-is-this-important
 
 ### Permissions
 - Rename "proxies" to "delegates"  
