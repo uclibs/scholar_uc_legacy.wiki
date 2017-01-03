@@ -55,7 +55,9 @@
 - Add "3.0 beta" tag
   - See https://github.com/uclibs/scholar_uc/issues/1058
 - LN: Create new splash screen
+  - See https://trello.com/c/yIeDKGVS/68-as-an-unauthenticated-user-what-should-the-splash-page-look-like
 - LN: Make other changes to reflect our branding, perhaps carrying over some look and feel from Scholar 2.x.
+  - See https://trello.com/c/O74I03uO/70-what-should-the-uc-branding-look-like-on-the-application-home-title-bars-and-footer
 
 ### Needed for deployment
 - Modify cron jobs
