@@ -2,13 +2,14 @@
 - Hide users until they have contributed content
   - TS: Users are not displayed in the catalog view in Sufia
 - Hide users with the admin (manager) role  (LN: evaluate whether admin role is different with functionality in Sufia 7.x)
-  - TS: Users are not displayed in the catalog view in Sufia
-~~Add new admins by adding them to a .yml file.~~
-~~TS:  Here are the procedures for creating Admins in Sufia: https://github.com/uclibs/scholar_uc/wiki/Administrative-User~~
+  - TS: Users are not displayed in the catalog view in Sufia  
+- ~~Add new admins by adding them to a .yml file.~~
+- ~~TS:  Here are the procedures for creating Admins in Sufia: https://github.com/uclibs/scholar_uc/wiki/Administrative-User~~
 - Implement an ETD manager role  
   - LN: - I assume that this is to limit the ability to submit a particular work type to a particular account, the ETD manager. 
   - JV: Correct
 - Rake task to generate users (for migrating content)
+  - SC: This is a low priority 3.x task
 - Display welcome page to user when they log in first time
 - Email welcome message to user when they log in first time
 - Allow users to change their password  
