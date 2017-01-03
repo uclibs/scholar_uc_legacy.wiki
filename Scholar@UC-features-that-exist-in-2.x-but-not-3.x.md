@@ -49,8 +49,11 @@
 
 ### UI
 - Refine the error/404/422 pages
+  - See https://github.com/uclibs/scholar_uc/issues/1056
 - Footer: add terms of use and non-discrimination links
+  - See https://github.com/uclibs/scholar_uc/issues/1057
 - Add "3.0 beta" tag
+  - See https://github.com/uclibs/scholar_uc/issues/1058
 - LN: Create new splash screen
 - LN: Make other changes to reflect our branding, perhaps carrying over some look and feel from Scholar 2.x.
 
