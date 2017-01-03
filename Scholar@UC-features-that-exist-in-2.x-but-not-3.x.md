@@ -85,13 +85,16 @@
 
 ### Accessibility fixes
 - Pages with PDFs include link to download Adobe Reader
+  - See https://github.com/uclibs/scholar_uc/issues/1069
 - Add legends to all fieldset tags
+  - See https://github.com/uclibs/scholar_uc/issues/1070
 - Add image alt text to thumbnails
+  - See https://github.com/uclibs/scholar_uc/issues/1071
 
 ### Security
 - Get Hailstorm to pass 
   -LN: or whatever tool may have replaced it at the time of moving to production
-
+  - See https://github.com/uclibs/scholar_uc/issues/1072
 
 
 
