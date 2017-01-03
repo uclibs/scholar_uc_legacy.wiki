@@ -3,11 +3,16 @@
   - TS: Users are not displayed in the catalog view in Sufia
 - Hide users with the admin (manager) role  (LN: evaluate whether admin role is different with functionality in Sufia 7.x)
   - TS: Users are not displayed in the catalog view in Sufia
-- Implement an ETD manager role  (LN: - I assume that this is to limit the ability to submit a particular work type to a particular account, the ETD manager. (JV: Correct))
+- Add new admins by adding them to a .yml file.
+  - TS:  Here are the procedures for creating Admins in Sufia
+- Implement an ETD manager role  
+  - LN: - I assume that this is to limit the ability to submit a particular work type to a particular account, the ETD manager. 
+  - JV: Correct
 - Rake task to generate users (for migrating content)
 - Display welcome page to user when they log in first time
 - Email welcome message to user when they log in first time
-- Allow users to change their password  (LN: non-shibboleth users)
+- Allow users to change their password  
+  - LN: non-shibboleth users
 
 ### Collections
 - Create collections within collections
@@ -53,9 +58,6 @@
 
 Get Hailstorm to pass (LN: or whatever tool may have replaced it at the time of moving to production)
 
-### Completed
-
-- Users: Add new admins by adding them to a .yml file. See: - https://github.com/uclibs/scholar_uc/wiki/Administrative-User
 
 
 
