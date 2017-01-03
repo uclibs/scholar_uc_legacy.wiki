@@ -43,6 +43,7 @@
   - TS:  We have related URL in our metadata that might cover this
   - See https://trello.com/c/sOyNF8QN/23-as-a-product-owner-i-want-to-research-the-relationship-between-related-url-on-submission-form-ux-and-modeling-so-that-we-can-mak
 - Seed content for test data
+  - See https://github.com/uclibs/scholar_uc/issues/1054
 - Limit maximum upload/download size to 3GB per file
 
 ### UI
