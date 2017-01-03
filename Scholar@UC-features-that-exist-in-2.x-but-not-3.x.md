@@ -32,6 +32,7 @@
 ### Permissions
 - Rename "proxies" to "delegates"  
   - LN: - this has been posted to P.O.s in Trello - whether they might want to keep the new name since functionality is more limited.  Also whether they are ok with that more limited functionality.
+  - See https://trello.com/c/K3ZGkyVR/57-as-a-submitter-i-am-satisfied-with-the-narrower-definition-and-new-name-of-proxy-in-scholar-3-i-do-not-need-the-broader-definiti
 - Allow admins to change the owner of a work via GUI
 - Implement groups (groups in Sufia cannot currently be created by users)
 
