@@ -1,8 +1,10 @@
 ### Users
-- Hide users until they have contributed content
+- Hide users until they have contributed content. 
   - TS: Users are not displayed in the catalog view in Sufia
-- Hide users with the admin (manager) role  (LN: evaluate whether admin role is different with functionality in Sufia 7.x)
-  - TS: Users are not displayed in the catalog view in Sufia  
+  - See Github Scholar/[#1049](https://github.com/uclibs/scholar_uc/issues/1049)
+- Hide users with the admin (manager) role  (LN: evaluate whether admin role is different with functionality in Sufia 7.x) 
+  - TS: Users are not displayed in the catalog view in Sufia
+  - See Github Scholar/[#1050](https://github.com/uclibs/scholar_uc/issues/1050)
 - ~~Add new admins by adding them to a .yml file.~~
 - ~~TS:  Here are the procedures for creating Admins in Sufia: https://github.com/uclibs/scholar_uc/wiki/Administrative-User~~
 - Implement an ETD manager role  
