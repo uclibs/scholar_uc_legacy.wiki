@@ -13,6 +13,7 @@
   - See Github Scholar/[#1051](https://github.com/uclibs/scholar_uc/issues/1051)
 - Rake task to generate users (for migrating content)
   - SC: This is a low priority 3.x task
+  - See https://github.com/uclibs/scholar_uc/issues/1052
 - Display welcome page to user when they log in first time
 - Email welcome message to user when they log in first time
 - Allow users to change their password  
