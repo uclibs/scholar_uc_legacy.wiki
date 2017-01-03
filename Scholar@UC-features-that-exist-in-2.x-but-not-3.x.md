@@ -20,7 +20,8 @@
   - TS:  We have browse and search capabilities in the Collection Show page:  http://curly.libraries.uc.edu:3001/collections/x633f100h
 
 ### Permissions
-- Rename "proxies" to "delegates"  (LN: - this has been posted to P.O.s in Trello - whether they might want to keep the new name since functionality is more limited.  Also whether they are ok with that more limited functionality.)
+- Rename "proxies" to "delegates"  
+  - LN: - this has been posted to P.O.s in Trello - whether they might want to keep the new name since functionality is more limited.  Also whether they are ok with that more limited functionality.
 - Allow admins to change the owner of a work via GUI
 - Implement groups (groups in Sufia cannot currently be created by users)
 
@@ -56,7 +57,9 @@
 - Add legends to all fieldset tags
 - Add image alt text to thumbnails
 
-Get Hailstorm to pass (LN: or whatever tool may have replaced it at the time of moving to production)
+### Security
+- Get Hailstorm to pass 
+  -LN: or whatever tool may have replaced it at the time of moving to production)
 
 
 
