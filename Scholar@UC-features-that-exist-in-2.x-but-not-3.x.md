@@ -59,8 +59,11 @@
 
 ### Needed for deployment
 - Modify cron jobs
+  - See https://github.com/uclibs/scholar_uc/issues/1059
 - Modify current deploy tasks
+  - See https://github.com/uclibs/scholar_uc/issues/1060
 - Modify scripts that start/check services
+  - See https://github.com/uclibs/scholar_uc/issues/1061
 - Set bamboo variables in our code
 - Date and time of last deploy displayed in the footer
 
