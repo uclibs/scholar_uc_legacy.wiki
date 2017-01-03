@@ -15,6 +15,7 @@
   - SC: This is a low priority 3.x task
   - See https://github.com/uclibs/scholar_uc/issues/1052
 - Display welcome page to user when they log in first time
+  - See https://trello.com/c/fDg3xVz0/62-as-a-new-user-i-want-to-receive-a-welcome-page-with-useful-information-please-advise-on-content-and-redirection-after-click-thro
 - Email welcome message to user when they log in first time
 - Allow users to change their password  
   - LN: non-shibboleth users
