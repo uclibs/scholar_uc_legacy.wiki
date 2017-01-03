@@ -45,6 +45,7 @@
 - Seed content for test data
   - See https://github.com/uclibs/scholar_uc/issues/1054
 - Limit maximum upload/download size to 3GB per file
+  - https://github.com/uclibs/scholar_uc/issues/1055
 
 ### UI
 - Refine the error/404/422 pages
