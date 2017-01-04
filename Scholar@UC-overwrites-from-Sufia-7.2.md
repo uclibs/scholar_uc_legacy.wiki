@@ -33,6 +33,11 @@
 1. Add auto-populate for creator (over-writes guts_4_form to publish user names in the DOM):
 https://github.com/uclibs/scholar_uc/pull/1005/commits/b9aff424abe1bd9b6b1a528e924e07810107f0cd
 
+1. Add Virus Scanning capabilities:
+https://github.com/uclibs/scholar_uc/commit/8161ecfdb278b91c93390ca74c38680f288f3496
+
+1. Add browse_everything:
+https://github.com/uclibs/scholar_uc/commit/a8f28e256bf5faef1e9326ff5ab64e14628d283f
 
 **Fix**
 
@@ -44,4 +49,13 @@ https://github.com/uclibs/scholar_uc/commit/0f2838e6dac3c0055288906d0d2e08462ce0
 1. Make new work visibility default to public: https://github.com/uclibs/scholar_uc/commit/1e5d650679ff315c977d97444d758b60f94d7e01
 
 1.  Fix floating footer bug and affix to bottom of browser window at all times: https://github.com/uclibs/scholar_uc/commit/c041c656889743aacc1c3566cfdc4c23ed6cf364
+
+1.  Allow work creations without attached file:
+https://github.com/uclibs/scholar_uc/commit/6719487077bfa53fd30ee7ee05eb41097dff2623
+
+1.  Auto-populate creator field and switch names for proxy:
+https://github.com/uclibs/scholar_uc/commit/b9aff424abe1bd9b6b1a528e924e07810107f0cd
+
+1.  Monkey patch handle control chars in form input:
+https://github.com/uclibs/scholar_uc/commit/64e8d7df71c54180692cd65f5f3aa834d92522a2
  
