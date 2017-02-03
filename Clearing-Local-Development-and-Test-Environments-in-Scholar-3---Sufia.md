@@ -8,12 +8,15 @@ The standard way to do this is simply by appending `clean` to the end of either 
 `solr_wrapper -d solr/config/ --collection_name hydra-development`
 
 Becomes:
+
 `solr_wrapper -d solr/config/ --collection_name hydra-development clean`
 
 And:
+
 `fcrepo_wrapper -p 8984`
 
 Becomes:
+
 `fcrepo_wrapper -p 8984 clean`
 
 Then you must wipe and rebuild the rails database: `bundle exec rake db:reset`
