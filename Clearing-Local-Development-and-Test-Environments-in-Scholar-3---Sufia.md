@@ -39,8 +39,7 @@ Clearing the test environment is the same a clearing development with the follow
 
 You must specify the test environment in the solr/fedora commands, which can be achieved by:
 * changing the fedora port used to the test environment specified in the configs. In our case that is: `fcrepo_wrapper -p 8986 clean`
-* changing the solr core listed to hydra-test: 
-**`solr_wrapper -d solr/config/ --collection_name hydra-test clean`
+* changing the solr core listed to hydra-test: `solr_wrapper -d solr/config/ --collection_name hydra-test clean`
 * and finally: `RAILS_ENV=test bundle exec db:reset`
 
 The process for clearing redis is the same in both the test and development environments
