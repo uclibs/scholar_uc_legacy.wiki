@@ -33,7 +33,7 @@ We also recently discovered that redis may not be fully clearing its data upon s
 
 `redis-cli flushall`
 
-##Clearing test:
+#Clearing test:
 
 Clearing the test environment is the same a clearing development with the following exceptions:
 
