@@ -4,16 +4,17 @@ In certain situations, it may become necessary to completely wipe your dev envir
 
 ##The "easy" way
 The standard way to do this is simply by appending `clean` to the end of either command, so that:
-    solr_wrapper -d solr/config/ --collection_name hydra-development
+
+`solr_wrapper -d solr/config/ --collection_name hydra-development`
 
 Becomes:
-    solr_wrapper -d solr/config/ --collection_name hydra-development clean
+`solr_wrapper -d solr/config/ --collection_name hydra-development clean`
 
 And:
-    fcrepo_wrapper -p 8984
+`fcrepo_wrapper -p 8984`
 
 Becomes:
-    fcrepo_wrapper -p 8984 clean
+`fcrepo_wrapper -p 8984 clean`
 
 Then you must wipe and rebuild the rails database: `bundle exec rake db:reset`
 
@@ -27,7 +28,7 @@ After running the clean commands, run `rm -rf tmp` in the working directory, the
 ##Clearing redis
 We also recently discovered that redis may not be fully clearing its data upon shut down. If you notice the `user activity` feed on the dashboard persisting notifications, you may have to manually clear redis with the following command:
 
-    redis-cli flushall
+`redis-cli flushall`
 
 ##Clearing test:
 
