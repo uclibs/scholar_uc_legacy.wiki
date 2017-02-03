@@ -18,7 +18,7 @@ Becomes:
 Then you must wipe and rebuild the rails database: `bundle exec rake db:reset`
 
 ##The manual way:
-At times, it seems that running these commands are insufficient. At the moment, the common way to tell if you need to manually clean solr/fedora is if you're running into a `Sufia::PermissionTemplate` error when trying to create objects, whether it be a work or something else. To do this, you have to delete and recreate the `tmp` directory.
+At times, it seems that running these commands can be insufficient. At the moment, the common way to tell if you need to manually clean solr/fedora is if you're running into a `Sufia::PermissionTemplate` error when trying to create objects, whether it be a work or something else. To do this, you have to delete and recreate the `tmp` directory.
 
 First, you must run the `clean` commands from above as running these also seems to save data to the `tmp` directory and if you delete it before, some data will still persist.
 
