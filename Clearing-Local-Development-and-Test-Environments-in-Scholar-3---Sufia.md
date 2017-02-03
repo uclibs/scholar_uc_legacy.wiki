@@ -35,7 +35,7 @@ We also recently discovered that redis may not be fully clearing its data upon s
 
 #Clearing test:
 
-Clearing the test environment is the same a clearing development with the following exceptions:
+Clearing the test environment is the same as clearing development with the following exceptions:
 
 You must specify the test environment in the solr/fedora commands, which can be achieved by:
 * changing the fedora port used to the test environment specified in the configs. In our case that is: `fcrepo_wrapper -p 8986 clean`
