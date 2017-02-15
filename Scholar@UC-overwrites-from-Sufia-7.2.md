@@ -65,3 +65,4 @@ https://github.com/uclibs/scholar_uc/commit/b9aff424abe1bd9b6b1a528e924e07810107
 1.  Monkey patch handle control chars in form input:
 https://github.com/uclibs/scholar_uc/commit/64e8d7df71c54180692cd65f5f3aa834d92522a2
  
+1.  Default to All Rights Reserved for license: https://github.com/uclibs/scholar_uc/commit/3a5b30aea5e9ddba5c85510687e1f0924c766fd5
