@@ -16,6 +16,8 @@
 
 1. Add static help pages: https://github.com/uclibs/scholar_uc/commit/664bc07b0da601e7bcd44fa428b5a5bce6ebdab5
 
+1. Customize footer with time stamp: https://github.com/uclibs/scholar_uc/commit/a1afb1c1980a8bec396e45fe09f79ab0e3a22921
+
 **Test and Development**
 
 1. Adds Brakeman and Coveralls: https://github.com/uclibs/scholar_uc/commit/00907e53ed5bc2065ebbef6a06c5119740acd059
