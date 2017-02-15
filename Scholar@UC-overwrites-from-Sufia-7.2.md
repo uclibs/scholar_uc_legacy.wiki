@@ -47,6 +47,8 @@ https://github.com/uclibs/scholar_uc/commit/a8f28e256bf5faef1e9326ff5ab64e14628d
 
 1. Add multiple work types (Article, Document, Image, Video, ETD, Dataset, Student Work): https://github.com/uclibs/scholar_uc/commit/ed964b92724110186dc75e01b1505c30bcb6f471
 
+1.  Add ORCID Integration: https://github.com/uclibs/scholar_uc/commit/3eb11200601b73224fe2126381c1c636aebedc40
+
 **Fix**
 
 1. Make rights field a non-repeatable field: https://github.com/uclibs/scholar_uc/commit/36078804e54d70b628841861478bd559403bb50f
