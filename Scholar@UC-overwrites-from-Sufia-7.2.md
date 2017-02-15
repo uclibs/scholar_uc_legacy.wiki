@@ -49,6 +49,8 @@ https://github.com/uclibs/scholar_uc/commit/a8f28e256bf5faef1e9326ff5ab64e14628d
 
 1.  Add ORCID Integration: https://github.com/uclibs/scholar_uc/commit/3eb11200601b73224fe2126381c1c636aebedc40
 
+1.  Add additional fields to profile: https://github.com/uclibs/scholar_uc/commit/68f02b78b6b46602546ccdac0309dc33658dd358
+
 **Fix**
 
 1. Make rights field a non-repeatable field: https://github.com/uclibs/scholar_uc/commit/36078804e54d70b628841861478bd559403bb50f
