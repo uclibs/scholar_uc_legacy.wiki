@@ -41,6 +41,8 @@ https://github.com/uclibs/scholar_uc/commit/8161ecfdb278b91c93390ca74c38680f288f
 1. Add browse_everything:
 https://github.com/uclibs/scholar_uc/commit/a8f28e256bf5faef1e9326ff5ab64e14628d283f
 
+1. Adds Permalinks: https://github.com/uclibs/scholar_uc/commit/b53d158e4e87466927d644366b2c5b5b6d4f7649
+
 **Fix**
 
 1. Make rights field a non-repeatable field: https://github.com/uclibs/scholar_uc/commit/36078804e54d70b628841861478bd559403bb50f
