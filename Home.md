@@ -1,5 +1,5 @@
 ## Scholar 3.X
-* [Sufia 7 Developer Notes] (sufia-7-Developer-Notes)
+* [Sufia 7 Developer Notes] (SUFIA-7-Developer-Notes)
 * [Sufia 7 Manual Test Script] (Scholar@UC-Test-Script)
 * [Scholar Admin User] (Administrative-User)
 * [Sufia-Dashboard--Documentation](Sufia-Dashboard--Documentation)
