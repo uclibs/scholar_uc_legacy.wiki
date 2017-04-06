@@ -5,6 +5,8 @@
 * [Sufia-Dashboard--Documentation](Sufia-Dashboard--Documentation)
 * [Scholar@UC-features-that-exist-in-2.x-but-not-3.x](Scholar@UC features that exist in 2.x but not 3.x)
 
+* [Sufia README](https://github.com/projecthydra/sufia/blob/master/README.md)
+
 ***
 
 ##Scholar 2.X 
