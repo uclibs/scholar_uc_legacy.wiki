@@ -1,4 +1,7 @@
 ## Scholar 3.X
+* Sufia
+  * [7.3.0 Release Notes](https://github.com/projecthydra/sufia/releases/tag/v7.3.0)
+
 * [Sufia 7 Developer Notes](SUFIA-7-Developer-Notes)
 * [Sufia 7 Manual Test Script](Scholar@UC-Test-Script)
 * [Scholar Admin User](Administrative-User)
