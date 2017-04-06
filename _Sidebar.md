@@ -1,1 +1,1 @@
-[Scholar 2.X docs] (../tree/develop/docs)
+[Scholar 2.X docs](../tree/develop/docs)
