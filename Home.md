@@ -11,7 +11,7 @@
 
 ***
 
-##Scholar 2.X 
+## Scholar 2.X 
 
 ### Application
 * [Scholar@UC App Workflow](../blob/2.x-stable/docs/Scholar%40UC-App-Workflow.md)
