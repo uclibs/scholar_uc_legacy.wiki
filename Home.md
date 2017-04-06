@@ -11,32 +11,32 @@
 
 ### Application
 * [Scholar@UC App Workflow](../blob/2.x-stable/docs/Scholar%40UC-App-Workflow.md)
-* [Scholar@UC App Deployment Procedures] (../blob/2.x-stable/docs/Scholar%40UC App Deployment Procedures.md)
+* [Scholar@UC App Deployment Procedures](../blob/2.x-stable/docs/Scholar%40UC App Deployment Procedures.md)
 * [Scholar@UC Test Script](Scholar%40UC-Test-Script.md)
-* [Sandbox Application Updates] (../blob/2.x-stable/docs/Sandbox Application Updates.md)
+* [Sandbox Application Updates](../blob/2.x-stable/docs/Sandbox Application Updates.md)
 
 ### Accounts
-* [Creating user accounts on production] (../blob/2.x-stable/docs/Creating-user-accounts-on-production.md)
-* [Deleting user accounts] (../blob/2.x-stable/docs/Deleting-user-accounts.md)
+* [Creating user accounts on production](../blob/2.x-stable/docs/Creating-user-accounts-on-production.md)
+* [Deleting user accounts](../blob/2.x-stable/docs/Deleting-user-accounts.md)
 
 ### Server Environment
-* [Server log information] (../blob/2.x-stable/docs/Server-Log-Information.md)
-* [Server maintenance and updates] (../blob/2.x-stable/docs/Server-Maintenance-and-Updates.md)
-* [Running Hailstorm Scans] (../blob/2.x-stable/docs/Running-Hailstorm-Scans.md)
+* [Server log information](../blob/2.x-stable/docs/Server-Log-Information.md)
+* [Server maintenance and updates](../blob/2.x-stable/docs/Server-Maintenance-and-Updates.md)
+* [Running Hailstorm Scans](../blob/2.x-stable/docs/Running-Hailstorm-Scans.md)
 
 ### Fedora
 * [Fedora4 migration tools](../blob/2.x-stable/docs/Fedora4-migration.md)
 * [Access Fedora Management Tools](../blob/2.x-stable/docs/Access-the-Fedora-Manager-Tools.md)
-* [Fedora Customization] (../blob/2.x-stable/docs/Fedora-Customization.md)
-* [How to Wipe All Content in Scholar and Fedora] (../blob/2.x-stable/docs/How-to-Wipe-All-Content-in-Scholar-and-Fedora.md)
-* [Restarting Fedora on production/QA/dev] (../blob/develop/docs/Restarting-Fedora-on-production,-QA,-or-dev.md)
-* [Accessing the Fedora Management Tools] (../blob/2.x-stable/docs/Access-the-Fedora-Manager-Tools.md)
+* [Fedora Customization](../blob/2.x-stable/docs/Fedora-Customization.md)
+* [How to Wipe All Content in Scholar and Fedora](../blob/2.x-stable/docs/How-to-Wipe-All-Content-in-Scholar-and-Fedora.md)
+* [Restarting Fedora on production/QA/dev](../blob/develop/docs/Restarting-Fedora-on-production,-QA,-or-dev.md)
+* [Accessing the Fedora Management Tools](../blob/2.x-stable/docs/Access-the-Fedora-Manager-Tools.md)
 
 ### Other
-* [Quick Reference] (../blob/2.x-stable/docs/Quick-Reference.md)
-* [App files to review and customize] (../blob/2.x-stable/docs/App-files-to-review-and-customize.md)
-* [Batch Import Ideas] (../blob/2.x-stable/docs/Batch-Import-Ideas.md)
-* [Agile Team Process] (../blob/2.x-stable/docs/Agile-Team-Process.md)
-* [Shibboleth/Name migration] (../blob/2.x-stable/docs/shibboleth-name-migration.md)
+* [Quick Reference](../blob/2.x-stable/docs/Quick-Reference.md)
+* [App files to review and customize](../blob/2.x-stable/docs/App-files-to-review-and-customize.md)
+* [Batch Import Ideas](../blob/2.x-stable/docs/Batch-Import-Ideas.md)
+* [Agile Team Process](../blob/2.x-stable/docs/Agile-Team-Process.md)
+* [Shibboleth/Name migration](../blob/2.x-stable/docs/shibboleth-name-migration.md)
 
 
