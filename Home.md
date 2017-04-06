@@ -3,7 +3,6 @@
   * [7.3.0 Release Notes](https://github.com/projecthydra/sufia/releases/tag/v7.3.0)
 
 * [Sufia 7 Developer Notes](SUFIA-7-Developer-Notes)
-* [Sufia 7 Manual Test Script](Scholar@UC-Test-Script)
 * [Scholar Admin User](Administrative-User)
 * [Sufia-Dashboard--Documentation](Sufia-Dashboard--Documentation)
 * [Scholar@UC-features-that-exist-in-2.x-but-not-3.x](Scholar@UC-features-that-exist-in-2.x-but-not-3.x)
@@ -17,7 +16,7 @@
 ### Application
 * [Scholar@UC App Workflow](../blob/2.x-stable/docs/Scholar%40UC-App-Workflow.md)
 * [Scholar@UC App Deployment Procedures](../blob/2.x-stable/docs/Scholar%40UC-App-Deployment-Procedures.md)
-* [Scholar@UC Test Script](Scholar%40UC-Test-Script.md)
+* [Scholar@UC Test Script](Scholar@UC-Test-Script)
 * [Sandbox Application Updates](../blob/2.x-stable/docs/Sandbox-Application-Updates.md)
 
 ### Accounts
