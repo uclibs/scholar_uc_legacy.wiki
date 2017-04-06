@@ -10,7 +10,7 @@
 ##Scholar 2.X 
 
 ### Application
-* [Scholar@UC App Workflow] (../blob/2.x-stable/docs/Scholar%40UC-App-Workflow.md)
+* [Scholar@UC App Workflow](../blob/2.x-stable/docs/Scholar%40UC-App-Workflow.md)
 * [Scholar@UC App Deployment Procedures] (../blob/2.x-stable/docs/Scholar%40UC App Deployment Procedures.md)
 * [Scholar@UC Test Script](Scholar%40UC-Test-Script.md)
 * [Sandbox Application Updates] (../blob/2.x-stable/docs/Sandbox Application Updates.md)
