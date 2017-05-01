@@ -1,0 +1,22 @@
+Server: scholar-beta.uc.edu
+
+Directories:
+* App: /opt/rails-apps/scholar_uc_beta
+* Solr: /opt/solr
+* Fedora: /opt/fedora-data
+
+Starting the application (port 80)
+* `sudo su - webapp`
+* `cd /opt/rails-apps/scholar_uc_beta`
+* `rvmsudo rails server -b 0.0.0.0 -p 80 -d`
+
+Starting/stopping Solr (port 9501)
+* Start: `sudo service solr start`
+* Stop: `sudo service solr stop`
+
+Starting/stopping Fedora/tomcat (port 8080)
+* Start: `sudo service tomcat start`
+* Stop: `sudo service tomcat stop`
+
+Starting Sidekiq
+* `sudo sidekiq -q ingest -q default -q event &`
