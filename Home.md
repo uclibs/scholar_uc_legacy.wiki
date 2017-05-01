@@ -8,6 +8,7 @@
 * Scholar app
   * [Scholar@UC-features-that-exist-in-2.x-but-not-3.x](Scholar@UC-features-that-exist-in-2.x-but-not-3.x)
   * [Environment requirements](SUFIA-7-Developer-Notes)
+  * [Beta environment](Scholar-Beta-Environment)
 
 ***
 
