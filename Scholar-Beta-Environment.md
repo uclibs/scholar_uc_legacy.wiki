@@ -14,7 +14,7 @@ Starting/stopping Solr (port 9501)
 * Start: `sudo service solr start`
 * Stop: `sudo service solr stop`
 
-Starting/stopping Fedora/tomcat (port 8080)
+Starting/stopping Fedora (port 8080)
 * Start: `sudo service tomcat start`
 * Stop: `sudo service tomcat stop`
 
