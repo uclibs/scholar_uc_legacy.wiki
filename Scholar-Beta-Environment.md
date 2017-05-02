@@ -1,5 +1,7 @@
 Server: scholar-beta.uc.edu
 
+GitHub (beta-stable branch): https://github.com/uclibs/scholar_uc/tree/beta-stable
+
 Directories:
 * App: /opt/rails-apps/scholar_uc_beta
 * Solr: /opt/solr
