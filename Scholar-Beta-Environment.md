@@ -12,6 +12,8 @@ Starting the application
     * `sudo su - webapp`
     * `cd /opt/rails-apps/scholar_uc_beta`
     * `bundle exec puma -b tcp://127.0.0.1:9292 -d`
+    * Ignore this step for now: `sidekiq -q ingest -q default -q event &`
+
 * Start the nginx server
     * `sudo service nginx start` or restart with `sudo service nginx restart`
 
@@ -23,5 +25,3 @@ Starting/stopping Fedora (port 8080)
 * Start: `sudo service tomcat start`
 * Stop: `sudo service tomcat stop`
 
-Starting Sidekiq
-* `sudo sidekiq -q ingest -q default -q event &`
