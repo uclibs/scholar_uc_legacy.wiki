@@ -7,10 +7,13 @@ Directories:
 * Solr: /opt/solr
 * Fedora: /opt/fedora-data
 
-Starting the application (port 80)
-* `sudo su - webapp`
-* `cd /opt/rails-apps/scholar_uc_beta`
-* `rvmsudo rails server -b 0.0.0.0 -p 80 -d`
+Starting the application
+* Start the rails app first
+    * `sudo su - webapp`
+    * `cd /opt/rails-apps/scholar_uc_beta`
+    * `bundle exec puma -b tcp://127.0.0.1:9292 -d`
+* Start the nginx server
+    * `sudo service nginx start` or restart with `sudo service nginx restart`
 
 Starting/stopping Solr (port 9501)
 * Start: `sudo service solr start`
