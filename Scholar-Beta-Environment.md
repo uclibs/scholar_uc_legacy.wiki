@@ -9,10 +9,10 @@ GitHub (beta-stable branch): https://github.com/uclibs/scholar_uc/tree/beta-stab
 
 ### Starting the application
 * Start the rails app first
-    1. `sudo su - webapp`
-    1. `cd /opt/rails-apps/scholar_uc_beta`
-    1. `bundle exec puma -b tcp://127.0.0.1:9292 -d`
-    1. Ignore this step for now: `sidekiq -q ingest -q default -q event &`
+    * `sudo su - webapp`
+    * `cd /opt/rails-apps/scholar_uc_beta`
+    * `bundle exec puma -b tcp://127.0.0.1:9292 -d`
+    * Ignore this step for now: `sidekiq -q ingest -q default -q event &`
 
 * Start the nginx server
     * `sudo service nginx start` or restart with `sudo service nginx restart`
