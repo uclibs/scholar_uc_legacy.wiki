@@ -1,4 +1,4 @@
-Server: scholar-beta.uc.edu
+Server: https://scholar-beta.uc.edu
 
 GitHub (beta-stable branch): https://github.com/uclibs/scholar_uc/tree/beta-stable
 
