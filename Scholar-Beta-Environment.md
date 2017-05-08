@@ -38,7 +38,7 @@ GitHub (beta-stable branch): https://github.com/uclibs/scholar_uc/tree/beta-stab
 
 ***
 
-##Fedora Install
+## Fedora Install on Curly
 
 1. sudo yum install tomcat-webapps tomcat-admin-webapps
 1. sudo wget http://repo1.maven.org/maven2/org/fcrepo/fcrepo-webapp/4.7.1/fcrepo-webapp-4.7.1.war
@@ -55,5 +55,26 @@ GitHub (beta-stable branch): https://github.com/uclibs/scholar_uc/tree/beta-stab
 1. sudo cp fcrepo-webapp-4.7.1.war apache-tomcat-8.5.14/webapps/fedora.war
 1. /opt/apache-tomcat-8.5.14/bin/startup.sh
 
+## Solr install on Curly
+
+1. cd /opt
+1. sudo wget http://archive.apache.org/dist/lucene/solr/6.5.0/solr-6.5.0.tgz.md5
+1. sudo wget http://archive.apache.org/dist/lucene/solr/6.5.0/solr-6.5.0.tgz
+1. (verify the checksum)
+1. sudo tar -xzf solr-6.5.0.tgz
+1. sudo solr-6.5.0/bin/install_solr_service.sh /opt/solr-6.5.0.tgz
+1. sudo service solr stop
+1. sudo vim /etc/default/solr.in.sh (set the port number)
+1. sudo chown -R sudo /opt/solr-6.5.0
+1. sudo service solr start
+1. sudo su - solr
+1. /opt/solr/bin/solr create -c collection1 -d basic_configs -p 9501
+1. ln -s /opt/rails-apps/scholar_uc_beta/solr/config/schema.xml /var/solr/data/collection1/conf/schema.xml
+1. rm /var/solr/data/collection1/conf/solrconfig.xml
+1. ln -s /opt/rails-apps/scholar_uc_beta/solr/config/solrconfig.xml /var/solr/data/collection1/conf/solrconfig.xml
+1. exit
+1. sudo service solr stop
+1. sudo service solr start
+1. Verify at http://curly.libraries.uc.edu:9501
 
 
