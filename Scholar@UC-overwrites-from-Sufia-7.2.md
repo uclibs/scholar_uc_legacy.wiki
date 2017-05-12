@@ -18,6 +18,14 @@
 
 1. Customize footer with time stamp: https://github.com/uclibs/scholar_uc/commit/a1afb1c1980a8bec396e45fe09f79ab0e3a22921
 
+1.  Rebrand Home page: https://github.com/uclibs/scholar_uc/commit/c9d02ff1b4526518c521599eb9927a3bb8771aa0
+
+1.  Featured Works, Collections, Users: https://github.com/uclibs/scholar_uc/commit/3502b2454a5ec03765d0cdee324cc9ef190d62ed
+https://github.com/uclibs/scholar_uc/commit/1d291b9c0c07414e8481fc439f1463098ae39172
+
+1.  Update Help and about pages: https://github.com/uclibs/scholar_uc/commit/93b6e57727e15eb48c65cf1abb23e53fc2f104ed
+
+
 **Test and Development**
 
 1. Adds Brakeman and Coveralls: https://github.com/uclibs/scholar_uc/commit/00907e53ed5bc2065ebbef6a06c5119740acd059
@@ -25,6 +33,7 @@
 1. Add Application Test: https://github.com/uclibs/scholar_uc/commit/112394a3deb9f56c52616e829e04d0d4ebee2907
 
 1. Seed admin role and user for dev: https://github.com/uclibs/scholar_uc/commit/9828713beefbe82d6f250fe72b984074d339dd2e
+
 
 **Feature**
 
@@ -51,6 +60,48 @@ https://github.com/uclibs/scholar_uc/commit/a8f28e256bf5faef1e9326ff5ab64e14628d
 
 1.  Add additional fields to profile: https://github.com/uclibs/scholar_uc/commit/68f02b78b6b46602546ccdac0309dc33658dd358
 
+1.  Add license chooser widget: https://github.com/uclibs/scholar_uc/commit/dca23697df94d5a0c418298a431a64d8369a276b
+
+1.  DOI Minting: https://github.com/uclibs/scholar_uc/commit/fc9a593c050a699e86eab026cc275cddeb0681f2
+
+1. Integrate Kaltura: https://github.com/uclibs/scholar_uc/commit/ab1e821c335d28224e14c0d41647621222ba09d4
+
+1. Use New Work page instead of Modal: https://github.com/uclibs/scholar_uc/commit/bb5506f279cc05341191d55ff905c627e124da52
+
+1.  Add New User Welcome page:
+https://github.com/uclibs/scholar_uc/commit/7d2c429c781a4eb02e5896709ee17f02b0e240fe
+
+1.  Install Sidekiq: 
+https://github.com/uclibs/scholar_uc/commit/366b9b42f16b4cc505be8fa91669e18bc647af2a
+
+1.  Send emails:
+https://github.com/uclibs/scholar_uc/commit/7fcab44e88d48cf2e64cc869cb3c6c3eae4a7d55
+https://github.com/uclibs/scholar_uc/commit/4d7238f33d8896034f6ff01f0e23409997d7dfc2
+
+1.  Install UV and RIIIF: 
+https://github.com/uclibs/scholar_uc/commit/a86caef865eabb5354b6a903911e6420bea9822c
+https://github.com/uclibs/scholar_uc/commit/f03df88ad315cc73b0d4ddbd211267e85d500d43
+
+
+1.  Implement ETD Manager role: https://github.com/uclibs/scholar_uc/commit/7a02ba6367c9d49f65363f24ae2141ddf904b928
+
+1.  Rename Contributors to People and allow searching:
+https://github.com/uclibs/scholar_uc/commit/110e4b07719c65ecc2902d754975455af5f1003a
+https://github.com/uclibs/scholar_uc/commit/125c114ea0e76b6074a5bcf1b5029667ab70b94a
+
+1.  Use Public instead of Open Access: https://github.com/uclibs/scholar_uc/commit/c280b8616d8c47c46a094570051a632358a4366e
+
+1.  Disable Lease option: https://github.com/uclibs/scholar_uc/commit/d3e3c0dcfc37be3dc9fc9f151600c08e2ef7e8f5
+
+1.  Add submitter to work show page: https://github.com/uclibs/scholar_uc/commit/85053ebbc99ef3ddcb5d2cdfcff8b449cef0b36d
+
+1.  Adds avatars to collections: https://github.com/uclibs/scholar_uc/commit/d0b22d755ebf4a70a357d7e9fbf02d526e1c314b
+
+
+
+
+
+
 **Fix**
 
 1. Make rights field a non-repeatable field: https://github.com/uclibs/scholar_uc/commit/36078804e54d70b628841861478bd559403bb50f
@@ -72,3 +123,39 @@ https://github.com/uclibs/scholar_uc/commit/b9aff424abe1bd9b6b1a528e924e07810107
 https://github.com/uclibs/scholar_uc/commit/64e8d7df71c54180692cd65f5f3aa834d92522a2
  
 1.  Default to All Rights Reserved for license: https://github.com/uclibs/scholar_uc/commit/3a5b30aea5e9ddba5c85510687e1f0924c766fd5
+
+1.  Fix smart title sort in catalog and dashboard: https://github.com/uclibs/scholar_uc/commit/75d268455f47a23193bdfe41931eff7ba5c94287
+
+1.  Fix batch upload:
+https://github.com/uclibs/scholar_uc/commit/49f6ba54182435aecc7773fa88ab575196c47097
+https://github.com/uclibs/scholar_uc/commit/704f87dc980ee38d192839eba47e62e93e0fb87f
+https://github.com/uclibs/scholar_uc/commit/ab2a29c2c1f0fa623170381a2200ace16bd08cd3
+https://github.com/uclibs/scholar_uc/commit/4214c5b2c87c87e00c42298340a10ed0c7921372
+https://github.com/uclibs/scholar_uc/commit/df70d2be26a5b116a1bb241951e012fb8ec1332b
+
+1.  Hide group share tab: https://github.com/uclibs/scholar_uc/commit/6fc70b431a3ebf62d90769517a5081c35b09c344
+
+1.  Set file size upload and download limits: https://github.com/uclibs/scholar_uc/commit/8d3110fc3f4eddea0340e8e705613f9ae629fd17
+
+1.  Fix Admin Set creation: https://github.com/uclibs/scholar_uc/commits/develop?after=cb6fb25534d06f30c6f41e4cfda0ded25860209b+104
+
+1.  Fixe batch edit: 
+https://github.com/uclibs/scholar_uc/commit/8d46f6a85e085589f8da34bb73f10ca8520dc3df
+https://github.com/uclibs/scholar_uc/commit/6086af52d67028fe772be9456647236faba1b50b
+
+1.  Fix SOLR file size: https://github.com/uclibs/scholar_uc/commit/55fee00fe09a8489e7de4e83a1dacc083e9b5ad6
+
+1.  Modifies show views to remove empty relationships: https://github.com/uclibs/scholar_uc/commit/f42b4026e5fee356f44e95d3d69eb851154e248a
+
+1.  Allow owner to edit work created by proxy: https://github.com/uclibs/scholar_uc/commit/fe6cfa43199eecbf681c82a43fabc534c8e72f6e
+
+1.  Fix embedded video player:
+https://github.com/uclibs/scholar_uc/commit/c75570b82619c4581a721474f159a8b73489098f
+
+1.  Fix proxy removal: https://github.com/uclibs/scholar_uc/commit/ea62db18b70c6a57762583ee871ae8d2b37516a0
+
+
+
+
+
+
