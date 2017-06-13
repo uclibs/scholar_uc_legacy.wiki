@@ -39,7 +39,7 @@
 
 ### Other
 * [Quick Reference](../blob/2.x-stable/docs/Quick-Reference.md)
-* [Content Manifest]
+* [Content Manifest](content-manifest)
 * [App files to review and customize](../blob/2.x-stable/docs/App-files-to-review-and-customize.md)
 * [Batch Import Ideas](../blob/2.x-stable/docs/Batch-Import-Ideas.md)
 * [Agile Team Process](../blob/2.x-stable/docs/Agile-Team-Process.md)
