@@ -65,7 +65,7 @@ GitHub (beta-stable branch): https://github.com/uclibs/scholar_uc/tree/beta-stab
 1. sudo solr-6.5.0/bin/install_solr_service.sh /opt/solr-6.5.0.tgz
 1. sudo service solr stop
 1. sudo vim /etc/default/solr.in.sh (set the port number)
-1. sudo chown -R sudo /opt/solr-6.5.0
+1. sudo chown -R solr /opt/solr-6.5.0
 1. sudo service solr start
 1. sudo su - solr
 1. /opt/solr/bin/solr create -c collection1 -d basic_configs -p 9501
