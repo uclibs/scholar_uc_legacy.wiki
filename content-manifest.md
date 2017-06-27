@@ -21,6 +21,7 @@ After redefining the class on the console, run the line from the matching [rake 
 After the file is generated, you need to get it off the server. Our authentication setup complicates sftp, so the mail utility is the quickest way to send it. E.g.:
 
 ```bash
+echo "Foo" | mail -s "Users Report" -a vendor/users_report.csv your_email@ucmail.uc.edu
 ```
 
 After the report is delivered, you may need to clean up extra carriage returns in some fields. This can be done quickly with a regex in a text editor like Vim or Atom.
