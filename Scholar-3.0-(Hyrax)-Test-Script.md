@@ -101,8 +101,6 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Edit metadata
 1. Replace an existing file
 1. Add relationships
-1. Grant a group edit rights
-1. Grant a group edit rights that does not exist in the system
 
 ### Administrative Actions
 1. Log in as the Administrator account
