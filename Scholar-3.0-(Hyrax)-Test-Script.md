@@ -1,7 +1,7 @@
 These tasks are usually performed on http://scholar-qa.uc.edu after a deployment.
 
 ### Users
-* Repository Manager = manager@example.com
+* Administrator = admin@example.com
 * Student Delegate = delegate@example.com
 * Professor Nodeposits = nodeposits@example.com
 * Professor Manydeposits = manydeposits@example.com
