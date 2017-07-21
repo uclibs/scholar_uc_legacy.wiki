@@ -10,37 +10,45 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Log in as self
 1. Create article with private access controls
 1. describe using every field
-1. add a pdf that is public
-1. add a word doc that is private
-1. add an image that is public
-1. verify it works as expected
-1. change article access controls to public - allow the system to change privacy on attached works
+1. add a PDF
+1. add a word doc (doc/docx)
+1. add an image 
 1. verify it works as expected
 
 ### Edit Article
 1. Edit the article
-1. Upload another file
-1. Save article
+1. Change the PDF's visibility to Private
+1. Change the word doc's visibility to public
+1. Change the image's visibility to Private
+1. Save article. Click 'Update Manually' when prompted.
+1. Edit the article
+1. Change article's overall visibility to Public.
+1. Save article. Click 'Yes please.' when prompted.
+1. Wait a moment for background workers to process. Refresh page.
+1. Verify all attached files' visibility changes to public.
 1. Edit the article
 1. Remove the first file
 1. Save article
-
-### View Article
+1. Edit the article
 1. Add to Collection
 1. Add External Link
 1. Update Related Works
+1. Save article
+
+### View Article
+1. Verify all metadata displays correctly
 1. Delete Work
 
 ### Create Collection and Share
 1. Log in as self
 1. Create a collection 
-1. Add a title, description, image
+1. Add a title, description, creator
 1. Set access control to Your institution 
 1. Create another collection
-1. Add a title, description, image
+1. Add a title, description, creator
 1. Set access control to Public
 1. Create another collection
-1. Add a title and description
+1. Add a title, description, creator
 1. Set access control to private
 1. Add at least 10 items to each collections, a mix of your own content and others
 1. Log out 
@@ -96,8 +104,8 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Grant a group edit rights
 1. Grant a group edit rights that does not exist in the system
 
-### Repository Manager
-1. Log in as Repository Manager
+### Administrative Actions
+1. Log in as the Administrator account
 1. Verify you see an edit button on results in the index view
 1. Choose a work to edit that is not your own
 1. Edit description of that work
