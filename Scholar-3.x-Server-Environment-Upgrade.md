@@ -64,3 +64,23 @@
     * change 2.1.0 to 2.4.0
     * change 4.0.45 to 4.0.60
 1. service httpd start
+
+## Changes on the Fedora server
+
+## Fedora 4
+1. sudo -s
+1. cd /opt
+1. wget http://repo1.maven.org/maven2/org/fcrepo/fcrepo-webapp/4.7.1/fcrepo-webapp-4.7.1.war
+1. cd /mnt/hydra
+1. mv fedora fedora-old
+1. mkdir fedora
+1. chown tomcat:tomcat fedora
+1. cd /opt
+1. wget http://mirrors.ocf.berkeley.edu/apache/tomcat/tomcat-8/v8.5.16/bin/apache-tomcat-8.5.16.tar.gz
+1. tar xzf apache-tomcat-8.5.16.tar.gz
+1. chown -R tomcat:tomcat /opt/apache-tomcat-8.5.16
+1. cp fcrepo-webapp-4.7.1.war apache-tomcat-8.5.16/webapps/fedora.war
+1. sudo su - tomcat
+1. export CATALINA_BASE="/opt/apache-tomcat-8.5.16"; export CATALINA_HOME="/opt/apache-tomcat-8.5.16"; export CATALINA_TMPDIR="/opt/apache-tomcat-8.5.16/temp"; export CLASSPATH="/opt/apache-tomcat-8.5.16/bin/bootstrap.jar:/opt/apache-tomcat-8.5.16/bin/tomcat-juli.jar"
+1. export JAVA_OPTS="-Dfcrepo.home=/mnt/hydra/fedora -Dfcrepo.modeshape.configuration=classpath:/config/file-simple/repository.json -Djava.awt.headless=true -XX:+UseG1GC -XX:+UseCompressedOops -XX:-UseLargePagesIndividualAllocation -XX:MaxPermSize=128M -Xms6000m -Xmx6000m -Djava.util.logging.config.file=/opt/apache-tomcat-8.5.16/conf/logging.properties -server"
+1. /opt/apache-tomcat-8.5.16/bin/startup.sh
