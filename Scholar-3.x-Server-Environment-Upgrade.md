@@ -67,7 +67,7 @@
 
 ## Changes on the Fedora server
 
-## Fedora 4
+### Fedora 4
 1. sudo -s
 1. cd /opt
 1. wget http://repo1.maven.org/maven2/org/fcrepo/fcrepo-webapp/4.7.1/fcrepo-webapp-4.7.1.war
@@ -84,3 +84,24 @@
 1. export CATALINA_BASE="/opt/apache-tomcat-8.5.16"; export CATALINA_HOME="/opt/apache-tomcat-8.5.16"; export CATALINA_TMPDIR="/opt/apache-tomcat-8.5.16/temp"; export CLASSPATH="/opt/apache-tomcat-8.5.16/bin/bootstrap.jar:/opt/apache-tomcat-8.5.16/bin/tomcat-juli.jar"
 1. export JAVA_OPTS="-Dfcrepo.home=/mnt/hydra/fedora -Dfcrepo.modeshape.configuration=classpath:/config/file-simple/repository.json -Djava.awt.headless=true -XX:+UseG1GC -XX:+UseCompressedOops -XX:-UseLargePagesIndividualAllocation -XX:MaxPermSize=128M -Xms6000m -Xmx6000m -Djava.util.logging.config.file=/opt/apache-tomcat-8.5.16/conf/logging.properties -server"
 1. /opt/apache-tomcat-8.5.16/bin/startup.sh
+
+## Changes on the Solr server
+
+### Solr
+1. sudo -s
+1. cd /opt
+1. wget http://archive.apache.org/dist/lucene/solr/6.5.0/solr-6.5.0.tgz.md5
+1. wget http://archive.apache.org/dist/lucene/solr/6.5.0/solr-6.5.0.tgz
+(verify the checksum)
+1. tar -xzf solr-6.5.0.tgz
+1. solr-6.5.0/bin/install_solr_service.sh /opt/solr-6.5.0.tgz
+1. service solr stop
+1. vim /etc/default/solr.in.sh (set the port number)
+1. chown -R solr /opt/solr-6.5.0
+1. service solr start
+1. su - solr
+1. /opt/solr/bin/solr create -c collection1 -d basic_configs -p 8983
+1. copy schema.xml and solrconfig.xml from the web server at /srv/apps/scholar_uc_beta/solr/config/ to /var/solr/data/collection1/conf/
+1. exit
+1. service solr stop
+1. service solr start
