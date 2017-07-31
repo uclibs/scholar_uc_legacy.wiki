@@ -1,0 +1,66 @@
+## Changes on the web server(s)
+
+### ffmpeg
+1. sudo -s
+1. cd /opt
+1. wget https://johnvansickle.com/ffmpeg/builds/ffmpeg-git-64bit-static.tar.xz
+1. tar -xf ffmpeg-git-64bit-static.tar.xz
+1. mv /usr/bin/ffmpeg /usr/bin/ffmpeg-old
+1. ln -s /opt/ffmpeg-git-20170613-64bit-static/ffmpeg /usr/bin/ffmpeg
+1. Test: `ffmpeg` (check version)
+
+### ImageMagick
+1. cd /etc/yum.repos.d/
+1. sudo wget https://rpms.remirepo.net/enterprise/remi.repo
+1. sudo yum --enablerepo=remi install ImageMagick6-libs ImageMagick6
+1. sudo mv /usr/local/bin/convert /usr/local/bin/convert-old
+1. sudo mv /usr/local/bin/mogrify /usr/local/bin/mogrify-old
+1. Test: `convert -list configure` (look at delegates)
+
+### Fits
+1. sudo -s
+1. cd /opt/fits
+1. wget http://projects.iq.harvard.edu/files/fits/files/fits-0.8.5.zip
+1. chmod a+x /opt/fits/fits-0.8.5/fits.sh
+1. edit /etc/profile.d/fits.sh and change 0.6.2 to 0.8.5
+1. Test: `fits.sh -v` (check version is 0.8.5)
+
+### Phantomjs
+1. sudo -s
+1. cd /opt
+1. wget https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-2.1.1-linux-x86_64.tar.bz2
+1. tar -xvf phantomjs-2.1.1-linux-x86_64.tar.bz2
+1. sudo ln -s /opt/phantomjs-2.1.1-linux-x86_64/bin/phantomjs /usr/bin/
+1. Test: `phantomjs -v` (check version is 2.1.1)
+
+### Redis
+1. sudo -s
+1. yum remove redis
+1. cd /opt
+1. wget http://download.redis.io/releases/redis-2.8.3.tar.gz
+1. tar -xzf redis-2.8.3.tar.gz
+1. cd redis-2.8.3
+1. make
+1. make install
+1. Test: `/usr/local/bin/redis-server` (check that it starts)
+
+### Ruby
+1. sudo -s
+1. cd /opt
+1. wget http://cache.ruby-lang.org/pub/ruby/2.4/ruby-2.4.1.tar.gz
+1. tar -xzf ruby-2.4.1.tar.gz
+1. cd ruby-2.4.1
+1. ./configure --prefix=/usr
+1. make
+1. make install
+1. Test: `ruby -v` (check version is 2.4.1)
+
+### Passenger
+1. sudo -s
+1. gem install passenger -v 4.0.60
+1. passenger-install-apache2-module
+1. service httpd stop
+1. edit httpd/conf.d/passenger.conf
+    * change 2.1.0 to 2.4.0
+    * change 4.0.45 to 4.0.60
+1. service httpd start
