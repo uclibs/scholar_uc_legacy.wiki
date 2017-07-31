@@ -127,8 +127,8 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 ### Search and Discovery
 1. Test next and previous page buttons in search results
 1. Verify works and collections that are open access are discoverable via search and browse while logged out
-1. Verify works and collections that are not your own "Your institution" are discoverable via search and browse while logged in.
-1. Verify works and collections that have "Your institution" access rights are NOT discoverable via search or browse while logged out.
+1. Verify works and collections that are not your own "University of Cincinnati" are discoverable via search and browse while logged in.
+1. Verify works and collections that have "University of Cincinnati" access rights are NOT discoverable via search or browse while logged out.
 1. Verify that works and collections that are not your own, but are marked as private are not discoverable via search or browse when you are logged in
 1. Verify that works and collections that are marked as private are not discoverable via search or browse when you are logged out.
 1. Verify that profile sections do not show up in search results
