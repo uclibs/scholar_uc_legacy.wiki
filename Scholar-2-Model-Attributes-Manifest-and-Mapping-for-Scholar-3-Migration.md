@@ -1,3 +1,9 @@
+# Model Maps
+The following section contains the various maps of the model relationships.
+## Scholar 2 Curation Concern Model Map
+This map pertains only to the models around work types.
+![](https://user-images.githubusercontent.com/12615997/29133646-27b8814a-7d02-11e7-85e3-cdbe50ec3822.png)
+
 # Scholar 2 Relevant Models:
 ## Models in the app (`2.x-stable` branch):
 ### Account
