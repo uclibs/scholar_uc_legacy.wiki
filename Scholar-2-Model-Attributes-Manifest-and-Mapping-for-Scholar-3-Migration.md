@@ -18,7 +18,7 @@ This map pertains only to the models around work types.
 ## Models in Curate gem:
 ### Common CC Attributes:
 This section contains attributes that are universal to all of our work types. Any custom, or unique attributes are still listed below by work type.
-* Description (only Article is different)
+* Description (Article and ETDs differ)
 * Title
 * Alternate Title
 * Bibliographic Citation (labelled as `Citation`)
@@ -58,7 +58,12 @@ This section contains attributes that are universal to all of our work types. An
 
 ### ETD
 **Relevant Attributes:**
-* NO access to ETD work form currently
+* Thesis/Dissertation Advisor
+* Additional Thesis/Dissertation Committee Members
+* Degree Program
+* Degree
+* Degree year
+* Abstract 
 
 ### Image
 **Relevant Attributes:**
@@ -90,15 +95,27 @@ This section contains attributes that are universal to all of our work types. An
 
 ### Cloud Resource
 **Relevant Attributes:**
+* Download url
+* auth_header
+* expiration
+* file_name
+* Curation concern (relationship to work)
+* User (relationship to user object)
+* Resources to ingest
 
 ### Proxy Deposit Rights
 **Relevant Attributes:**
+* Grantor (User model relationship)
+* Grantee (User model relationship)
 
 ### User Behavior
 **Relevant Attributes:**
 
 ### Content Version
 **Relevant Attributes:**
+* Version ID
+* Created on
+* Committer name
 
 ### Person
 **Relevant Attributes:**
