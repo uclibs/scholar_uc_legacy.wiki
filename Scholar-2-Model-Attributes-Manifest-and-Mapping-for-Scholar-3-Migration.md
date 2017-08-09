@@ -2,14 +2,16 @@
 ## Models in the app (`2.x-stable` branch):
 ### Account
 **Relevant Attributes:**
+
 ### User
 **Relevant Attributes:**
+
 ### Person
 **Relevant Attributes:**
+
 ## Models in Curate gem:
 ### Common CC Attributes:
 This section contains attributes that are universal to all of our work types. Any custom, or unique attributes are still listed below by work type.
-* Abstract
 * Alternate Title
 * Bibliographic Citation
 * College
@@ -33,15 +35,30 @@ This section contains attributes that are universal to all of our work types. An
 * Title
 * Type
 * Files
+
 ### Article
 **Relevant Attributes:**
+* Abstract
 
 ### Dataset
 **Relevant Attributes:**
+
 ### Document
 **Relevant Attributes:**
+
+* Description
 ### ETD
 **Relevant Attributes:**
+
+### Image
+**Relevant Attributes:**
+
+### Student Work
+**Relevant Attributes:**
+
+### Video
+**Relevant Attributes:**
+
 ### Generic File
 **Relevant Attributes:**
 * Owner
@@ -50,24 +67,25 @@ This section contains attributes that are universal to all of our work types. An
 * Date Modified
 * Creator
 * Title
-### Image
-**Relevant Attributes:**
-### Student Work
-**Relevant Attributes:**
-### Video
-**Relevant Attributes:**
+
 ### ClassifyConcern
 **Relevant Attributes:**
+
 ### Cloud Resource
 **Relevant Attributes:**
+
 ### Proxy Deposit Rights
 **Relevant Attributes:**
+
 ### User Behavior
 **Relevant Attributes:**
+
 ### Content Version
 **Relevant Attributes:**
+
 ### Person
 **Relevant Attributes:**
+
 ### Profile
 **Relevant Attributes:**
 
