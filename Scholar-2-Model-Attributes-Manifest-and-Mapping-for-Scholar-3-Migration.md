@@ -7,7 +7,8 @@
 ### Person
 **Relevant Attributes:**
 ## Models in Curate gem:
-### Common CC Attributes
+### Common CC Attributes:
+This section contains attributes that are universal to all of our work types. Any custom, or unique attributes are still listed below by work type.
 * Abstract
 * Alternate Title
 * Bibliographic Citation
@@ -26,36 +27,15 @@
 * Language
 * Note
 * Publisher
-### ClassifyConcern
-**Relevant Attributes:**
-### Cloud Resource
-**Relevant Attributes:**
-### Proxy Deposit Rights
-**Relevant Attributes:**
-### User Behavior
-**Relevant Attributes:**
-### Content Version
-**Relevant Attributes:**
+* Digital Publisher (publisher_digital)
+* Rights
+* Subject
+* Title
+* Type
+* Files
 ### Article
 **Relevant Attributes:**
-* Abstract
-* Alternate Title
-* Bibliographic Citation
-* College
-* Contributor
-* Spatial Coverage (coverage_spatial)
-* Temporal Coverage (coverage_temporal)
-* Creator
-* Date Created
-* Date Modified
-* Date Uploaded
-* Department
-* Identifier (DOI)
-* ISSN 
-* Journal Title
-* Language
-* Note
-* Publisher
+
 ### Dataset
 **Relevant Attributes:**
 ### Document
@@ -75,6 +55,16 @@
 ### Student Work
 **Relevant Attributes:**
 ### Video
+**Relevant Attributes:**
+### ClassifyConcern
+**Relevant Attributes:**
+### Cloud Resource
+**Relevant Attributes:**
+### Proxy Deposit Rights
+**Relevant Attributes:**
+### User Behavior
+**Relevant Attributes:**
+### Content Version
 **Relevant Attributes:**
 ### Person
 **Relevant Attributes:**
