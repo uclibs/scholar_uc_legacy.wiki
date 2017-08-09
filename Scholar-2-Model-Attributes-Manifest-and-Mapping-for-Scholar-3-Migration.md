@@ -7,6 +7,25 @@
 ### Person
 **Relevant Attributes:**
 ## Models in Curate gem:
+### Common CC Attributes
+* Abstract
+* Alternate Title
+* Bibliographic Citation
+* College
+* Contributor
+* Spatial Coverage (coverage_spatial)
+* Temporal Coverage (coverage_temporal)
+* Creator
+* Date Created
+* Date Modified
+* Date Uploaded
+* Department
+* Identifier (DOI)
+* ISSN 
+* Journal Title
+* Language
+* Note
+* Publisher
 ### ClassifyConcern
 **Relevant Attributes:**
 ### Cloud Resource
@@ -19,6 +38,24 @@
 **Relevant Attributes:**
 ### Article
 **Relevant Attributes:**
+* Abstract
+* Alternate Title
+* Bibliographic Citation
+* College
+* Contributor
+* Spatial Coverage (coverage_spatial)
+* Temporal Coverage (coverage_temporal)
+* Creator
+* Date Created
+* Date Modified
+* Date Uploaded
+* Department
+* Identifier (DOI)
+* ISSN 
+* Journal Title
+* Language
+* Note
+* Publisher
 ### Dataset
 **Relevant Attributes:**
 ### Document
@@ -27,6 +64,12 @@
 **Relevant Attributes:**
 ### Generic File
 **Relevant Attributes:**
+* Owner
+* Depositor
+* Date Uploaded
+* Date Modified
+* Creator
+* Title
 ### Image
 **Relevant Attributes:**
 ### Student Work
