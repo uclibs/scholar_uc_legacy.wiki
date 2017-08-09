@@ -50,6 +50,7 @@ This section contains attributes that are universal to all of our work types. An
 
 ### Dataset
 **Relevant Attributes:**
+* No overriding metadata difference
 
 ### Document
 **Relevant Attributes:**
@@ -57,15 +58,26 @@ This section contains attributes that are universal to all of our work types. An
 
 ### ETD
 **Relevant Attributes:**
+* NO access to ETD work form currently
 
 ### Image
 **Relevant Attributes:**
+* Genre
+* Date photographed
+* Cultural context
+* Material
+* Measurements
+* Source (different from Citation)
 
 ### Student Work
 **Relevant Attributes:**
+* Faculty Advisor or Sponsor
+* Degree
+* Work Type
 
 ### Video
 **Relevant Attributes:**
+* Date digitized 
 
 ### Generic File
 **Relevant Attributes:**
@@ -75,9 +87,6 @@ This section contains attributes that are universal to all of our work types. An
 * Date Modified
 * Creator
 * Title
-
-### ClassifyConcern
-**Relevant Attributes:**
 
 ### Cloud Resource
 **Relevant Attributes:**
