@@ -12,6 +12,7 @@
 ## Models in Curate gem:
 ### Common CC Attributes:
 This section contains attributes that are universal to all of our work types. Any custom, or unique attributes are still listed below by work type.
+* Description (only Article is different)
 * Alternate Title
 * Bibliographic Citation
 * College
@@ -38,15 +39,15 @@ This section contains attributes that are universal to all of our work types. An
 
 ### Article
 **Relevant Attributes:**
-* Abstract
+* Abstract (replaces Description)
 
 ### Dataset
 **Relevant Attributes:**
 
 ### Document
 **Relevant Attributes:**
-
 * Description
+
 ### ETD
 **Relevant Attributes:**
 
