@@ -15,23 +15,22 @@ This section contains attributes that are universal to all of our work types. An
 * Description (only Article is different)
 * Title
 * Alternate Title
-* Bibliographic Citation
+* Bibliographic Citation (labelled as `Citation`)
 * College
 * Contributor
 * Coverage Spatial (labelled as `Geographic Subject`
 * Coverage Temporal (labelled as `Time Period`)
 * Creator
+* Required Software
 * Date Created
 * Date Modified
 * Date Uploaded
-* Department
+* Department (labelled as `Program or Department`)
 * Identifier (DOI)
-* ISSN 
-* Journal Title
 * Language
 * Note
 * Publisher
-* Digital Publisher (publisher_digital)
+* Digital Publisher (publisher_digital - fairly certain this is autofilled by Publisher)
 * Rights
 * Subject
 * Type
@@ -40,13 +39,15 @@ This section contains attributes that are universal to all of our work types. An
 ### Article
 **Relevant Attributes:**
 * Abstract (replaces Description)
+* ISSN 
+* Journal Title
 
 ### Dataset
 **Relevant Attributes:**
 
 ### Document
 **Relevant Attributes:**
-* Description
+* Genre
 
 ### ETD
 **Relevant Attributes:**
