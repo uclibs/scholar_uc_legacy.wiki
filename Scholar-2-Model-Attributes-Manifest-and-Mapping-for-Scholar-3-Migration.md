@@ -17,8 +17,8 @@ This section contains attributes that are universal to all of our work types. An
 * Bibliographic Citation
 * College
 * Contributor
-* Spatial Coverage (coverage_spatial)
-* Temporal Coverage (coverage_temporal)
+* Coverage Spatial (labelled as `Geographic Subject`
+* Coverage Temporal (labelled as `Time Period`)
 * Creator
 * Date Created
 * Date Modified
