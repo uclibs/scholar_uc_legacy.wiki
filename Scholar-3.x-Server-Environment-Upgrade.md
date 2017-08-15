@@ -5,8 +5,9 @@
 1. cd /opt
 1. wget https://johnvansickle.com/ffmpeg/builds/ffmpeg-git-64bit-static.tar.xz
 1. tar -xf ffmpeg-git-64bit-static.tar.xz
-1. mv /usr/bin/ffmpeg /usr/bin/ffmpeg-old
-1. ln -s /opt/ffmpeg-git-20170613-64bit-static/ffmpeg /usr/bin/ffmpeg
+1. mv /usr/bin/ffmpeg /usr/bin/ffmpeg-old  
+1. ~~ln -s /opt/ffmpeg-git-20170613-64bit-static/ffmpeg /usr/bin/ffmpeg~~  
+1. ln -s /opt/ffmpeg-git-20170803-64bit-static/ffmpeg /usr/bin/ffmpeg
 1. Test: `ffmpeg` (check version)
 
 ### ImageMagick
