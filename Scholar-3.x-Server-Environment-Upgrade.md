@@ -78,7 +78,8 @@
 1. mkdir fedora
 1. chown tomcat:tomcat fedora
 1. cd /opt
-1. wget http://mirrors.ocf.berkeley.edu/apache/tomcat/tomcat-8/v8.5.16/bin/apache-tomcat-8.5.16.tar.gz
+1. ~~wget http://mirrors.ocf.berkeley.edu/apache/tomcat/tomcat-8/v8.5.16/bin/apache-tomcat-8.5.16.tar.gz~~  
+1. wget https://archive.apache.org/dist/tomcat/tomcat-8/v8.5.16/bin/apache-tomcat-8.5.16.tar.gz  
 1. tar xzf apache-tomcat-8.5.16.tar.gz
 1. chown -R tomcat:tomcat /opt/apache-tomcat-8.5.16
 1. cp fcrepo-webapp-4.7.1.war apache-tomcat-8.5.16/webapps/fedora.war
