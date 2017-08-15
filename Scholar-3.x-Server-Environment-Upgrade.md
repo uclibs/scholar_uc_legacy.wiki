@@ -14,7 +14,8 @@
 1. cd /etc/yum.repos.d/
 1. sudo wget https://rpms.remirepo.net/enterprise/remi.repo
 1. sudo yum --enablerepo=remi install ImageMagick6-libs ImageMagick6
-1. sudo mv /usr/local/bin/convert /usr/local/bin/convert-old
+1. ~~sudo mv /usr/local/bin/convert /usr/local/bin/convert-old~~  
+1. sudo mv /usr/bin/convert /usr/bin/convert-old  *QA install*
 1. sudo mv /usr/local/bin/mogrify /usr/local/bin/mogrify-old
 1. Test: `convert -list configure` (look at delegates)
 
