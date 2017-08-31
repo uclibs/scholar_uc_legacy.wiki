@@ -16,12 +16,12 @@
         * spec/indexers/curation_concerns/file_set_indexer_spec.rb
         * spec/support/curation_concerns/factory_helpers.rb
 
-1. Fixe batch edit:
+1. Fixed batch edit:
     * https://github.com/uclibs/scholar_uc/commit/8d46f6a85e085589f8da34bb73f10ca8520dc3df
         * app/forms/sufia/forms/batch_edit_form.rb
         * spec/forms/sufia/forms/batch_edit_form_spec.rb
     * https://github.com/uclibs/scholar_uc/commit/6086af52d67028fe772be9456647236faba1b50b
-        * app/views/batch_edits/edit.html.erb
+        * app/views/batch_edits/edit.html.erb --Probably not!
 
 1. Set file size upload and download limits:
     * https://github.com/uclibs/scholar_uc/commit/8d3110fc3f4eddea0340e8e705613f9ae629fd17
@@ -81,3 +81,77 @@
 1. Make rights field a non-repeatable field: 
     * https://github.com/uclibs/scholar_uc/commit/36078804e54d70b628841861478bd559403bb50f
         * app/views/records/edit_fields/_rights.html.erb
+
+**Feature**
+1. Adds avatars to collections: 
+    * https://github.com/uclibs/scholar_uc/commit/d0b22d755ebf4a70a357d7e9fbf02d526e1c314b
+        * app/views/catalog/_thumbnail_list_collection.html.erb
+
+1. Add submitter to work show page:
+    * https://github.com/uclibs/scholar_uc/commit/85053ebbc99ef3ddcb5d2cdfcff8b449cef0b36d
+        * app/presenters/curation_concerns/presents_attributes.rb
+
+1. Disable Lease option:
+    * https://github.com/uclibs/scholar_uc/commit/d3e3c0dcfc37be3dc9fc9f151600c08e2ef7e8f5
+        * app/views/curation_concerns/base/_form_visibility_component.html.erb
+
+1. Rename Contributors to People and allow searching:
+    * https://github.com/uclibs/scholar_uc/commit/110e4b07719c65ecc2902d754975455af5f1003a
+        * app/views/_controls.html.erb
+    * https://github.com/uclibs/scholar_uc/commit/125c114ea0e76b6074a5bcf1b5029667ab70b94a
+        * spec/controllers/users_controller_spec.rb
+
+1. Install UV and RIIIF:
+    * https://github.com/uclibs/scholar_uc/commit/a86caef865eabb5354b6a903911e6420bea9822c
+        * app/views/curation_concerns/base/_representative_media.html.erb
+        * app/views/curation_concerns/file_sets/media_display/_image.html.erb
+        * spec/presenters/sufia/work_show_presenter_spec.rb
+        * spec/presenters/sufia/file_set_presenter_spec.rb
+    * https://github.com/uclibs/scholar_uc/commit/f03df88ad315cc73b0d4ddbd211267e85d500d43
+
+1. Send emails:
+    * https://github.com/uclibs/scholar_uc/commit/7fcab44e88d48cf2e64cc869cb3c6c3eae4a7d55
+        * app/controllers/depositors_controller.rb
+    * https://github.com/uclibs/scholar_uc/commit/4d7238f33d8896034f6ff01f0e23409997d7dfc2
+        * spec/controllers/depositors_controller_spec.rb
+
+1. Add New User Welcome page:
+    * https://github.com/uclibs/scholar_uc/commit/7d2c429c781a4eb02e5896709ee17f02b0e240fe
+        * app/controllers/concerns/sufia/controller.rb
+        * app/jobs/user_edit_profile_event_job.rb
+
+1. Use New Work page instead of Modal:
+    * https://github.com/uclibs/scholar_uc/commit/bb5506f279cc05341191d55ff905c627e124da52
+        * app/views/sufia/homepage/index.html.erb
+
+1. DOI Minting: 
+    * https://github.com/uclibs/scholar_uc/commit/fc9a593c050a699e86eab026cc275cddeb0681f2
+        * app/views/curation_concerns/base/show.html.erb
+
+1. Add ORCID Integration:
+    * https://github.com/uclibs/scholar_uc/commit/3eb11200601b73224fe2126381c1c636aebedc40
+        * app/views/users/_edit_primary.html.erb
+        * app/views/users/_user_info.html.erb
+
+1. Add multiple work types (Article, Document, Image, Video, ETD, Dataset, Student Work):
+    * https://github.com/uclibs/scholar_uc/commit/ed964b92724110186dc75e01b1505c30bcb6f471
+        * app/controllers/concerns/scholar/works_controller_behavior.rb
+
+1. Show only contributers and non-admin in user list:
+    * https://github.com/uclibs/scholar_uc/commit/228d32332566b06084cb266c8cc24a60b7dddfe3
+        * app/views/users/_left_sidebar.html.erb
+        * app/views/users/_search_form.html.erb
+        * app/views/users/index.html.erb
+
+1. Adds Permalinks:
+    * https://github.com/uclibs/scholar_uc/commit/b53d158e4e87466927d644366b2c5b5b6d4f7649
+        * app/controllers/concerns/sufia/collections_controller_behavior.rb
+        * app/controllers/concerns/sufia/users_controller_behavior.rb
+
+1. Add auto-populate for creator (over-writes guts_4_form to publish user names in the DOM):
+    * https://github.com/uclibs/scholar_uc/pull/1005/commits/b9aff424abe1bd9b6b1a528e924e07810107f0cd
+        * app/views/curation_concerns/base/_guts4form.html.erb
+
+1. Add auto-populate for creator (over-writes guts_4_form to publish user names in the DOM):
+    * https://github.com/uclibs/scholar_uc/pull/1005/commits/b9aff424abe1bd9b6b1a528e924e07810107f0cd
+        * spec/models/user_spec.rb
