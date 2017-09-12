@@ -1,8 +1,8 @@
-#Clearing development
+# Clearing development
 
 In certain situations, it may become necessary to completely wipe your dev environment. In scholar 2, we simply cleaned jetty, however with scholar 3 we have two separate wrappers for solr and fedora, and they need to be cleaned out manually.
 
-##The "easy" way
+## The "easy" way
 The standard way to do this is simply by appending `clean` to the end of either command, so that:
 
 `solr_wrapper -d solr/config/ --collection_name hydra-development`
@@ -21,19 +21,19 @@ Becomes:
 
 Then you must wipe and rebuild the rails database: `bundle exec rake db:reset`
 
-##The manual way:
+## The manual way:
 At times, it seems that running these commands can be insufficient. At the moment, the common way to tell if you need to manually clean solr/fedora is if you're running into a `Sufia::PermissionTemplate` error when trying to create objects, whether it be a work or something else. To do this, you have to delete and recreate the `tmp` directory.
 
 First, you must run the `clean` commands from above as running these also seems to save data to the `tmp` directory and if you delete it before, some data will still persist.
 
 After running the clean commands, run `rm -rf tmp` in the working directory, then after: `mkdir tmp`
 
-##Clearing redis
+## Clearing redis
 We also recently discovered that redis may not be fully clearing its data upon shut down. If you notice the `user activity` feed on the dashboard persisting notifications, you may have to manually clear redis with the following command:
 
 `redis-cli flushall`
 
-#Clearing test:
+# Clearing test:
 
 Clearing the test environment is the same as clearing development with the following exceptions:
 
