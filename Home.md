@@ -12,7 +12,7 @@
   * [Scholar 3.x Server Environment Upgrade](Scholar-3.x-Server-Environment-Upgrade)
 
 * Console Tasks
-  * [Adding a version]
+  * [Adding a version]()
 
 ***
 
