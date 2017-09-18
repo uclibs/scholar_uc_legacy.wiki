@@ -2,6 +2,7 @@ Find your file set:
 
 ```ruby
 file_set = FileSet.find 'PID'
+```
 
 Find your user:
 
