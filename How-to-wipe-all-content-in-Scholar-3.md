@@ -1,23 +1,17 @@
 ### Purge the Fedora repository
 1. Log into the appropriate Fedora server (dev or QA - **DO NOT WIPE PRODUCTION**)
 
-1. Stop Tomcat:<br />`sudo service tomcat stop`
-
-1. Delete content from the datastreamStore directory:<br />`sudo rm -rf /usr/local/fedora/data/datastreamStore/*`
-
-1. Delete content from the objectStore directory:<br />`sudo rm -rf /usr/local/fedora/data/objectStore/*`
-
-1. Wipe the Fedora MySQL database:<br />`/home/hortongn/fedora_mysql_wipe.sh`
-
 1. Switch to the Tomcat user:<br />`sudo su - tomcat`
 
-1. Set the Fedora and Tomcat environment variables:<br />`export FEDORA_HOME=/usr/local/fedora`<br />`export CATALINA_HOME=/usr/local/tomcat`
+1. Stop Tomcat:<br />`/opt/apache-tomcat-8.5.16/bin/shutdown.sh`
 
-1. Run the fedora-rebuild script **twice** (choose option #1 the first time and option #2 the second time):<br />`/usr/local/fedora/server/bin/fedora-rebuild.sh`
+1. Delete Fedora content:<br />`rm -rf /mnt/hydra/fedora/*`
 
-1. Exit the Tomcat user:<br />`exit`
+1. Set the Tomcat environment variables:<br />`export CATALINA_BASE="/opt/apache-tomcat-8.5.16"; export CATALINA_HOME="/opt/apache-tomcat-8.5.16"; export CATALINA_TMPDIR="/opt/apache-tomcat-8.5.16/temp"; export CLASSPATH="/opt/apache-tomcat-8.5.16/bin/bootstrap.jar:/opt/apache-tomcat-8.5.16/bin/tomcat-juli.jar"` 
 
-1. Start Tomcat:<br />`sudo service tomcat start`
+1. Set the Fedora environment variables:<br />`export JAVA_OPTS="-Dfcrepo.home=/mnt/hydra/fedora -Dfcrepo.modeshape.configuration=classpath:/config/file-simple/repository.json -Djava.awt.headless=true -XX:+UseG1GC -XX:+UseCompressedOops -XX:-UseLargePagesIndividualAllocation -XX:MaxPermSize=128M -Xms6000m -Xmx6000m -Djava.util.logging.config.file=/opt/apache-tomcat-8.5.16/conf/logging.properties -server"`
+
+1. Start Tomcat:<br />`/opt/apache-tomcat-8.5.16/bin/startup.sh`
 
 ### Clear the Solr index
 
