@@ -26,7 +26,7 @@
 
 1. Change to the app directory:<br />`cd /srv/apps/curate_uc`
 
-1. Set the environment for bundler:<br />`export PATH=$PATH:/srv/apps/.gem/ruby/2.1.0/bin`
+1. Set the environment for bundler:<br />`export PATH=$PATH:/srv/apps/.gem/ruby/2.4.0/bin`
 
 1. Reset and migrate the database:<br />`bundle exec rake db:drop RAILS_ENV=development` (Use `production` for QA/prodution)<br />`bundle exec rake db:create RAILS_ENV=development` (Use `production` for QA/prodution)<br />`bundle exec rake db:migrate RAILS_ENV=development` (Use `production` for QA/prodution)
     * Alternative in MySQL:<br />`drop database curate;`<br />`create database curate;`
