@@ -17,7 +17,7 @@
 
 1. Log into the Solr server (dev or QA)
 
-1. Clear the Solr index:<br />`curl http://localhost:8080/solr/repository/update?commit=true -H "Content-Type: text/xml" --data-binary '<delete><query>*:*</query></delete>'`
+1. Clear the Solr index:<br />`curl http://localhost:8983/solr/collection1/update?commit=true -H "Content-Type: text/xml" --data-binary '<delete><query>*:*</query></delete>'`
 
 ### Purge the app's rails database
 1. Log into the appropriate web server (dev or QA)
