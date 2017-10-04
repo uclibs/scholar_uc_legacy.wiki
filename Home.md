@@ -37,6 +37,7 @@
 * [Fedora4 migration tools](../blob/2.x-stable/docs/Fedora4-migration.md)
 * [Access Fedora Management Tools](../blob/2.x-stable/docs/Access-the-Fedora-Manager-Tools.md)
 * [Fedora Customization](../blob/2.x-stable/docs/Fedora-Customization.md)
+* [How to wipe all content in Scholar 3](How-to-wipe-all-content-in-Scholar-3.md)
 * [How to Wipe All Content in Scholar and Fedora](../blob/2.x-stable/docs/How-to-Wipe-All-Content-in-Scholar-and-Fedora.md)
 * [Restarting Fedora on production/QA/dev](../blob/develop/docs/Restarting-Fedora-on-production,-QA,-or-dev.md)
 * [Accessing the Fedora Management Tools](../blob/2.x-stable/docs/Access-the-Fedora-Manager-Tools.md)
