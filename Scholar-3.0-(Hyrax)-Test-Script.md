@@ -75,7 +75,7 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Remove the highlighted work from your profile
 
 ### Proxy
-1. Add "Professor Manydeposits" as a proxy to your account:
+1. Add "Professor Manydeposits" as a proxy to your account
 1. Log in as Professor Manydeposits
 1. Add a work as Manydeposits
 1. Make sure the Author field is listed as Manydeposits, Professor.
