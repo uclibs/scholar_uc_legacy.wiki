@@ -7,56 +7,59 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 * Professor Manydeposits = manydeposits@example.com
 
 ### Create Article
-1. Log in as self
+1. Log in as yourself
 1. Create article with private access controls
-1. describe using every field
-1. add a PDF
-1. add a word doc (doc/docx)
-1. add an image 
-1. verify it works as expected
+1. Fill out all the metadata fields
+1. Switch to the File tab
+1. Add a PDF
+1. Add a Word Doc (doc/docx)
+1. Add an image
+1. Verify it works as expected
 
 ### Edit Article
 1. Edit the article
-1. Change the PDF's visibility to Private
-1. Change the word doc's visibility to public
-1. Change the image's visibility to Private
-1. Save article. Click 'Update Manually' when prompted.
+1. Change the PDF's visibility to private
+1. Change the Word Doc's visibility to public
+1. Change the image's visibility to private
+1. Save the article
+1. Click 'Update Manually' when prompted
 1. Edit the article
-1. Change article's overall visibility to Public.
-1. Save article. Click 'Yes please.' when prompted.
-1. Wait a moment for background workers to process. Refresh page.
-1. Verify all attached files' visibility changes to public.
-1. Edit the article
-1. Remove the first file
-1. Save article
+1. Change article's overall visibility to public
+1. Save the article
+1. Click 'Yes please' when prompted.
+1. Wait a moment for background workers to process
+1. Refresh the page 
+1. Verify all attached files' visibility changes to public
+1. View the list of files at the bottom of the work view page
+1. Remove the first file via the dropdown
 1. Edit the article
 1. Add to Collection
 1. Add External Link
-1. Update Related Works
-1. Save article
+1. Update related Works
+1. Save the article
 
 ### View Article
 1. Verify all metadata displays correctly
 1. Delete Work
 
 ### Create Collection and Share
-1. Log in as self
-1. Create a collection 
+1. Log in as yourself
+1. Create a collection
 1. Add a title, description, creator
-1. Set access control to Your institution 
+1. Set access control to your institution
 1. Create another collection
 1. Add a title, description, creator
-1. Set access control to Public
+1. Set access control to public
 1. Create another collection
 1. Add a title, description, creator
 1. Set access control to private
 1. Add at least 10 items to each collections, a mix of your own content and others
-1. Log out 
-1. Verify you can discover the publically accessible but not the other two
+1. Log out
+1. Verify you can discover the publicly accessible but not the other two
 1. Verify that the items are listed alphabetically.
 1. Login as Professor Nodeposits
-1. Verify you can discover the publically accessible, the Your institution but not the private
-1. Log in as self
+1. Verify you can discover the publicly accessible, the your institution but not the private
+1. Log in as yourself
 1. Verify you can discover all three
 1. Navigate to one of your collections
 1. Edit the access controls
@@ -66,20 +69,18 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Verify collection is not listed
 
 ### Profile Curation
-1. Log in as self
+1. Log in as yourself
 1. Change your profile picture
 1. Add a highlighted work to your profile
 1. Remove the highlighted work from your profile
 
 ### Proxy
-1. Add "Professor Manydeposits" as a proxy to your account: 
+1. Add "Professor Manydeposits" as a proxy to your account:
 1. Log in as Professor Manydeposits
 1. Add a work as Manydeposits
 1. Make sure the Author field is listed as Manydeposits, Professor.
 1. Add "Student Delegate" as a proxy to Professor Manydeposit's account
 1. Log in as Student Delegate
-1. Verify you can edit Professor Manydeposits' work
-1. Student Delegate should NOT be able to edit _your_ work
 1. As Student Delegate - Add work on behalf of Manydeposits
 1. Log in as Manydeposits
 1. Verify the work is listed under your works
@@ -137,5 +138,5 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 
 ### Design and Layout
 1. Check for changes in the UC (black) menu bar
-1. Re-size browser window to test responsiveness 
+1. Re-size browser window to test responsiveness
 1. Test different browsers and platforms (Chrome, Firefox, IE, Android, iOS, etc.)
