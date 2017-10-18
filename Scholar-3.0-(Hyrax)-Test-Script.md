@@ -93,6 +93,18 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Log in as yourself
 1. Remove Professor Manydeposits from your proxies
 
+### Transferring a Work
+1. Go to the My Works page
+1. Pick any work on this list and from the Select an Action dropdown select Transfer Ownership of Work
+1. Search for Manydeposits 
+1. Add a comment 
+1. Click Transfer and then click okay when prompted
+1. Log in as Manydeposits
+1. Go to Dashboard > Transfer
+1. Accept the transfer, keeping yourself as an editor
+1. Verify the Manydeposits now owns the work
+1. Verify that you still have edit access to the work
+
 ### Collaborate on Private Work
 1. Log in as Professor Manydeposits
 1. Create a private work with many files attached
