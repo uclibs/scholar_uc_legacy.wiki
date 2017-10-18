@@ -42,6 +42,13 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Verify all metadata displays correctly
 1. Delete Work
 
+### Batch Uploads
+1. Navigate to Works > Batch Create
+1. Add a couple files
+1. Fill out all the metadata fields
+1. Click Save
+1. Verify the works were properly created
+
 ### Create Collection and Share
 1. Log in as yourself
 1. Create a collection
