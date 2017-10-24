@@ -1,6 +1,6 @@
 After UCIT has created a new server, the following steps must be completed manually *before* deploying the Puppet scripts.
 
-1. Get the latest updates: sudo yum update
+1. Get the latest updates:<br />`sudo yum update`
 
 1. Install packages needed my Puppet: sudo yum install openssl-devel zlib-devel gcc gcc-c++ git
 
