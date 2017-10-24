@@ -51,3 +51,18 @@ After UCIT has created a new server, the following steps must be completed manua
 
 1. Reboot
 <br />`sudo reboot`
+
+### Deploying Puppet scripts
+1. `cd ~`
+
+1. Clone the scholar-puppet-vagrant repo:
+<br />`git clone https://git.uc.edu/UCLIBS/scholar-puppet-vagrant.git`
+<br />`cd scholar-puppet-vagrant`
+<br />`git checkout scholar-3-update`
+
+1. Try a *test* deploy (this won't make any actual changes)
+<br />`sudo puppet apply --modulepath=~/scholar-puppet-vagrant/modules --verbose --debug --noop ~/scholar-puppet-vagrant/environments/test/manifests/default.pp
+
+1. If there are no errors, run the command again without the `--noop` option
+<br />`sudo puppet apply --modulepath=~/scholar-puppet-vagrant/modules --verbose --debug ~/scholar-puppet-vagrant/environments/test/manifests/default.pp
+
