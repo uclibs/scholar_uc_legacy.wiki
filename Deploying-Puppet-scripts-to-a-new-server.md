@@ -24,7 +24,7 @@ After UCIT has created a new server, the following steps must be completed manua
 1. Relax restrictions for using sudo: 
 <br />`sudo chmod u+w /etc/sudoers`
 <br />`sudo vim /etc/sudoers`
-(comment out this line: `Defaults    requiretty`)`
+(comment out this line: `Defaults    requiretty`)
 <br />`sudo chmod u-w /etc/sudoers`
 
 1. Stop and disable the firewall service:
