@@ -33,21 +33,21 @@ After UCIT has created a new server, the following steps must be completed manua
 
 1. Set SELinux to permissive mode
 <br />`sudo vim /etc/selinux/config`
-- SELINUX=permissive
-- reboot server
+<br /> Set `SELINUX=permissive`
 
 1. Add the server's hostname to the hosts files
-Add hostname to end of ipv4 and ipv6 lines of /etc/hosts
+<br />`sudo vim /etc/hosts`
+<br />Add the server's hostname to end of both the ipv4 and ipv6 lines
 
 1. Configure Postfix
-Configure postfix
-- Edit /etc/postfix/main.cf: inet_protocols = ipv4
-- sudo systemctl start postfix.service
-- 
+<br />`sudo vim /etc/postfix/main.cf`
+<br />Set `inet_protocols = ipv4` and save
+<br />`sudo systemctl start postfix.service`
 
-1. create users
-Manually create tomcat and scholar users with correct UID and GID
-- sudo useradd -u 498 tomcat
-- sudo groupadd -g 500 tomcat
+1. If users with specific UIDs or GIDs are needed, manually create them
+<br />These are typically the `tomcat` or `scholar` users
+<br />`sudo useradd -u 498 tomcat`
+<br />`sudo groupadd -g 500 tomcat`
 
 1. Reboot
+<br />`sudo reboot`
