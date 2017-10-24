@@ -2,11 +2,11 @@ After UCIT has created a new server, the following steps must be completed manua
 
 1. Get the latest updates:<br />`sudo yum update`
 
-1. Install packages needed my Puppet: sudo yum install openssl-devel zlib-devel gcc gcc-c++ git
+1. Install packages needed my Puppet:<br />`sudo yum install openssl-devel zlib-devel gcc gcc-c++ git`
 
-1. Install ruby: wget http://digital.libraries.uc.edu/puppet/scholar/ruby-2.4.1.tar.gz
-tar -xzf ruby-2.4.1.tar.gz
-cd ruby
+1. Install ruby:<br />`wget http://digital.libraries.uc.edu/puppet/scholar/ruby-2.4.1.tar.gz`
+`tar -xzf ruby-2.4.1.tar.gz`
+`cd ruby`
 ./configure --prefix=/usr
 make
 sudo /usr/bin/make install
