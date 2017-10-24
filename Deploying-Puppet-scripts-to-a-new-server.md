@@ -66,5 +66,7 @@ sudo puppet apply --modulepath=~/scholar-puppet-vagrant/modules --verbose --debu
 ```
 
 1. If there are no errors, run the command again without the `--noop` option:
-<br />`sudo puppet apply --modulepath=~/scholar-puppet-vagrant/modules --verbose --debug ~/scholar-puppet-vagrant/environments/test/manifests/default.pp`
+```
+sudo puppet apply --modulepath=~/scholar-puppet-vagrant/modules --verbose --debug ~/scholar-puppet-vagrant/environments/test/manifests/default.pp
+```
 
