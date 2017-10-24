@@ -7,6 +7,7 @@ After UCIT has created a new server, the following steps must be completed manua
 <br />`sudo yum install openssl-devel zlib-devel gcc gcc-c++ git`
 
 1. Install ruby:
+<br />`cd ~`
 <br />`wget http://digital.libraries.uc.edu/puppet/scholar/ruby-2.4.1.tar.gz`
 <br />`tar -xzf ruby-2.4.1.tar.gz`
 <br />`cd ruby`
@@ -16,22 +17,22 @@ After UCIT has created a new server, the following steps must be completed manua
 <br />`ruby -v`
 
 1. Install Puppet:
-cd ~
-sudo gem install puppet -v 4.5.3
-puppet --version
+<br />`cd ~`
+<br />`sudo gem install puppet -v 4.5.3`
+<br />`puppet --version`
 
 1. Relax restrictions for using sudo: 
-sudo chmod u+w /etc/sudoers
-sudo vim /etc/sudoers
-(comment out this line: Defaults    requiretty)
-sudo chmod u-w /etc/sudoers
+<br />`sudo chmod u+w /etc/sudoers`
+<br />`sudo vim /etc/sudoers`
+(comment out this line: `Defaults    requiretty`)`
+<br />`sudo chmod u-w /etc/sudoers`
 
 1. Stop and disable the firewall service:
-sudo systemctl stop firewalld.service
-sudo systemctl disable firewalld.service
+<br />`sudo systemctl stop firewalld.service`
+<br />`sudo systemctl disable firewalld.service`
 
 1. Set SELinux to permissive mode
-sudo vim /etc/selinux/config
+<br />`sudo vim /etc/selinux/config`
 - SELINUX=permissive
 - reboot server
 
