@@ -13,6 +13,7 @@
 
 * Console Tasks
   * [Adding a version](adding-a-version)
+  * [New server setup with Puppet](Deploying-Puppet-scripts-to-a-new-server)
 
 ***
 
