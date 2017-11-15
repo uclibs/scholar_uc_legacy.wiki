@@ -32,3 +32,5 @@
     * Alternative in MySQL:<br />`drop database curate;`<br />`create database curate;`
 
 1. Restart the app (run this command on each of the load balanced servers):<br />`touch /srv/apps/curate_uc/tmp/restart.txt`
+
+1. Restart Sidekiq (run this command on each of the load balanced servers):<br />`script/restart_sidekiq.sh development (Use `production` for QA)
