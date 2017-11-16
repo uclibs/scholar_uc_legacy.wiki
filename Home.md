@@ -21,11 +21,12 @@
 * [Environment requirements](SUFIA-7-Developer-Notes)
 * [Scholar 3.x Server Environment Upgrade](Scholar-3.x-Server-Environment-Upgrade)
 * [New server setup with Puppet](Deploying-Puppet-scripts-to-a-new-server)
+* [How to wipe all content in Scholar 3](How-to-wipe-all-content-in-Scholar-3)
+
 
 ### Fedora
 * [Access Fedora Management Tools](../blob/2.x-stable/docs/Access-the-Fedora-Manager-Tools.md)
 * [Fedora Customization](../blob/2.x-stable/docs/Fedora-Customization.md)
-* [How to wipe all content in Scholar 3](How-to-wipe-all-content-in-Scholar-3)
 * ~~[How to Wipe All Content in Scholar and Fedora](../blob/2.x-stable/docs/How-to-Wipe-All-Content-in-Scholar-and-Fedora.md)~~
 * [Restarting Fedora on production/QA/dev](../blob/develop/docs/Restarting-Fedora-on-production,-QA,-or-dev.md)
 * [Accessing the Fedora Management Tools](../blob/2.x-stable/docs/Access-the-Fedora-Manager-Tools.md)
