@@ -70,3 +70,7 @@ sudo puppet apply --modulepath=~/scholar-puppet-vagrant/modules --verbose --debu
 sudo puppet apply --modulepath=~/scholar-puppet-vagrant/modules --verbose --debug ~/scholar-puppet-vagrant/environments/test/manifests/default.pp
 ```
 
+### After Puppet deploy
+1. Configure Shibboleth
+
+1. Customize the amount of RAM Solr uses 
