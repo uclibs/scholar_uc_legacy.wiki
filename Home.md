@@ -7,7 +7,7 @@
 * [Dashboard Documentation and Breakdown](Sufia-Dashboard--Documentation)
 
 ### Accounts
-* [Creating user accounts on production](../blob/2.x-stable/docs/Creating-user-accounts-on-production.md)
+* [Creating user accounts on production](Creating-user-accounts-on-production)
 * [Deleting user accounts](../blob/2.x-stable/docs/Deleting-user-accounts.md)
 * [Creating admin users](Administrative-User)
 
