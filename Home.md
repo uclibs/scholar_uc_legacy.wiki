@@ -7,13 +7,10 @@
 
 * Scholar app
   * [Scholar@UC-features-that-exist-in-2.x-but-not-3.x](Scholar@UC-features-that-exist-in-2.x-but-not-3.x)
-  * [Environment requirements](SUFIA-7-Developer-Notes)
   * [Beta environment](Scholar-Beta-Environment)
-  * [Scholar 3.x Server Environment Upgrade](Scholar-3.x-Server-Environment-Upgrade)
 
 * Console Tasks
   * [Adding a version](adding-a-version)
-  * [New server setup with Puppet](Deploying-Puppet-scripts-to-a-new-server)
 
 ***
 
@@ -33,6 +30,9 @@
 * [Server log information](../blob/2.x-stable/docs/Server-Log-Information.md)
 * [Server maintenance and updates](../blob/2.x-stable/docs/Server-Maintenance-and-Updates.md)
 * [Running Hailstorm Scans](../blob/2.x-stable/docs/Running-Hailstorm-Scans.md)
+* [Environment requirements](SUFIA-7-Developer-Notes)
+* [Scholar 3.x Server Environment Upgrade](Scholar-3.x-Server-Environment-Upgrade)
+* [New server setup with Puppet](Deploying-Puppet-scripts-to-a-new-server)
 
 ### Fedora
 * [Fedora4 migration tools](../blob/2.x-stable/docs/Fedora4-migration.md)
