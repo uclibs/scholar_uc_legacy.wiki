@@ -10,11 +10,8 @@
   * [Beta environment](Scholar-Beta-Environment)
 
 * Console Tasks
-  * [Adding a version](adding-a-version)
 
 ***
-
-## Scholar 2.X 
 
 ### Application
 * [Scholar@UC App Workflow](../blob/2.x-stable/docs/Scholar%40UC-App-Workflow.md)
@@ -25,6 +22,10 @@
 ### Accounts
 * [Creating user accounts on production](../blob/2.x-stable/docs/Creating-user-accounts-on-production.md)
 * [Deleting user accounts](../blob/2.x-stable/docs/Deleting-user-accounts.md)
+
+### Content
+  * [Adding a file version](adding-a-version)
+
 
 ### Server Environment
 * [Server log information](../blob/2.x-stable/docs/Server-Log-Information.md)
