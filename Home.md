@@ -3,13 +3,6 @@
   * [README](https://github.com/projecthydra/sufia/blob/master/README.md)
   * [7.3.0 Release Notes](https://github.com/projecthydra/sufia/releases/tag/v7.3.0)
   * [Dashboard Documentation and Breakdown](Sufia-Dashboard--Documentation)
-  * [Creating admin users](Administrative-User)
-
-* Scholar app
-  * [Scholar@UC-features-that-exist-in-2.x-but-not-3.x](Scholar@UC-features-that-exist-in-2.x-but-not-3.x)
-  * [Beta environment](Scholar-Beta-Environment)
-
-* Console Tasks
 
 ***
 
@@ -18,10 +11,12 @@
 * [Scholar@UC App Deployment Procedures](../blob/2.x-stable/docs/Scholar%40UC-App-Deployment-Procedures.md)
 * [Scholar@UC Test Script](Scholar@UC-Test-Script)
 * [Sandbox Application Updates](../blob/2.x-stable/docs/Sandbox-Application-Updates.md)
+* [Scholar-beta environment](Scholar-Beta-Environment)
 
 ### Accounts
 * [Creating user accounts on production](../blob/2.x-stable/docs/Creating-user-accounts-on-production.md)
 * [Deleting user accounts](../blob/2.x-stable/docs/Deleting-user-accounts.md)
+* [Creating admin users](Administrative-User)
 
 ### Content
   * [Adding a file version](adding-a-version)
