@@ -17,7 +17,7 @@
 ### Server Environment
 * [Server log information](Server-Log-Information)
 * [Server maintenance and updates](Server-Maintenance-and-Updates)
-* [Running Hailstorm Scans](../blob/2.x-stable/docs/Running-Hailstorm-Scans.md)
+* [Running QA Security Scans](Running-QA-Security-Scans)
 * [Environment requirements](SUFIA-7-Developer-Notes)
 * [Scholar 3.x Server Environment Upgrade](Scholar-3.x-Server-Environment-Upgrade)
 * [New server setup with Puppet](Deploying-Puppet-scripts-to-a-new-server)
