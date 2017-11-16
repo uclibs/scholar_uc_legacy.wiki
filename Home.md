@@ -24,7 +24,7 @@
 * [How to wipe all content in Scholar 3](How-to-wipe-all-content-in-Scholar-3)
 
 
-### Fedora
+### Fedora 3
 * [Access Fedora Management Tools](../blob/2.x-stable/docs/Access-the-Fedora-Manager-Tools.md)
 * [Fedora Customization](../blob/2.x-stable/docs/Fedora-Customization.md)
 * ~~[How to Wipe All Content in Scholar and Fedora](../blob/2.x-stable/docs/How-to-Wipe-All-Content-in-Scholar-and-Fedora.md)~~
