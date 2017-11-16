@@ -33,8 +33,6 @@
 ### Other
 * [Quick Reference](Quick-Reference)
 * [Content Manifest](content-manifest)
-* [Batch Import Ideas](../blob/2.x-stable/docs/Batch-Import-Ideas.md)
 * [Agile Team Process](../blob/2.x-stable/docs/Agile-Team-Process.md)
-* [Shibboleth/Name migration](../blob/2.x-stable/docs/shibboleth-name-migration.md)
 
 
