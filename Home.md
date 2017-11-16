@@ -15,7 +15,7 @@
   * [Adding a file version](adding-a-version)
 
 ### Server Environment
-* [Server log information](../blob/2.x-stable/docs/Server-Log-Information.md)
+* [Server log information](Server-Log-Information)
 * [Server maintenance and updates](../blob/2.x-stable/docs/Server-Maintenance-and-Updates.md)
 * [Running Hailstorm Scans](../blob/2.x-stable/docs/Running-Hailstorm-Scans.md)
 * [Environment requirements](SUFIA-7-Developer-Notes)
