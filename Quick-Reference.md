@@ -24,6 +24,10 @@
 ##### Delete a user
 * See https://github.com/uclibs/scholar_uc/wiki/Deleting-user-accounts
 
+##### Manually remove the default admin set from database/Fedora
+1. `AdminSet.find('admin_set/default').delete` 
+1. `ActiveFedora::Base.eradicate('admin_set/default')`
+
 ***
 
 ### Hydra
