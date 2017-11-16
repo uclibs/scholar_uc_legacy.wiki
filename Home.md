@@ -16,7 +16,7 @@
 
 ### Server Environment
 * [Server log information](Server-Log-Information)
-* [Server maintenance and updates](../blob/2.x-stable/docs/Server-Maintenance-and-Updates.md)
+* [Server maintenance and updates](Server-Maintenance-and-Updates)
 * [Running Hailstorm Scans](../blob/2.x-stable/docs/Running-Hailstorm-Scans.md)
 * [Environment requirements](SUFIA-7-Developer-Notes)
 * [Scholar 3.x Server Environment Upgrade](Scholar-3.x-Server-Environment-Upgrade)
