@@ -54,7 +54,7 @@
 
 1. If changes were made to the curate gem, update the Gemfile to point to the most recent commit in the curate master branch.
 
-1. Push the master and 2.x-stable branches to GitHub<br />`git checkout develop`<br />`git push origin develop`<br />`git checkout master`<br />`git push origin master`
+1. Push the master and develop branches to GitHub<br />`git checkout develop`<br />`git push origin develop`<br />`git checkout master`<br />`git push origin master`
 
 1. In the master branch, tag a new release in Git and push it to the remote<br />`git checkout master`<br />ex. `git tag -a v1.4.0 -m '10-01-2014'`<br />`git push --tags`
 
