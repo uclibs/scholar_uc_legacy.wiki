@@ -23,7 +23,6 @@
 * [New server setup with Puppet](Deploying-Puppet-scripts-to-a-new-server)
 
 ### Fedora
-* [Fedora4 migration tools](../blob/2.x-stable/docs/Fedora4-migration.md)
 * [Access Fedora Management Tools](../blob/2.x-stable/docs/Access-the-Fedora-Manager-Tools.md)
 * [Fedora Customization](../blob/2.x-stable/docs/Fedora-Customization.md)
 * [How to wipe all content in Scholar 3](How-to-wipe-all-content-in-Scholar-3)
