@@ -8,7 +8,7 @@
 
 ### Accounts
 * [Creating user accounts on production](Creating-user-accounts-on-production)
-* [Deleting user accounts](../blob/2.x-stable/docs/Deleting-user-accounts.md)
+* [Deleting user accounts](Deleting-user-accounts)
 * [Creating admin users](Administrative-User)
 
 ### Content
