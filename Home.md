@@ -44,7 +44,7 @@
 * [Accessing the Fedora Management Tools](../blob/2.x-stable/docs/Access-the-Fedora-Manager-Tools.md)
 
 ### Other
-* [Quick Reference](../blob/2.x-stable/docs/Quick-Reference.md)
+* [Quick Reference](Quick-Reference)
 * [Content Manifest](content-manifest)
 * [App files to review and customize](../blob/2.x-stable/docs/App-files-to-review-and-customize.md)
 * [Batch Import Ideas](../blob/2.x-stable/docs/Batch-Import-Ideas.md)
