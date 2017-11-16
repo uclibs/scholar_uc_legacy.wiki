@@ -1,17 +1,10 @@
-## Scholar 3.X
-* Sufia
-  * [README](https://github.com/projecthydra/sufia/blob/master/README.md)
-  * [7.3.0 Release Notes](https://github.com/projecthydra/sufia/releases/tag/v7.3.0)
-  * [Dashboard Documentation and Breakdown](Sufia-Dashboard--Documentation)
-
-***
-
 ### Application
 * [Scholar@UC App Workflow](../blob/2.x-stable/docs/Scholar%40UC-App-Workflow.md)
 * [Scholar@UC App Deployment Procedures](../blob/2.x-stable/docs/Scholar%40UC-App-Deployment-Procedures.md)
 * [Scholar@UC Test Script](Scholar@UC-Test-Script)
 * [Sandbox Application Updates](../blob/2.x-stable/docs/Sandbox-Application-Updates.md)
 * [Scholar-beta environment](Scholar-Beta-Environment)
+* [Dashboard Documentation and Breakdown](Sufia-Dashboard--Documentation)
 
 ### Accounts
 * [Creating user accounts on production](../blob/2.x-stable/docs/Creating-user-accounts-on-production.md)
@@ -20,7 +13,6 @@
 
 ### Content
   * [Adding a file version](adding-a-version)
-
 
 ### Server Environment
 * [Server log information](../blob/2.x-stable/docs/Server-Log-Information.md)
