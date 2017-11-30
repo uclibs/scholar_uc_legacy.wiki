@@ -73,7 +73,7 @@ sudo puppet apply --modulepath=/home/hortongn/scholar-puppet-vagrant/modules --v
 ### After Puppet deploy
 * Configure Shibboleth
 
-* Customize the amount of RAM Solr uses 
+* Customize the amount of RAM Solr uses (set `SOLR_JAVA_MEM` in /etc/default/solr.in.sh)
 
 ### After Puppet UCIT changes
 * Enable monthly reboots and RedHat patches
