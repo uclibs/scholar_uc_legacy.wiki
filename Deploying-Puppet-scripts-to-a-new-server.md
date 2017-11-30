@@ -74,3 +74,14 @@ sudo puppet apply --modulepath=~/scholar-puppet-vagrant/modules --verbose --debu
 1. Configure Shibboleth
 
 1. Customize the amount of RAM Solr uses 
+
+### After Puppet UCIT changes
+1. Enable monthly reboots and RedHat patches
+
+1. Enable alerts for low disk space
+
+1. Allow login for our department and UCIT staff
+
+1. Delete any unneeded VM snapshots
+
+1. Remove any older servers
