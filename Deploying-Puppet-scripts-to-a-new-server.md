@@ -62,12 +62,12 @@ After UCIT has created a new server, the following steps must be completed manua
 
 1. Try a *test* deploy (this won't make any actual changes):
 ```
-sudo puppet apply --modulepath=~/scholar-puppet-vagrant/modules --verbose --debug --noop ~/scholar-puppet-vagrant/environments/test/manifests/default.pp
+sudo puppet apply --modulepath=/home/hortongn/scholar-puppet-vagrant/modules --verbose --debug --noop /home/hortongn/scholar-puppet-vagrant/environments/test/manifests/default.pp
 ```
 
 1. If there are no errors, run the command again without the `--noop` option:
 ```
-sudo puppet apply --modulepath=~/scholar-puppet-vagrant/modules --verbose --debug ~/scholar-puppet-vagrant/environments/test/manifests/default.pp
+sudo puppet apply --modulepath=/home/hortongn/scholar-puppet-vagrant/modules --verbose --debug /home/hortongn/scholar-puppet-vagrant/environments/test/manifests/default.pp
 ```
 
 ### After Puppet deploy
