@@ -79,6 +79,8 @@ sudo puppet apply --modulepath=/home/hortongn/scholar-puppet-vagrant/modules --v
 
 * Configure Fedora logging location
 
+* Set up cron jobs
+
 ### After Puppet UCIT changes
 * Enable monthly reboots and RedHat patches
 
