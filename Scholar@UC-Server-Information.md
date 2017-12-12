@@ -1,5 +1,5 @@
 * Apache
-* [Fedora](#Fedora)
+* [Fedora](#fedora)
 * Fits
 * MySQL
 * Passenger
