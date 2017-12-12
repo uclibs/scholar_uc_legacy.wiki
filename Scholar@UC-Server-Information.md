@@ -76,3 +76,10 @@ _Processes background jobs like attaching files to works, characterization, and 
 * Imagemagick
 * ffmpeg
 * LibreOffice
+
+#### Web Interface
+* Tunnel to the web server
+   * Ex. `ssh vbbssh.ad.uc.edu -L 8000:libschqwl1:80`
+* Visit `http://localhost:8000`
+* Log in as an admin user
+* Visit `http://localhost:8000/sidekiq`
