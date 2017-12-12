@@ -81,5 +81,5 @@ _Processes background jobs like attaching files to works, characterization, and 
 1. Tunnel to the web server
    * Ex. `ssh vbbssh.ad.uc.edu -L 8000:libschqwl1:80`
 1. Visit `http://localhost:8000`
-1. Log in as an admin user
+1. Log in as a Scholar admin user
 1. Visit `http://localhost:8000/sidekiq`
