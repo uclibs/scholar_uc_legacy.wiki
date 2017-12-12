@@ -26,14 +26,21 @@ _Object store for content in Scholar@UC._
 * MySQL database
 
 #### Configuration
+* /mnt/hydra/fcrepo/etc/fcrepo_config.sh
+* /mnt/hydra/fcrepo/etc/fcrepo_variables.sh
 
 #### Logs
+* /mnt/hydra/fcrepo/logs
+* /opt/tomcat/logs
 
 #### Dependencies
 * Tomcat
+* Java
+* MySQL
 
 #### Web interface
-* Tunnel through vbbssh to fedora server: `ssh vbbssh.ad.uc.edu -L 8080:libschqfl1:8080`
+* Tunnel to the Fedora server:
+   * `ssh vbbssh.ad.uc.edu -L 8080:libschqfl1:8080`
 * In browser visit `http://localhost:8080/fedora`
 
 ***
