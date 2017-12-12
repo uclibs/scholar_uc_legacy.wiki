@@ -18,7 +18,7 @@
 ### Purge the app's rails database
 1. Log into the appropriate web server (dev or QA)
 
-1. Switch to the curate user:<br />`sudo su - curate`
+1. Switch to the scholar user:<br />`sudo su - scholar`
 
 1. Change to the app directory:<br />`cd /srv/apps/curate_uc`
 
