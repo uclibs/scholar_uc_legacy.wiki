@@ -12,5 +12,8 @@ Stop
 * `cd /srv/apps/curate_uc`
 * `script/kill_sidekiq.sh`
 
+Check if it's running
+* `ps -ef | grep sidekiq`
+
 Logs
 * /srv/apps/curate_uc/log/sidekiq.log
