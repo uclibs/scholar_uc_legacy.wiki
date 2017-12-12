@@ -1,3 +1,15 @@
+* Apache
+* Fedora
+* Fits
+* MySQL
+* Passenger
+* Redis
+* Shibboleth
+* Sidekiq
+* Solr
+
+***
+
 ### Fedora
 
 _Object store for content in Scholar@UC._
