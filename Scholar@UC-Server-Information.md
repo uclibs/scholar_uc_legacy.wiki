@@ -8,12 +8,22 @@ Runs on these servers
 * libschdal1
 
 Start
+* `sudo su - tomcat`
+* `/mnt/hydra/fcrepo/etc/fcrepo_start.sh`
 
 Stop
 
 Check if it's running
 
+Ports
+
+Configuration
+
 Logs
+
+Dependencies
+
+***
 
 ### Sidekiq
 
@@ -39,8 +49,18 @@ Stop
 Check if it's running
 * `ps -ef | grep sidekiq`
 
+Ports
+* (none)
+
 Configuration
 * /srv/apps/curate_uc/config/sidekiq.yml
 
 Logs
 * /srv/apps/curate_uc/log/sidekiq.log
+
+Dependencies
+* Redis
+* Fits
+* Imagemagick
+* ffmpeg
+* LibreOffice
