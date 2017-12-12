@@ -11,3 +11,6 @@ Stop
 * `sudo su - scholar`
 * `cd /srv/apps/curate_uc`
 * `script/kill_sidekiq.sh`
+
+Logs
+* /srv/apps/curate_uc/log/sidekiq.log
