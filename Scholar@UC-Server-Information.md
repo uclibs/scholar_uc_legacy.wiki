@@ -43,14 +43,14 @@ Web interface
 _Processes background jobs like attaching files to works, characterization, and creating derivatives._
 
 #### Runs on each web server
-* libschpwl1 & libschpwl2 (scholar.uc.edu)
-* libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
-* libschdwl1 (scholar-dev.uc.edu)
+1. libschpwl1 & libschpwl2 (scholar.uc.edu)
+1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+1. libschdwl1 (scholar-dev.uc.edu)
 
 #### Start
-* `sudo su - scholar`
-* `cd /srv/apps/curate_uc`
-* `script/restart_sidekiq.sh production` (use `development` on scholar-dev)
+1. `sudo su - scholar`
+1. `cd /srv/apps/curate_uc`
+1. `script/restart_sidekiq.sh production` (use `development` on scholar-dev)
 
 #### Stop
 * `sudo su - scholar`
@@ -78,8 +78,8 @@ _Processes background jobs like attaching files to works, characterization, and 
 * LibreOffice
 
 #### Web Interface
-* Tunnel to the web server
+1. Tunnel to the web server
    * Ex. `ssh vbbssh.ad.uc.edu -L 8000:libschqwl1:80`
-* Visit `http://localhost:8000`
-* Log in as an admin user
-* Visit `http://localhost:8000/sidekiq`
+1. Visit `http://localhost:8000`
+1. Log in as an admin user
+1. Visit `http://localhost:8000/sidekiq`
