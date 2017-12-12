@@ -38,7 +38,7 @@ _Object store for content in Scholar@UC._
 * Java
 * MySQL
 
-#### Web interface
+#### Web Interface
 * Tunnel to the Fedora server:
    * `ssh vbbssh.ad.uc.edu -L 8080:libschqfl1:8080`
 * In browser visit `http://localhost:8080/fedora`
@@ -90,3 +90,44 @@ _Processes background jobs like attaching files to works, characterization, and 
 1. Visit `http://localhost:8000`
 1. Log in as a Scholar admin user
 1. Visit `http://localhost:8000/sidekiq`
+
+***
+
+### Solr
+
+_Provides search indexing_
+
+#### Runs on these servers
+* libschpsl1 (scholar.uc.edu)
+* libschqsl1 (scholar-qa.uc.edu)
+* libschdal1 (scholar-dev.uc.edu)
+
+#### Start
+* `sudo service solr start`
+
+#### Stop
+* `sudo service solr stop`
+
+#### Check if it's running
+* `ps -ef | grep java | grep solr`
+
+#### Ports
+* 8983
+
+#### Data
+* /var/solr/data
+
+#### Configuration
+* /etc/default/solr.in.sh
+* /var/solr/data/collection1/conf
+
+#### Logs
+* /var/solr/logs
+
+#### Dependencies
+* Java
+
+#### Web Interface
+* Tunnel to the Fedora server:
+   * `ssh vbbssh.ad.uc.edu -L 8983:libschqsl1:8983`
+* In browser visit `http://localhost:8983`
