@@ -41,7 +41,7 @@ Start
 * `cd /srv/apps/curate_uc`
 * `script/restart_sidekiq.sh production` (use `development` on scholar-dev)
 
-Stop
+#### Stop
 * `sudo su - scholar`
 * `cd /srv/apps/curate_uc`
 * `script/kill_sidekiq.sh`
