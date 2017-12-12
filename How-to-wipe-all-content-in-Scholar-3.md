@@ -24,7 +24,7 @@
 
 1. Set the environment for bundler:<br />`export PATH=$PATH:/srv/apps/.gem/ruby/2.4.0/bin`
 
-1. Reset and migrate the database:<br />`bundle exec rake db:drop RAILS_ENV=development` (Use `production` for QA/prodution)<br />`bundle exec rake db:create RAILS_ENV=development` (Use `production` for QA/prodution)<br />`bundle exec rake db:migrate RAILS_ENV=development` (Use `production` for QA/prodution)
+1. Reset and migrate the database:<br />`bundle exec rake db:drop RAILS_ENV=development` (Use `production` for QA)<br />`bundle exec rake db:create RAILS_ENV=development` (Use `production` for QA)<br />`bundle exec rake db:migrate RAILS_ENV=development` (Use `production` for QA)
 
 1. Restart the app (run this command on each of the load balanced servers):<br />`touch /srv/apps/curate_uc/tmp/restart.txt`
 
