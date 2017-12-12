@@ -43,11 +43,9 @@ Web interface
 _Processes background jobs like attaching files to works, characterization, and creating derivatives._
 
 #### Runs on each web server
-* libschpwl1
-* libschpwl2
-* libschqwl1
-* libschqwl2
-* libschdwl1
+* libschpwl1 & libschpwl2 (scholar.uc.edu)
+* libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+* libschdwl1 (scholar-dev.uc.edu)
 
 #### Start
 * `sudo su - scholar`
