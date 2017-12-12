@@ -1,6 +1,6 @@
 ### Sidekiq
 
-Runs on each web server.  Processes background jobs like attaching files to works, characterization, and creating derivatives.
+_Runs on each web server.  Processes background jobs like attaching files to works, characterization, and creating derivatives._
 
 Start
 * `sudo su - scholar`
