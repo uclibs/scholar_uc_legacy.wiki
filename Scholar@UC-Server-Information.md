@@ -29,14 +29,14 @@ Dependencies
 
 _Processes background jobs like attaching files to works, characterization, and creating derivatives._
 
-Runs on each web server
+#### Runs on each web server
 * libschpwl1
 * libschpwl2
 * libschqwl1
 * libschqwl2
 * libschdwl1
 
-Start
+#### Start
 * `sudo su - scholar`
 * `cd /srv/apps/curate_uc`
 * `script/restart_sidekiq.sh production` (use `development` on scholar-dev)
@@ -46,19 +46,19 @@ Start
 * `cd /srv/apps/curate_uc`
 * `script/kill_sidekiq.sh`
 
-Check if it's running
+#### Check if it's running
 * `ps -ef | grep sidekiq`
 
-Ports
+#### Ports
 * (none)
 
-Configuration
+#### Configuration
 * /srv/apps/curate_uc/config/sidekiq.yml
 
-Logs
+#### Logs
 * /srv/apps/curate_uc/log/sidekiq.log
 
-Dependencies
+#### Dependencies
 * Redis
 * Fits
 * Imagemagick
