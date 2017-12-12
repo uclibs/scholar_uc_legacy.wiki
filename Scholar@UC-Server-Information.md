@@ -1,6 +1,30 @@
+### Fedora
+
+_Object store for content in Scholar@UC._
+
+Runs on these servers
+* libschpfl1
+* libschqfl1
+* libschdal1
+
+Start
+
+Stop
+
+Check if it's running
+
+Logs
+
 ### Sidekiq
 
-_Runs on each web server.  Processes background jobs like attaching files to works, characterization, and creating derivatives._
+_Processes background jobs like attaching files to works, characterization, and creating derivatives._
+
+Runs on each web server
+* libschpwl1
+* libschpwl2
+* libschqwl1
+* libschqwl2
+* libschdwl1
 
 Start
 * `sudo su - scholar`
@@ -14,6 +38,9 @@ Stop
 
 Check if it's running
 * `ps -ef | grep sidekiq`
+
+Configuration
+* /srv/apps/curate_uc/config/sidekiq.yml
 
 Logs
 * /srv/apps/curate_uc/log/sidekiq.log
