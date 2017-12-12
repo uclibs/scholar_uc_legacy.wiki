@@ -12,16 +12,29 @@ Start
 * `/mnt/hydra/fcrepo/etc/fcrepo_start.sh`
 
 Stop
+* `sudo su - tomcat`
+* `/opt/tomcat/bin/shutdown.sh`
 
 Check if it's running
+* `ps -ef | grep java | grep fcrepo`
 
 Ports
+* 8080
+
+Data
+* /mnt/hydra/fcrepo/data
+* MySQL database
 
 Configuration
 
 Logs
 
 Dependencies
+* Tomcat
+
+Web interface
+* Tunnel through vbbssh to fedora server: `ssh vbbssh.ad.uc.edu -L 8080:libschqfl1:8080`
+* In browser visit `http://localhost:8080/fedora`
 
 ***
 
