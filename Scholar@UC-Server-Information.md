@@ -54,6 +54,7 @@ _Processes background jobs like attaching files to works, characterization, and 
 
 #### Configuration
 * /srv/apps/curate_uc/config/sidekiq.yml
+* /srv/apps/curate_uc/script/restart_sidekiq.sh (last line)
 
 #### Logs
 * /srv/apps/curate_uc/log/sidekiq.log
