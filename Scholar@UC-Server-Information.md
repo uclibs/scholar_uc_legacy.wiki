@@ -5,8 +5,8 @@
 * Passenger
 * Redis
 * Shibboleth
-* Sidekiq
-* Solr
+* [Sidekiq](#sidekiq)
+* [Solr](#solr)
 
 ***
 
