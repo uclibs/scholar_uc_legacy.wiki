@@ -47,7 +47,7 @@ _Processes background jobs like attaching files to works, characterization, and 
 * `script/kill_sidekiq.sh`
 
 #### Check if it's running
-* `ps -ef | grep sidekiq`
+* `ps aux | grep sidekiq | grep busy | grep -v grep`
 
 #### Ports
 * (none)
