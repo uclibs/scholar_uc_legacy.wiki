@@ -3,15 +3,11 @@
 
 1. Switch to the Tomcat user:<br />`sudo su - tomcat`
 
-1. Stop Tomcat:<br />`/opt/apache-tomcat-8.5.16/bin/shutdown.sh`
+1. Stop Tomcat:<br />`/opt/tomcat/bin/shutdown.sh`
 
-1. Delete Fedora content:<br />`rm -rf /mnt/hydra/fedora/*`
+1. Delete Fedora content:<br />`rm -rf /mnt/hydra/fcrepo/data/*`
 
-1. Set the Tomcat environment variables:<br />`export CATALINA_BASE="/opt/apache-tomcat-8.5.16"; export CATALINA_HOME="/opt/apache-tomcat-8.5.16"; export CATALINA_TMPDIR="/opt/apache-tomcat-8.5.16/temp"; export CLASSPATH="/opt/apache-tomcat-8.5.16/bin/bootstrap.jar:/opt/apache-tomcat-8.5.16/bin/tomcat-juli.jar"` 
-
-1. Set the Fedora environment variables:<br />`export JAVA_OPTS="-Dfcrepo.home=/mnt/hydra/fedora -Dfcrepo.modeshape.configuration=classpath:/config/file-simple/repository.json -Djava.awt.headless=true -XX:+UseG1GC -XX:+UseCompressedOops -XX:-UseLargePagesIndividualAllocation -XX:MaxPermSize=128M -Xms6000m -Xmx6000m -Djava.util.logging.config.file=/opt/apache-tomcat-8.5.16/conf/logging.properties -server"`
-
-1. Start Tomcat:<br />`/opt/apache-tomcat-8.5.16/bin/startup.sh`
+1. Start Fedora:<br />`/mnt/hydra/fcrepo/etc/fcrepo_start.sh`
 
 ### Clear the Solr index
 
