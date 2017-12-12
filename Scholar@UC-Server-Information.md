@@ -1,13 +1,13 @@
 ### Sidekiq
 
+Runs on each web server.  Processes background jobs like attaching files to works, characterization, and creating derivatives.
+
 Start
-* ssh into web server
 * `sudo su - scholar`
 * `cd /srv/apps/curate_uc`
 * `script/restart_sidekiq.sh production` (use `development` on scholar-dev)
 
 Stop
-* ssh into web server
 * `sudo su - scholar`
 * `cd /srv/apps/curate_uc`
 * `script/kill_sidekiq.sh`
