@@ -2,37 +2,37 @@
 
 _Object store for content in Scholar@UC._
 
-Runs on these servers
-* libschpfl1
-* libschqfl1
-* libschdal1
+#### Runs on these servers
+* libschpfl1 (scholar.uc.edu)
+* libschqfl1 (scholar-qa.uc.edu)
+* libschdal1 (scholar-dev.uc.edu)
 
-Start
+#### Start
 * `sudo su - tomcat`
 * `/mnt/hydra/fcrepo/etc/fcrepo_start.sh`
 
-Stop
+#### Stop
 * `sudo su - tomcat`
 * `/opt/tomcat/bin/shutdown.sh`
 
-Check if it's running
+#### Check if it's running
 * `ps -ef | grep java | grep fcrepo`
 
-Ports
+#### Ports
 * 8080
 
-Data
+#### Data
 * /mnt/hydra/fcrepo/data
 * MySQL database
 
-Configuration
+#### Configuration
 
-Logs
+#### Logs
 
-Dependencies
+#### Dependencies
 * Tomcat
 
-Web interface
+#### Web interface
 * Tunnel through vbbssh to fedora server: `ssh vbbssh.ad.uc.edu -L 8080:libschqfl1:8080`
 * In browser visit `http://localhost:8080/fedora`
 
