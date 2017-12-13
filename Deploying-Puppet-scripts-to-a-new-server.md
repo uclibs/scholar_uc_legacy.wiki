@@ -76,6 +76,11 @@ sudo puppet apply --modulepath=/home/hortongn/scholar-puppet-vagrant/modules --v
 * Customize the amount of RAM Solr uses (set `SOLR_JAVA_MEM` in /etc/default/solr.in.sh)
 
 * Set services to start at boot (if not already configured)
+   * Fedora
+   * Shibboleth
+   * Solr
+   * Redis
+   * Apache
 
 * Configure Fedora logging location
 
