@@ -3,7 +3,7 @@ After UCIT has created a new server, the following steps must be completed manua
 1. Get the latest updates:
 <br />`sudo yum update`
 
-1. Install packages needed my Puppet:
+1. Install packages needed by Puppet:
 <br />`sudo yum install openssl-devel zlib-devel gcc gcc-c++ git`
 
 1. Install ruby:
