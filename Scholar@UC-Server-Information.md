@@ -83,6 +83,8 @@ _Object store for content in Scholar@UC._
 
 ### Redis
 
+_In-memory data store.  Used by Scholar to manage background worker queues._
+
 #### Runs on each web server
 1. libschpwl1 & libschpwl2 (scholar.uc.edu)
 1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
