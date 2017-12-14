@@ -1,7 +1,7 @@
 * [Scholar](application)
 * Apache
 * [Fedora](#fedora)
-* Fits
+* [Fits](#fits)
 * MySQL
 * Passenger
 * [Redis](#redis)
@@ -110,6 +110,40 @@ _In-memory data store.  Used by Scholar to manage background worker queues._
 
 #### Dependencies
 * (none)
+
+***
+
+### Fits
+
+_Provides file characterization_
+
+#### Runs on each web server
+1. libschpwl1 & libschpwl2 (scholar.uc.edu)
+1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+1. libschdwl1 (scholar-dev.uc.edu)
+
+#### Start
+* (does not stay resident in memory)
+
+
+#### Stop
+* (does not stay resident in memory)
+
+
+#### Check if it's running
+* (does not stay resident in memory)
+
+#### Ports
+* (none)
+
+#### Configuration
+* (none)
+
+#### Logs
+* (none)
+
+#### Dependencies
+* Java
 
 ***
 
