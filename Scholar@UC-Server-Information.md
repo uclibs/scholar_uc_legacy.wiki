@@ -81,6 +81,21 @@ _Object store for content in Scholar@UC._
 
 ***
 
+### Redis
+
+#### Runs on each web server
+1. libschpwl1 & libschpwl2 (scholar.uc.edu)
+1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+1. libschdwl1 (scholar-dev.uc.edu)
+
+Start
+* `/usr/local/bin/redis-server --daemonize yes`
+
+Stop
+* `sudo kill `ps aux | grep 'redis-server' | grep -v grep | awk '{print $2}'``
+
+***
+
 ### Sidekiq
 
 _Processes background jobs like attaching files to works, characterization, and creating derivatives._
