@@ -92,7 +92,7 @@ Start
 * `/usr/local/bin/redis-server --daemonize yes`
 
 Stop
-* `sudo kill `ps aux | grep 'redis-server' | grep -v grep | awk '{print $2}'``
+* ``sudo kill `ps aux | grep 'redis-server' | grep -v grep | awk '{print $2}'` ``
 
 ***
 
