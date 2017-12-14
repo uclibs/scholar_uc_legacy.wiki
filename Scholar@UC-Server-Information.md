@@ -52,7 +52,7 @@ _Object store for content in Scholar@UC._
 
 #### Web Interface
 * Tunnel to the Fedora server:
-   * `ssh vbbssh.ad.uc.edu -L 8080:libschqfl1:8080`
+   * Ex. `ssh vbbssh.ad.uc.edu -L 8080:libschqfl1:8080`
 * In browser visit `http://localhost:8080/fedora`
 
 ***
@@ -141,5 +141,5 @@ _Provides search indexing_
 
 #### Web Interface
 * Tunnel to the Fedora server:
-   * `ssh vbbssh.ad.uc.edu -L 8983:libschqsl1:8983`
+   * Ex. `ssh vbbssh.ad.uc.edu -L 8983:libschqsl1:8983`
 * In browser visit `http://localhost:8983`
