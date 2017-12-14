@@ -1,5 +1,5 @@
 * [Scholar](application)
-* Apache
+* [Apache](#apache)
 * [Fedora](#fedora)
 * [Fits](#fits)
 * MySQL
@@ -31,6 +31,41 @@
 
 #### Logs
 * /srv/apps/curate_uc/log
+
+***
+
+### Apache
+
+_Web server_
+
+#### Runs on each web server
+1. libschpwl1 & libschpwl2 (scholar.uc.edu)
+1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+1. libschdwl1 (scholar-dev.uc.edu)
+
+#### Start
+* `sudo systemctl start httpd`
+
+#### Stop
+* `sudo systemctl stop httpd`
+
+#### Check if it's running
+* `sudo systemctl status httpd`
+
+#### Ports
+* 80
+* 443
+
+#### Configuration
+* /etc/httpd/
+* /etc/httpd/conf.d/25-scholar-qa.uc.edu.conf
+* /etc/httpd/conf.d/25-ssl-scholar-qa.uc.edu.conf
+
+#### Logs
+* /var/log/httpd/
+
+#### Dependencies
+* (none)
 
 ***
 
@@ -172,6 +207,9 @@ _Provides authentication via UC's Shibboleth_
 * /etc/shibboleth/
 * /etc/shibboleth/shibboleth2.xml
 * /etc/shibboleth/attribute-map.xml
+* /etc/httpd/conf.d/shib.conf
+* /etc/httpd/conf.d/25-scholar-qa.uc.edu.conf
+* /etc/httpd/conf.d/25-ssl-scholar-qa.uc.edu.conf
 
 #### Logs
 * /var/logs/shibboleth/
