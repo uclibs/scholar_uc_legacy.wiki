@@ -1,4 +1,4 @@
-* Scholar application
+* [Scholar](application)
 * Apache
 * [Fedora](#fedora)
 * Fits
