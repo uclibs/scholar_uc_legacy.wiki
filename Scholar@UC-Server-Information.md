@@ -5,7 +5,7 @@
 * MySQL
 * Passenger
 * [Redis](#redis)
-* Shibboleth
+* [Shibboleth](#shibboleth)
 * [Sidekiq](#sidekiq)
 * [Solr](#solr)
 
@@ -105,6 +105,41 @@ _Object store for content in Scholar@UC._
 
 #### Logs
 * (none)
+
+#### Dependencies
+* (none)
+
+***
+
+### Shibboleth
+
+_Provides authentication via UC's Shibboleth_
+
+#### Runs on each web server
+1. libschpwl1 & libschpwl2 (scholar.uc.edu)
+1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+1. libschdwl1 (scholar-dev.uc.edu)
+
+#### Start
+* `sudo systemctl start shibd`
+
+#### Stop
+* `sudo systemctl stop shibd`
+
+#### Check if it's running
+* `sudo systemctl status shibd`
+
+#### Ports
+* (none)
+
+#### Configuration
+* /etc/shibboleth/
+* /etc/shibboleth/shibboleth2.xml
+* /etc/shibboleth/attribute-map.xml
+
+#### Logs
+* /var/logs/shibboleth/
+* /var/logs/shibboleth-www/
 
 #### Dependencies
 * (none)
