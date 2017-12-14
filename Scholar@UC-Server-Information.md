@@ -93,7 +93,7 @@ _Object store for content in Scholar@UC._
 * 8080
 
 #### Data
-* /mnt/hydra/fcrepo/data
+* /mnt/hydra/fcrepo/data (Isilon)
 * MySQL database
 
 #### Configuration
@@ -101,7 +101,7 @@ _Object store for content in Scholar@UC._
 * /mnt/hydra/fcrepo/etc/fcrepo_variables.sh
 
 #### Logs
-* /mnt/hydra/fcrepo/logs
+* /mnt/hydra/fcrepo/logs (Isilon)
 * /opt/tomcat/logs
 
 #### Dependencies
