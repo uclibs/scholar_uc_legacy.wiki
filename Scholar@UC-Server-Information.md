@@ -4,7 +4,7 @@
 * Fits
 * MySQL
 * Passenger
-* Redis
+* [Redis](#redis)
 * Shibboleth
 * [Sidekiq](#sidekiq)
 * [Solr](#solr)
@@ -88,11 +88,26 @@ _Object store for content in Scholar@UC._
 1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
 1. libschdwl1 (scholar-dev.uc.edu)
 
-Start
+#### Start
 * `/usr/local/bin/redis-server --daemonize yes`
 
-Stop
+#### Stop
 * ``sudo kill `ps aux | grep 'redis-server' | grep -v grep | awk '{print $2}'` ``
+
+#### Check if it's running
+* `ps aux | grep 'redis-server' | grep -v grep`
+
+#### Ports
+* 6379
+
+#### Configuration
+* (none)
+
+#### Logs
+* (none)
+
+#### Dependencies
+* (none)
 
 ***
 
