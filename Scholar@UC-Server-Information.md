@@ -1,3 +1,4 @@
+* Scholar application
 * Apache
 * [Fedora](#fedora)
 * Fits
@@ -7,6 +8,29 @@
 * Shibboleth
 * [Sidekiq](#sidekiq)
 * [Solr](#solr)
+
+***
+
+### Scholar application
+
+#### Runs on each web server
+1. libschpwl1 & libschpwl2 (scholar.uc.edu)
+1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+1. libschdwl1 (scholar-dev.uc.edu)
+
+#### Restart the app
+1. `sudo su - scholar`
+1. touch `/srv/apps/curate_uc/tmp/restart.txt`
+
+#### Data
+* Fedora
+* MySQL database
+
+#### Configuration
+* /srv/apps/curate_uc/config
+
+#### Logs
+* /srv/apps/curate_uc/log
 
 ***
 
