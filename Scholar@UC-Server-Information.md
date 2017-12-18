@@ -150,6 +150,41 @@ _Provides file characterization_
 
 ***
 
+### Passenger
+
+_Application server_
+
+#### Runs on each web server
+1. libschpwl1 & libschpwl2 (scholar.uc.edu)
+1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+1. libschdwl1 (scholar-dev.uc.edu)
+
+#### Start
+* Starts with Apache
+
+#### Stop
+* Stops with Apache
+
+#### Check if it's running
+* `ps aux | grep 'Passenger' | grep -v grep`
+
+#### Ports
+* Whatever ports Apache uses
+
+#### Configuration
+* /etc/httpd/
+* /etc/httpd/conf.d/passenger.conf
+* /etc/httpd/conf.d/25-scholar-qa.uc.edu.conf
+* /etc/httpd/conf.d/25-ssl-scholar-qa.uc.edu.conf
+
+#### Logs
+* /var/log/httpd/
+
+#### Dependencies
+* Apache
+
+***
+
 ### Redis
 
 _In-memory data store.  Used by Scholar to manage background worker queues._
