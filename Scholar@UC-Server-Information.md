@@ -116,38 +116,6 @@ _Object store for content in Scholar@UC._
 
 ***
 
-### Redis
-
-_In-memory data store.  Used by Scholar to manage background worker queues._
-
-#### Runs on each web server
-1. libschpwl1 & libschpwl2 (scholar.uc.edu)
-1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
-1. libschdwl1 (scholar-dev.uc.edu)
-
-#### Start
-* `/usr/local/bin/redis-server --daemonize yes`
-
-#### Stop
-* ``sudo kill `ps aux | grep 'redis-server' | grep -v grep | awk '{print $2}'` ``
-
-#### Check if it's running
-* `ps aux | grep 'redis-server' | grep -v grep`
-
-#### Ports
-* 6379
-
-#### Configuration
-* (none)
-
-#### Logs
-* (none)
-
-#### Dependencies
-* (none)
-
-***
-
 ### Fits
 
 _Provides file characterization_
@@ -179,6 +147,38 @@ _Provides file characterization_
 
 #### Dependencies
 * Java
+
+***
+
+### Redis
+
+_In-memory data store.  Used by Scholar to manage background worker queues._
+
+#### Runs on each web server
+1. libschpwl1 & libschpwl2 (scholar.uc.edu)
+1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+1. libschdwl1 (scholar-dev.uc.edu)
+
+#### Start
+* `/usr/local/bin/redis-server --daemonize yes`
+
+#### Stop
+* ``sudo kill `ps aux | grep 'redis-server' | grep -v grep | awk '{print $2}'` ``
+
+#### Check if it's running
+* `ps aux | grep 'redis-server' | grep -v grep`
+
+#### Ports
+* 6379
+
+#### Configuration
+* (none)
+
+#### Logs
+* (none)
+
+#### Dependencies
+* (none)
 
 ***
 
