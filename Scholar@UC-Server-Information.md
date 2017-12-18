@@ -3,7 +3,7 @@
 * [Fedora](#fedora)
 * [Fits](#fits)
 * MySQL
-* Passenger
+* [Passenger](#passenger)
 * [Redis](#redis)
 * [Shibboleth](#shibboleth)
 * [Sidekiq](#sidekiq)
@@ -14,9 +14,9 @@
 ### Scholar application
 
 #### Runs on each web server
-1. libschpwl1 & libschpwl2 (scholar.uc.edu)
-1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
-1. libschdwl1 (scholar-dev.uc.edu)
+* libschpwl1 & libschpwl2 (scholar.uc.edu)
+* libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+* libschdwl1 (scholar-dev.uc.edu)
 
 #### Restart the app
 1. `sudo su - scholar`
@@ -39,9 +39,9 @@
 _Web server_
 
 #### Runs on each web server
-1. libschpwl1 & libschpwl2 (scholar.uc.edu)
-1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
-1. libschdwl1 (scholar-dev.uc.edu)
+* libschpwl1 & libschpwl2 (scholar.uc.edu)
+* libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+* libschdwl1 (scholar-dev.uc.edu)
 
 #### Start
 * `sudo systemctl start httpd`
@@ -121,9 +121,9 @@ _Object store for content in Scholar@UC._
 _Provides file characterization_
 
 #### Runs on each web server
-1. libschpwl1 & libschpwl2 (scholar.uc.edu)
-1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
-1. libschdwl1 (scholar-dev.uc.edu)
+* libschpwl1 & libschpwl2 (scholar.uc.edu)
+* libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+* libschdwl1 (scholar-dev.uc.edu)
 
 #### Start
 * (does not stay resident in memory)
@@ -155,9 +155,9 @@ _Provides file characterization_
 _Application server_
 
 #### Runs on each web server
-1. libschpwl1 & libschpwl2 (scholar.uc.edu)
-1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
-1. libschdwl1 (scholar-dev.uc.edu)
+* libschpwl1 & libschpwl2 (scholar.uc.edu)
+* libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+* libschdwl1 (scholar-dev.uc.edu)
 
 #### Start
 * Starts with Apache
@@ -190,9 +190,9 @@ _Application server_
 _In-memory data store.  Used by Scholar to manage background worker queues._
 
 #### Runs on each web server
-1. libschpwl1 & libschpwl2 (scholar.uc.edu)
-1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
-1. libschdwl1 (scholar-dev.uc.edu)
+* libschpwl1 & libschpwl2 (scholar.uc.edu)
+* libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+* libschdwl1 (scholar-dev.uc.edu)
 
 #### Start
 * `/usr/local/bin/redis-server --daemonize yes`
@@ -222,9 +222,9 @@ _In-memory data store.  Used by Scholar to manage background worker queues._
 _Provides authentication via UC's Shibboleth_
 
 #### Runs on each web server
-1. libschpwl1 & libschpwl2 (scholar.uc.edu)
-1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
-1. libschdwl1 (scholar-dev.uc.edu)
+* libschpwl1 & libschpwl2 (scholar.uc.edu)
+* libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+* libschdwl1 (scholar-dev.uc.edu)
 
 #### Start
 * `sudo systemctl start shibd`
@@ -260,9 +260,9 @@ _Provides authentication via UC's Shibboleth_
 _Processes background jobs like attaching files to works, characterization, and creating derivatives._
 
 #### Runs on each web server
-1. libschpwl1 & libschpwl2 (scholar.uc.edu)
-1. libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
-1. libschdwl1 (scholar-dev.uc.edu)
+* libschpwl1 & libschpwl2 (scholar.uc.edu)
+* libschqwl1 & libschqwl2 (scholar-qa.uc.edu)
+* libschdwl1 (scholar-dev.uc.edu)
 
 #### Start
 1. `sudo su - scholar`
