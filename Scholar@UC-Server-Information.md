@@ -1,4 +1,4 @@
-When troubleshooting problems with Scholar@UC, it's best to start by looking at the Scholar application logs.  The logs will often tell you if the problem is related to Fedora, Solr, Redis, etc.
+When troubleshooting problems with Scholar@UC, it's best to start by looking at the [Scholar application logs](#logs).  The logs will often tell you if the problem is related to Fedora, Solr, Redis, etc.
 
 ***
 
