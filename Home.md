@@ -15,7 +15,7 @@
   * [Adding a file version](adding-a-version)
 
 ### Server Environment
-* [Server details and troubleshooting](Scholar@UC-Server-Information)
+* **[Server details and troubleshooting](Scholar@UC-Server-Information)**
 * [Server log information](Server-Log-Information)
 * [Server maintenance and updates](Server-Maintenance-and-Updates)
 * [Running QA Security Scans](Running-QA-Security-Scans)
