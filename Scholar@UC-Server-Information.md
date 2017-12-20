@@ -2,7 +2,7 @@
 * [Apache](#apache)
 * [Fedora](#fedora)
 * [Fits](#fits)
-* MySQL
+* [MySQL (Fedora)](
 * [Passenger](#passenger)
 * [Redis](#redis)
 * [Shibboleth](#shibboleth)
@@ -147,6 +147,41 @@ _Provides file characterization_
 
 #### Dependencies
 * Java
+
+***
+
+### MySQL (Fedora)
+
+_Required by the Fedora application_
+
+#### Runs on these servers
+* libschpfl1 (scholar.uc.edu)
+* libschqfl1 (scholar-qa.uc.edu)
+* libschdal1 (scholar-dev.uc.edu)
+
+#### Start
+* `sudo systemctl start mysql.serevice`
+
+#### Stop
+* `sudo systemctl stop mysql.serevice`
+
+#### Check if it's running
+* `sudo systemctl status mysql.serevice`
+
+#### Ports
+* 3306
+
+#### Data
+* /mnt/hydra/fcrepo/mysql
+
+#### Configuration
+* /etc/my.cnf
+
+#### Logs
+* /var/log/mysqld.log
+
+#### Dependencies
+* (none)
 
 ***
 
