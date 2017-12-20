@@ -2,7 +2,7 @@
 * [Apache](#apache)
 * [Fedora](#fedora)
 * [Fits](#fits)
-* [MySQL (Fedora)](
+* [MySQL (Fedora)](#mysql-fedora)
 * [Passenger](#passenger)
 * [Redis](#redis)
 * [Shibboleth](#shibboleth)
