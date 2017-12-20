@@ -3,6 +3,7 @@
 * [Fedora](#fedora)
 * [Fits](#fits)
 * [MySQL (Fedora)](#mysql-fedora)
+* [MySQL (Scholar)](#mysql-scholar-app)
 * [Passenger](#passenger)
 * [Redis](#redis)
 * [Shibboleth](#shibboleth)
@@ -182,6 +183,19 @@ _Required by the Fedora application_
 
 #### Dependencies
 * (none)
+
+***
+
+### MySQL (Scholar app)
+
+_Required by the Scholar@UC Rails application_
+
+#### Runs on these servers
+* ucdbeil6 (scholar.uc.edu)
+* ucdbqil6 (scholar-qa.uc.edu)
+* ucdbdil7 (scholar-dev.uc.edu)
+
+These databases run on separate servers managed by UCIT.  We do not have the ability to ssh into the database servers.
 
 ***
 
