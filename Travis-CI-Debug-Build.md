@@ -26,6 +26,6 @@
 ```
 
 References:
-https://docs.travis-ci.com/user/running-build-in-debug-mode/
-https://github.com/travis-ci/travis.rb
-http://www.recursion.org/2016/12/13/connecting-to-travis-ci-build-container
+* https://docs.travis-ci.com/user/running-build-in-debug-mode/
+* https://github.com/travis-ci/travis.rb
+* http://www.recursion.org/2016/12/13/connecting-to-travis-ci-build-container
