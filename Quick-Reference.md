@@ -113,6 +113,10 @@
 
 ***
 
+### Travis-CI Debug Build
+
+See: https://github.com/uclibs/scholar_uc/wiki/Travis-CI-Debug-Build
+
 ### Miscellaneous 
 
 ##### Sync a copy of your local development files to Larry
