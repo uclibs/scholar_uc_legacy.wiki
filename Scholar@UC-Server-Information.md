@@ -28,8 +28,8 @@ When troubleshooting problems with Scholar@UC, it's best to start by looking at 
 1. touch `/srv/apps/curate_uc/tmp/restart.txt`
 
 #### Data
-* [Fedora](#fedora)
-* [MySQL database](#mysql-scholar-app)
+* [Fedora](#fedora) (content)
+* [MySQL database](#mysql-scholar-app) (users & misc.)
 
 #### Configuration
 * /srv/apps/curate_uc/config
