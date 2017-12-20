@@ -115,7 +115,7 @@
 
 ### Travis-CI Debug Build
 
-See: https://github.com/uclibs/scholar_uc/wiki/Travis-CI-Debug-Build
+* See: https://github.com/uclibs/scholar_uc/wiki/Travis-CI-Debug-Build
 
 ### Miscellaneous 
 
