@@ -25,6 +25,8 @@
     travis_run_after_script
 ```
 * Each debug build stays active for about 30 mins +1/2. Start over if need be.
+
+
 References:
 * https://docs.travis-ci.com/user/running-build-in-debug-mode/
 * https://github.com/travis-ci/travis.rb
