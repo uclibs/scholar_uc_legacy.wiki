@@ -19,12 +19,12 @@
     travis_run_before_install
     travis_run_install
     travis_run_before_script
-    travis_run_script --> This initiates "bundle exec rake ci". You can modify code before running this if need be.
+    travis_run_script --> This triggers "bundle exec rake ci". You can modify code before running this if need be.
     travis_run_after_success
     travis_run_after_failure
     travis_run_after_script
 ```
-
+* Each debug build stays active for about 30 mins +1/2. Start over if need be.
 References:
 * https://docs.travis-ci.com/user/running-build-in-debug-mode/
 * https://github.com/travis-ci/travis.rb
