@@ -24,7 +24,7 @@
     travis_run_after_failure
     travis_run_after_script
 ```
-* Each debug build stays active for about 30 mins +1/2. Start over if need be.
+* Each debug build session stays active for about 30 mins +1/2. Start over if need be.
 
 
 ### References:
