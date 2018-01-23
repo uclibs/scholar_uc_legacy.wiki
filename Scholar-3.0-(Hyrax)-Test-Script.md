@@ -49,6 +49,14 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Click Save
 1. Verify the works were properly created
 
+### Batch Edit (Dashboard)
+1. Navigate to My Works.
+1. Select Multiple works.
+1. Select Edit Selected.
+1. Change a metadata field.
+1. Save.
+1. Confirm change on all works.
+
 ### Create Collection and Share
 1. Log in as yourself
 1. Create a collection
