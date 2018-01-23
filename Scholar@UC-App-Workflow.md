@@ -1,5 +1,3 @@
-**Note:** If changes have been committed to the curate gem, be sure to merge them into the gem's master branch.
-
 1. Clone the scholar_uc repo<br />`git clone git@github.com:uclibs/scholar_uc.git`<br />`cd scholar_uc`
 
 1. Run the script to update the local config files.<br />`script/copy_config_local.sh`
@@ -51,8 +49,6 @@
 1. Complete the Change Management Form.
 
 1. Merge the **release** branch into the **master** branch AND the **develop** branch.<br />`git checkout release`<br />`git pull`<br />`git checkout master`<br />`git pull`<br />`git merge release`<br />`git checkout develop`<br />`git pull`<br />`git merge release`
-
-1. If changes were made to the curate gem, update the Gemfile to point to the most recent commit in the curate master branch.
 
 1. Push the master and develop branches to GitHub<br />`git checkout develop`<br />`git push origin develop`<br />`git checkout master`<br />`git push origin master`
 
