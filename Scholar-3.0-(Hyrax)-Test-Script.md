@@ -89,6 +89,9 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1. Add a highlighted work to your profile
 1. Remove the highlighted work from your profile
 
+### Embargo
+1.  Write up procedure
+
 ### Proxy
 1. Add "Professor Manydeposits" as a proxy to your account
 1. Log in as Professor Manydeposits
