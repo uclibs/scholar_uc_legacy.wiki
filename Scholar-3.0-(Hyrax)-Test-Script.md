@@ -92,6 +92,9 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 ### Embargo
 1.  Write up procedure
 
+### DOI
+1.  Write up procedure
+
 ### Proxy
 1. Add "Professor Manydeposits" as a proxy to your account
 1. Log in as Professor Manydeposits
