@@ -93,7 +93,8 @@ These tasks are usually performed on http://scholar-qa.uc.edu after a deployment
 1.  Write up procedure
 
 ### DOI
-1.  Write up procedure
+1.  Create Work with a manual DOI.
+1.  Change DOI and save work.
 
 ### Proxy
 1. Add "Professor Manydeposits" as a proxy to your account
