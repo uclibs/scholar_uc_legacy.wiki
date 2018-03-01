@@ -35,6 +35,7 @@
 ##### solr
 * Reindex: `bundle exec rake solr:reindex` (background workers need to be running)
 * Reindex via the Rails console: `ActiveFedora::Base.reindex_everything`
+* Remove a single item from the solr index: `ActiveFedora::SolrService.delete(id)`
 
 ***
 
