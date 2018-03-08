@@ -28,6 +28,7 @@
 ### Content
   * [Adding a file version](adding-a-version)
   * Content Swat Source Document
+  * API Harvest Document
 
 ### Server Environment
 * **[Server details and troubleshooting](Scholar@UC-Server-Information)**
