@@ -11,6 +11,7 @@
 
 ### Hyrax 2
 * Scholar application overwrites to hyrax gem.
+* Hyrax 2 Configuration Selections for Scholar 4
 * Features in Hyrax 1
 * Features in Hyrax 2
 * Features in Hyarax 2.1
