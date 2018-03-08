@@ -5,7 +5,8 @@
 * [Sandbox Application Updates](../blob/2.x-stable/docs/Sandbox-Application-Updates.md)
 * [Scholar-beta environment](Scholar-Beta-Environment)
 * [Dashboard Documentation and Breakdown](Sufia-Dashboard--Documentation)
-* Scholar 3 to Scholar 4 upgrade nots
+* Scholar 3 to Scholar 4 upgrade notes
+* Scholar API Guide
 
 
 ### Hyrax 2
