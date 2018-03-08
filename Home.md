@@ -6,6 +6,13 @@
 * [Scholar-beta environment](Scholar-Beta-Environment)
 * [Dashboard Documentation and Breakdown](Sufia-Dashboard--Documentation)
 
+
+### Hyrax 2
+* Scholar application overwrites to hyrax gem.
+* Features in Hyrax 1
+* Features in Hyrax 2
+* Features only in Scholar
+
 ### Accounts
 * [Creating user accounts on production](Creating-user-accounts-on-production)
 * [Deleting user accounts](Deleting-user-accounts)
