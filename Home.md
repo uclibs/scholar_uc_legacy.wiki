@@ -11,7 +11,13 @@
 * Scholar application overwrites to hyrax gem.
 * Features in Hyrax 1
 * Features in Hyrax 2
+* Features in Hyarax 2.1
 * Features only in Scholar
+
+### Samvera Documentation
+* Knowledgebase
+* Hyrax 1 to Hyrax 2 Migration Notes
+
 
 ### Accounts
 * [Creating user accounts on production](Creating-user-accounts-on-production)
