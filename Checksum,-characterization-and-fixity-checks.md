@@ -1,0 +1,17 @@
+## Fedora 
+
+* We can provide [see Example (4): Uploaded file with checksum](https://wiki.duraspace.org/display/FEDORA4x/RESTful+HTTP+API+-+Containers) multiple checksums for any given file while ingesting it, for Fedora to save them along with the file being ingested. All these checksums can be retrieved from Fedora. But, there is no configuration setting for Fedora to compute checksums apart from the default SHA-1 that it computes and stores in "premis:hasMessageDigest". "the underlying storage application (ModeShape) requires SHA-1 for internal management of binary resources. I do not believe that is something that can be configured-away... if that is what you are interested in determining." --Andrew Woods, Fedora Project.
+
+* "you have the option of providing any or all of the following digests for that resource: SHA-1, SHA-256, and/or MD5. If you provide any of these digests on-ingest, Fedora will internally calculate and verify a match with the provided digest(s).". We can update [see Example (2) Update default fixity algorithm:](https://wiki.duraspace.org/display/FEDORA4x/RESTful+HTTP+API+-+Containers) the default fixity algorithm such that if we provide any checksum other than SHA-1, Fedora will run fixity checks against the file by computing the checksum of given file using the algorithm stated in default fixity algorithm setting and compare it against the provided checksum on-ingest. 
+
+* We can [retrieve](https://fcrepo.github.io/fcrepo-specification/#persistence-fixity) just the stored checksums provided during ingest with upcoming Fedora 5.0 release, instead of entire content.
+
+* If you would like to fine tune Fedora by changing application configuration, refer [configuration](https://wiki.duraspace.org/display/FEDORA4x/Application+Configuration) page. Specifically look at configuration chain to understand various config files and their priority.
+
+## Resources
+
+* https://wiki.duraspace.org/display/FEDORA4x/RESTful+HTTP+API+-+Fixity
+* https://bibwild.wordpress.com/2017/05/01/exploring-and-planning-with-sufiahyraxfedora-fixity-validation/
+* https://wiki.duraspace.org/display/FEDORA4x/Fixity+Checking
+
+Will continue to update this page as and when I find more information.
