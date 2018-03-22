@@ -109,6 +109,9 @@ https://github.com/uclibs/scholar_uc/commit/fe5a8552a044c075c22e8d7fae5fa1b5fb7d
 
 1.  Adds Meta-tags for Google Scholar and twitter: https://github.com/uclibs/scholar_uc/commit/49d77e4ecd20f0d1a8773155d4c5576a9bf0bf13
 
+1.  Adds Sitemap : https://github.com/uclibs/scholar_uc/commit/bdea9bcafe11f84fbeed776dceeda565f04298aa
+
+
 
 **Fix**
 
@@ -183,6 +186,8 @@ https://github.com/uclibs/scholar_uc/commit/92d1b85163b38ae85c9fcaae9714fd342650
 1.  Fixes batch upload link : https://github.com/uclibs/scholar_uc/commit/24514b3671c2c8839aa10182050495c9e70d0ea6
 
 1.  Resolve Accessibility violations : https://github.com/uclibs/scholar_uc/commit/73665af958e50821357e776f53a00d811904c21d
+
+1.  Use simple_format to format description field : https://github.com/uclibs/scholar_uc/commit/2495d486288059a68f1e9ab06dfe26d00f49f9e3
  
 
 
