@@ -67,9 +67,8 @@ https://github.com/uclibs/scholar_uc/commit/a8f28e256bf5faef1e9326ff5ab64e14628d
 1.  DOI Minting: https://github.com/uclibs/scholar_uc/commit/fc9a593c050a699e86eab026cc275cddeb0681f2
 
 https://github.com/uclibs/scholar_uc/commit/e865b21839aa665f620665b6614b83361bb30a4f
-
 https://github.com/uclibs/scholar_uc/commit/ffd2f1f01457bb25f534a455e5b92b8ebc54af5d
-
+Refactor :https://github.com/uclibs/scholar_uc/commit/8e500ebed7dfd8993ad2003a8c6ff164f310598c
 1. Integrate Kaltura: https://github.com/uclibs/scholar_uc/commit/ab1e821c335d28224e14c0d41647621222ba09d4
 
 1. Use New Work page instead of Modal: https://github.com/uclibs/scholar_uc/commit/bb5506f279cc05341191d55ff905c627e124da52
@@ -195,6 +194,9 @@ https://github.com/uclibs/scholar_uc/commit/92d1b85163b38ae85c9fcaae9714fd342650
 1.  Removes locales from Social URL : https://github.com/uclibs/scholar_uc/commit/438a17bfa0da322e8bd8ba163e371594720ec79c
 
 1.  Adds submitter to collection show page : https://github.com/uclibs/scholar_uc/commit/ac44989aa8679484b7e1799a358ffc35bea981d2
+
+1.  Adds screen reader text to collection thumbnail:https://github.com/uclibs/scholar_uc/commit/b5a2a367e790acd7720b684057565efe42126520
+
  
 
 
