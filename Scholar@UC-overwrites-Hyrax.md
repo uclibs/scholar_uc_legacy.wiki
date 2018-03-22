@@ -173,6 +173,9 @@ https://github.com/uclibs/scholar_uc/commit/c75570b82619c4581a721474f159a8b73489
 1.  Override date_created with alt_date_created:
 https://github.com/uclibs/scholar_uc/commit/92d1b85163b38ae85c9fcaae9714fd3426505e3f
 
+1. Fix proxy deposit error : https://github.com/uclibs/scholar_uc/commit/92b5eb4d53baace9eb00b0a69007162dad89547f
+
+
 **UX**
 
 1.  Change catalog labels to be in sync with Work Show labels : https://github.com/uclibs/scholar_uc/commit/7a08e228f5f6834f94ed72172d7a6a433ccb717c
