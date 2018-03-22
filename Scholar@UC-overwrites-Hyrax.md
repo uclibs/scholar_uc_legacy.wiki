@@ -170,6 +170,9 @@ https://github.com/uclibs/scholar_uc/commit/c75570b82619c4581a721474f159a8b73489
 
 1.  Refactor Depositors controller into Hyrax: https://github.com/uclibs/scholar_uc/commit/f4c61fd0b4a3be65b86aae129af5bed215b73237
 
+1.  Override date_created with alt_date_created:
+https://github.com/uclibs/scholar_uc/commit/92d1b85163b38ae85c9fcaae9714fd3426505e3f
+
 **UX**
 
 1.  Change catalog labels to be in sync with Work Show labels : https://github.com/uclibs/scholar_uc/commit/7a08e228f5f6834f94ed72172d7a6a433ccb717c
