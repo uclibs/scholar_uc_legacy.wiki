@@ -112,6 +112,8 @@ https://github.com/uclibs/scholar_uc/commit/fe5a8552a044c075c22e8d7fae5fa1b5fb7d
 
 1.  Adds Object Manifest : https://github.com/uclibs/scholar_uc/commit/f911634b794fc9039878d52481db6dfb84add8b8
 
+1.  Adds College and Department to User lookup : https://github.com/uclibs/scholar_uc/commit/2f3215827299d069256b3d4d3b4f1006a17aad65
+
 
 **Fix**
 
@@ -179,6 +181,9 @@ https://github.com/uclibs/scholar_uc/commit/92d1b85163b38ae85c9fcaae9714fd342650
 1.  Fix proxy deposit error : https://github.com/uclibs/scholar_uc/commit/92b5eb4d53baace9eb00b0a69007162dad89547f
 
 1.  Fix integration with Google Analytics: https://github.com/uclibs/scholar_uc/commit/5e0b2ca467170912a26d3a3485ad2946cdc93e50
+
+1.  Fix facets on Dashboard : https://github.com/uclibs/scholar_uc/commit/ef1dd5c693ded9d339cb23591f82d6337310578e
+
 
 
 **UX**
