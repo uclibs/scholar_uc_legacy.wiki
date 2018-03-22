@@ -66,6 +66,10 @@ https://github.com/uclibs/scholar_uc/commit/a8f28e256bf5faef1e9326ff5ab64e14628d
 
 1.  DOI Minting: https://github.com/uclibs/scholar_uc/commit/fc9a593c050a699e86eab026cc275cddeb0681f2
 
+https://github.com/uclibs/scholar_uc/commit/e865b21839aa665f620665b6614b83361bb30a4f
+
+https://github.com/uclibs/scholar_uc/commit/ffd2f1f01457bb25f534a455e5b92b8ebc54af5d
+
 1. Integrate Kaltura: https://github.com/uclibs/scholar_uc/commit/ab1e821c335d28224e14c0d41647621222ba09d4
 
 1. Use New Work page instead of Modal: https://github.com/uclibs/scholar_uc/commit/bb5506f279cc05341191d55ff905c627e124da52
@@ -92,6 +96,8 @@ https://github.com/uclibs/scholar_uc/commit/110e4b07719c65ecc2902d754975455af5f1
 https://github.com/uclibs/scholar_uc/commit/125c114ea0e76b6074a5bcf1b5029667ab70b94a
 
 1.  Use Public instead of Open Access: https://github.com/uclibs/scholar_uc/commit/c280b8616d8c47c46a094570051a632358a4366e
+
+https://github.com/uclibs/scholar_uc/commit/fe5a8552a044c075c22e8d7fae5fa1b5fb7d5976
 
 1.  Disable Lease option: https://github.com/uclibs/scholar_uc/commit/d3e3c0dcfc37be3dc9fc9f151600c08e2ef7e8f5
 
