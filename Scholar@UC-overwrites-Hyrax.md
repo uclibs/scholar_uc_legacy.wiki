@@ -158,6 +158,8 @@ https://github.com/uclibs/scholar_uc/commit/c75570b82619c4581a721474f159a8b73489
 
 1.  Fix Browse_Everything redirect_url: https://github.com/uclibs/scholar_uc/commit/4374768498f3c34991f2f0ae3fd61ed32254fb0b
 
+1.  Fix routing from the contribute button on home page: https://github.com/uclibs/scholar_uc/commit/f85f74bd1981ed92d27ec0b8f171da503cfa4a05
+
 
 
 
