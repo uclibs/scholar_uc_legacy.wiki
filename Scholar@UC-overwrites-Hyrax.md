@@ -156,6 +156,9 @@ https://github.com/uclibs/scholar_uc/commit/c75570b82619c4581a721474f159a8b73489
 
 1.  Fix Collection counter: https://github.com/uclibs/scholar_uc/commit/e8ea34715b67af791b558a53ccf53ad38f63f19f
 
+1.  Fix Browse_Everything redirect_url: https://github.com/uclibs/scholar_uc/commit/4374768498f3c34991f2f0ae3fd61ed32254fb0b
+
+
 
 
 
