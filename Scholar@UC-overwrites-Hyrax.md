@@ -107,7 +107,7 @@ https://github.com/uclibs/scholar_uc/commit/fe5a8552a044c075c22e8d7fae5fa1b5fb7d
 
 1.  Implements Shibboleth Authnetication: https://github.com/uclibs/scholar_uc/commit/1b46db4d247e85e561f42ca7615836ac89c51aa8
 
-
+1.  Adds Meta-tags for Google Scholar and twitter: https://github.com/uclibs/scholar_uc/commit/49d77e4ecd20f0d1a8773155d4c5576a9bf0bf13
 
 
 **Fix**
