@@ -105,7 +105,7 @@ https://github.com/uclibs/scholar_uc/commit/fe5a8552a044c075c22e8d7fae5fa1b5fb7d
 
 1.  Adds avatars to collections: https://github.com/uclibs/scholar_uc/commit/d0b22d755ebf4a70a357d7e9fbf02d526e1c314b
 
-
+1.  Implements Shibboleth Authnetication: https://github.com/uclibs/scholar_uc/commit/1b46db4d247e85e561f42ca7615836ac89c51aa8
 
 
 
