@@ -154,6 +154,8 @@ https://github.com/uclibs/scholar_uc/commit/c75570b82619c4581a721474f159a8b73489
 
 1.  Fix proxy removal: https://github.com/uclibs/scholar_uc/commit/ea62db18b70c6a57762583ee871ae8d2b37516a0
 
+1.  Fix Collection counter: https://github.com/uclibs/scholar_uc/commit/e8ea34715b67af791b558a53ccf53ad38f63f19f
+
 
 
 
