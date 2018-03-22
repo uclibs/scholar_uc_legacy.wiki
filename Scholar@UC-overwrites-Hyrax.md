@@ -52,6 +52,8 @@ https://github.com/uclibs/scholar_uc/commit/a8f28e256bf5faef1e9326ff5ab64e14628d
 
 1. Adds Permalinks: https://github.com/uclibs/scholar_uc/commit/b53d158e4e87466927d644366b2c5b5b6d4f7649
 
+1. Omit locales in Permalinks: https://github.com/uclibs/scholar_uc/commit/5643f1137c2533ea3ea993670af47417d96640cf
+
 1. Show only contributers and non-admin in user list: https://github.com/uclibs/scholar_uc/commit/228d32332566b06084cb266c8cc24a60b7dddfe3
 
 1. Add multiple work types (Article, Document, Image, Video, ETD, Dataset, Student Work): https://github.com/uclibs/scholar_uc/commit/ed964b92724110186dc75e01b1505c30bcb6f471
