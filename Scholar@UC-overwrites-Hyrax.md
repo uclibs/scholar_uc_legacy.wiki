@@ -160,6 +160,9 @@ https://github.com/uclibs/scholar_uc/commit/c75570b82619c4581a721474f159a8b73489
 
 1.  Fix routing from the contribute button on home page: https://github.com/uclibs/scholar_uc/commit/f85f74bd1981ed92d27ec0b8f171da503cfa4a05
 
+1.  Refactor Depositors controller into Hyrax: https://github.com/uclibs/scholar_uc/commit/f4c61fd0b4a3be65b86aae129af5bed215b73237
+
+
 
 
 
