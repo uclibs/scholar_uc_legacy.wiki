@@ -111,6 +111,7 @@ https://github.com/uclibs/scholar_uc/commit/fe5a8552a044c075c22e8d7fae5fa1b5fb7d
 
 1.  Adds Sitemap : https://github.com/uclibs/scholar_uc/commit/bdea9bcafe11f84fbeed776dceeda565f04298aa
 
+1.  Adds Object Manifest : https://github.com/uclibs/scholar_uc/commit/f911634b794fc9039878d52481db6dfb84add8b8
 
 
 **Fix**
@@ -176,7 +177,9 @@ https://github.com/uclibs/scholar_uc/commit/c75570b82619c4581a721474f159a8b73489
 1.  Override date_created with alt_date_created:
 https://github.com/uclibs/scholar_uc/commit/92d1b85163b38ae85c9fcaae9714fd3426505e3f
 
-1. Fix proxy deposit error : https://github.com/uclibs/scholar_uc/commit/92b5eb4d53baace9eb00b0a69007162dad89547f
+1.  Fix proxy deposit error : https://github.com/uclibs/scholar_uc/commit/92b5eb4d53baace9eb00b0a69007162dad89547f
+
+1.  Fix integration with Google Analytics: https://github.com/uclibs/scholar_uc/commit/5e0b2ca467170912a26d3a3485ad2946cdc93e50
 
 
 **UX**
@@ -188,6 +191,10 @@ https://github.com/uclibs/scholar_uc/commit/92d1b85163b38ae85c9fcaae9714fd342650
 1.  Resolve Accessibility violations : https://github.com/uclibs/scholar_uc/commit/73665af958e50821357e776f53a00d811904c21d
 
 1.  Use simple_format to format description field : https://github.com/uclibs/scholar_uc/commit/2495d486288059a68f1e9ab06dfe26d00f49f9e3
+
+1.  Removes locales from Social URL : https://github.com/uclibs/scholar_uc/commit/438a17bfa0da322e8bd8ba163e371594720ec79c
+
+1.  Adds submitter to collection show page : https://github.com/uclibs/scholar_uc/commit/ac44989aa8679484b7e1799a358ffc35bea981d2
  
 
 
