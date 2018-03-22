@@ -180,6 +180,10 @@ https://github.com/uclibs/scholar_uc/commit/92d1b85163b38ae85c9fcaae9714fd342650
 
 1.  Change catalog labels to be in sync with Work Show labels : https://github.com/uclibs/scholar_uc/commit/7a08e228f5f6834f94ed72172d7a6a433ccb717c
 
+1.  Fixes batch upload link : https://github.com/uclibs/scholar_uc/commit/24514b3671c2c8839aa10182050495c9e70d0ea6
+
+1.  Resolve Accessibility violations : https://github.com/uclibs/scholar_uc/commit/73665af958e50821357e776f53a00d811904c21d
+ 
 
 
 
