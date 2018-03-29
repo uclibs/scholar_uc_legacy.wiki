@@ -13,6 +13,7 @@
 * [Scholar application overwrites to hyrax gem.](Scholar@UC-overwrites-Hyrax)
 * Hyrax 2 Configuration Selections for Scholar 4
 * Features in Hyrax 1
+* Features deprecated from Hyrax 1
 * Features in Hyrax 2
 * Features in Hyarax 2.1
 * Features only in Scholar
