@@ -19,8 +19,8 @@
 * Features only in Scholar
 
 ### Samvera Documentation
-* Knowledgebase
-* Hyrax 1 to Hyrax 2 Migration Notes
+* [Knowledgebase](http://samvera.github.io/)
+* [Hyrax 1.0.5 to Hyrax 2.0.0 Migration Notes](https://github.com/samvera/hyrax/releases/tag/v2.0.0)
 
 
 ### Accounts
