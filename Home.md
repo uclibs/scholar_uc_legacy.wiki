@@ -14,7 +14,7 @@
 * Hyrax 2 Configuration Selections for Scholar 4
 * Features in Hyrax 1
 * [Removed Deprecations from 1.x Release Series](Removed-Deprecations-from-1.x-Release-Series)
-* Features in Hyrax 2
+* [Features in Hyrax 2.0.0](Features-in-Hyrax-2.0.0)
 * Features in Hyarax 2.1
 * Features only in Scholar
 
