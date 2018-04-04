@@ -8,6 +8,13 @@
 
 * If you would like to fine tune Fedora by changing application configuration, refer [configuration](https://wiki.duraspace.org/display/FEDORA4x/Application+Configuration) page. Specifically look at configuration chain to understand various config files and their priority.
 
+## Hyrax
+
+* The checksum that we see on FileSet View page is the checksum computed during fileset ingest and the computed checksum is stored in Solr. There is a specific [job](https://github.com/samvera/hyrax/blob/master/app/jobs/characterize_job.rb) that runs when sidekiq is running that computes and stores the checksum along with other details like file title, page count etc...
+
+* The algorithm used to compute checksum is MD5. Checksum is stored in "original_checksum_tesim" solr field.
+
+
 ## Resources
 
 * https://wiki.duraspace.org/display/FEDORA4x/RESTful+HTTP+API+-+Fixity
