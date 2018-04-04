@@ -16,6 +16,8 @@
 
 <img width="1006" alt="screen shot 2018-04-04 at 2 01 53 pm" src="https://user-images.githubusercontent.com/2188493/38325806-1278c882-3812-11e8-8618-6ae5ed3f1be0.png">
 
+* As you can notice from the above screenshot, it also stores the SHA1 checksum (extracted from Fedora?).
+
 ## Resources
 
 * https://wiki.duraspace.org/display/FEDORA4x/RESTful+HTTP+API+-+Fixity
