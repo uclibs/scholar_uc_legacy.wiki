@@ -25,5 +25,6 @@
 * https://wiki.duraspace.org/display/FEDORA4x/RESTful+HTTP+API+-+Fixity
 * https://bibwild.wordpress.com/2017/05/01/exploring-and-planning-with-sufiahyraxfedora-fixity-validation/
 * https://wiki.duraspace.org/display/FEDORA4x/Fixity+Checking
+* https://projects.iq.harvard.edu/fits/fits-configuration-files
 
 Will continue to update this page as and when I find more information.
