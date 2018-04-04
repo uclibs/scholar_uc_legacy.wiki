@@ -55,5 +55,6 @@
 * [Quick Reference](Quick-Reference)
 * [Content Manifest](content-manifest)
 * [Agile Team Process](../blob/2.x-stable/docs/Agile-Team-Process.md)
+* [Checksum, characterization and fixity checks](https://github.com/uclibs/scholar_uc/wiki/Checksum,-characterization-and-fixity-checks)
 
 
