@@ -12,7 +12,7 @@
 
 * The checksum that we see on FileSet View page is the checksum computed during fileset ingest and the computed checksum is stored in Solr. There is a specific [job](https://github.com/samvera/hyrax/blob/master/app/jobs/characterize_job.rb) that runs when sidekiq is running that computes and stores the checksum along with other details like file title, page count etc...
 
-* When we talk about computed checksum above, it is done so by FITS. Because by default the checksum that FITS computes on any given file is MD5. There is no inbuilt mechanism for FITS to compute checksum other than MD5. Please look at [enable-checksum](https://projects.iq.harvard.edu/fits/fits-configuration-files) and also locate your local ~/fits-1.2.0/xml/fits.xml file for the respective configuration enable to true by default.
+* When we talk about computed checksum above, it is done so by FITS. Because by default the checksum that FITS computes on any given file is MD5, it is stored in solr and the same is displayed on FileSet view page. There is no inbuilt mechanism for FITS to compute checksum other than MD5. Please look at [enable-checksum](https://projects.iq.harvard.edu/fits/fits-configuration-files) and also locate your local ~/fits-1.2.0/xml/fits.xml file for the respective configuration enable to true by default.
 
 * The algorithm used to compute checksum is MD5 as already stated. Checksum is stored in "original_checksum_tesim" solr field.
 
