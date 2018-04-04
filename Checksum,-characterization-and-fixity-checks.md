@@ -14,6 +14,7 @@
 
 * The algorithm used to compute checksum is MD5. Checksum is stored in "original_checksum_tesim" solr field.
 
+<img width="1006" alt="screen shot 2018-04-04 at 2 01 53 pm" src="https://user-images.githubusercontent.com/2188493/38325806-1278c882-3812-11e8-8618-6ae5ed3f1be0.png">
 
 ## Resources
 
