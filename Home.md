@@ -7,7 +7,7 @@
 * [Dashboard Documentation and Breakdown](Sufia-Dashboard--Documentation)
 * Scholar 3 to Scholar 4 upgrade notes
 * Scholar API Guide
-* Features only in Scholar
+* [Features only in Scholar](Features-only-found-in-Scholar)
 
 
 ### Hyrax 2
