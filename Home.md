@@ -7,6 +7,7 @@
 * [Dashboard Documentation and Breakdown](Sufia-Dashboard--Documentation)
 * Scholar 3 to Scholar 4 upgrade notes
 * Scholar API Guide
+* Features only in Scholar
 
 
 ### Hyrax 2
@@ -16,7 +17,7 @@
 * [Removed Deprecations from 1.x Release Series](Removed-Deprecations-from-1.x-Release-Series)
 * [Features in Hyrax 2.0.0](Features-in-Hyrax-2.0.0)
 * [Features in Hyrax 2.1](https://github.com/samvera/sufia/wiki/Feature-matrix)
-* Features only in Scholar
+
 
 ### Samvera Documentation
 * [Knowledgebase](http://samvera.github.io/)
