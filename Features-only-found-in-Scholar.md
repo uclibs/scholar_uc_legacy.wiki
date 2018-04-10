@@ -1,7 +1,7 @@
 * Featured Collections
 * Recaptcha
 * Permalinks
-* User List
+* User List (exposed)
 * ORCID Integration
 * License Chooser Widget
 * DOI Minting
