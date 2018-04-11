@@ -20,7 +20,7 @@
 
 <img width="1006" alt="screen shot 2018-04-04 at 2 01 53 pm" src="https://user-images.githubusercontent.com/2188493/38325806-1278c882-3812-11e8-8618-6ae5ed3f1be0.png">
 
-* As you can notice from the above screenshot, it also stores the SHA1 checksum (extracted from Fedora?).
+* As you can notice from the above screenshot, Hyrax characterization job not only stores MD5 checksum but also stores SHA1 extracted from Fedora. We can display SHA1 on FileSet show page. If we need to SHA256, we will have to implement our own jobs to compute and store the same.
 
 ## Resources
 
