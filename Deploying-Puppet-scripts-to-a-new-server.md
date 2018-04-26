@@ -72,6 +72,12 @@ sudo puppet apply --modulepath=/home/hortongn/scholar-puppet-vagrant/modules --v
 
 ### After Puppet deploy
 * Configure Shibboleth
+    * create /etc/httpd/conf.d/shib.conf
+        * Contents: `LoadModule mod_shib /usr/lib64/shibboleth/mod_shib_24.so`
+    * Copy shibboleth2.xml and attribute-map.xml from old server to /etc/shibboleth
+    * Copy sp-cert.pem and sp-key.pem from old server to /etc/shibboleth
+    * Add the `<Location /Shibboleth.sso>` and `<Location /users/auth/shibboleth/callback>` sections to the /etc/httpd/conf.d/25-* files
+    * sudo systemctl enable shibd.service
 
 * Customize the amount of RAM Solr uses (set `SOLR_JAVA_MEM` in /etc/default/solr.in.sh)
 
