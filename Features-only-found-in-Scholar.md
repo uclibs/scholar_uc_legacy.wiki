@@ -6,3 +6,4 @@
 * License Chooser Widget
 * DOI Minting
 * Work Type Manager Role (ETD)
+* Browse
