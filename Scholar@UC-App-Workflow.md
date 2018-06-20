@@ -44,7 +44,7 @@
 
 1. If a security scan is needed wipe content, create a scanning account, and request a scan
 
-- [] Run through the manual test script on the QA or dev server
+1. Run through the manual test script on the QA or dev server
 
 1. Update the **CHANGELOG.md** with changes for this release
 
