@@ -30,8 +30,6 @@
 
 1. Close the resolved issue.
 
-1. Update the **CHANGELOG.md** with changes for this release
-
 1. [Deploy to dev server] (Scholar@UC-App-Deployment-Procedures)
 
 1. Create a **release** branch based on the **develop** branch.<br />`git checkout -b release`
@@ -42,11 +40,13 @@
 
 1. [Deploy to QA server] (Scholar@UC-App-Deployment-Procedures)
 
-1. Run through the [test script] (Scholar@UC-Test-Script) on the QA server
-
-1. Complete the Risk Assessment and determine if a hailstorm scan is needed.
-
 1. Complete the Change Management Form.
+
+1. If a security scan is needed wipe content, create a scanning account, and request a scan
+
+- [] Run through the manual test script on the QA or dev server
+
+1. Update the **CHANGELOG.md** with changes for this release
 
 1. Merge the **release** branch into the **master** branch AND the **develop** branch.<br />`git checkout release`<br />`git pull`<br />`git checkout master`<br />`git pull`<br />`git merge release`<br />`git checkout develop`<br />`git pull`<br />`git merge release`
 
