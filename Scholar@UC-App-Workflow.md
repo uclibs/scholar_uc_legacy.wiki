@@ -56,6 +56,8 @@
 
 1. [Deploy to production server] (Scholar@UC-App-Deployment-Procedures) (**after change request has been approved**)
 
+1. Make any needed changes to the server environment (cron jobs, etc.)
+
 1. Post announcement to ScholarBlog
 
 1. Delete the local and remote **release** branches.<br />`git branch -d release`<br />`git push origin :release`
