@@ -10,15 +10,19 @@ new_depositor = "test1@example.com"
 def update_depositor(work_ids, new_depositor)
   work_ids.each do |id|
     work = Hyrax::WorkRelation.new.find(id)
+
     old_depositor = work.depositor
     work.depositor = new_depositor
+
     work.edit_users =- [old_depositor]
-    work.apply_depositor_metadata
+    work.edit_users =+ [new_depositor]
+
     work.save
 
     work.file_sets.each do |fs|
       fs.depositor = new_depositor
       fs.edit_users =- [old_depositor]
+      fs.edit_users =+ [new_depositor]
       fs.save
     end
   end
