@@ -35,7 +35,7 @@ When troubleshooting problems with Scholar@UC, it's best to start by looking at 
 * /srv/apps/curate_uc/config
 
 #### Logs
-* /srv/apps/curate_uc/log
+* /srv/apps/curate_uc/log (this is a symlink on both load balanced servers to /mnt/common/scholar-logs/)
 
 ***
 
