@@ -30,6 +30,8 @@
 
 1. Reset and migrate the database:<br />`bundle exec rake db:drop RAILS_ENV=development` (Use `production` and `DISABLE_DATABASE_ENVIRONMENT_CHECK=1` for QA)<br />`bundle exec rake db:create RAILS_ENV=development` (Use `production` for QA)<br />`bundle exec rake db:migrate RAILS_ENV=development` (Use `production` for QA)
 
+1. Delete the contents of the following directories:<br />`rm -rf /mnt/common/scholar-derivatives/*`<br />`rm -rf /mnt/common/scholar-public-uploads/*`<br />`rm -rf /mnt/common/scholar-riif-cache/*`<br />`rm -rf /mnt/common/scholar-temp-uploads/*`<br />`rm -rf /mnt/common/avatars/*`
+
 1. Restart the app (run this command on each of the load balanced servers):<br />`touch /srv/apps/curate_uc/tmp/restart.txt`
 
 1. Restart Sidekiq (run this command on each of the load balanced servers):<br />`script/restart_sidekiq.sh development` (Use `production` for QA)
