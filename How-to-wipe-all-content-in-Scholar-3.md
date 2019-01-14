@@ -32,6 +32,8 @@
 
 1. Delete the contents of the following directories:<br />`rm -rf /mnt/common/scholar-derivatives/*`<br />`rm -rf /mnt/common/scholar-public-uploads/*`<br />`rm -rf /mnt/common/scholar-riif-cache/*`<br />`rm -rf /mnt/common/scholar-temp-uploads/*`<br />`rm -rf /mnt/common/avatars/*`
 
+1. Create the default admin set:<br />`bundle exec rails hyrax:default_admin_set:create RAILS_ENV=development` (Use `production` for QA)
+
 1. Create the default collection types:<br />`bundle exec rails hyrax:default_collection_types:create RAILS_ENV=development` (Use `production` for QA)
 
 1. Restart the app (run this command on each of the load balanced servers):<br />`touch /srv/apps/curate_uc/tmp/restart.txt`
