@@ -17,11 +17,8 @@
 * [Features in Hyrax 2.0.0](Features-in-Hyrax-2.0.0)
 * [Features in Hyrax 2.1](https://github.com/samvera/sufia/wiki/Feature-matrix)
 
-
 ### Samvera Documentation
-* [Knowledgebase](http://samvera.github.io/)
 * [Hyrax 1.0.5 to Hyrax 2.0.0 Migration Notes](https://github.com/samvera/hyrax/releases/tag/v2.0.0)
-
 
 ### Accounts
 * [Creating user accounts on production](Creating-user-accounts-on-production)
