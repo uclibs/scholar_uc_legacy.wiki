@@ -2,7 +2,6 @@
 
 ### Application
 * [Scholar@UC App Deployment Procedures](https://github.com/uclibs/scholar_uc/blob/2.x-stable/docs/Scholar%40UC%20App%20Deployment%20Procedures.md)
-* [Scholar@UC Test Script](Scholar@UC-Test-Script)
 * [Sandbox Application Updates](../blob/2.x-stable/docs/Sandbox-Application-Updates.md)
 * [Scholar-beta environment](Scholar-Beta-Environment)
 * [Dashboard Documentation and Breakdown](Sufia-Dashboard--Documentation)
