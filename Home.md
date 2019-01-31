@@ -5,17 +5,17 @@
 * [Sandbox Application Updates](../blob/2.x-stable/docs/Sandbox-Application-Updates.md)
 * [Scholar-beta environment](Scholar-Beta-Environment)
 * [Dashboard Documentation and Breakdown](Sufia-Dashboard--Documentation)
-* Scholar 3 to Scholar 4 upgrade notes
+* Scholar 3 to Scholar 4 upgrade notes 
 * Scholar API Guide
-* [Features only in Scholar](Features-only-found-in-Scholar)
+* [Features only in Scholar](Features-only-found-in-Scholar) *
 * [Scholar application overwrites to hyrax gem.](Scholar@UC-overwrites-Hyrax)
 
 ### Hyrax 2
 * [Hyrax 2 Configuration Selections for Scholar 4](Scholar-Hyrax-2-Configuration-Options)
-* [Features in Hyrax 1](https://github.com/samvera/sufia/wiki/Feature-matrix)
-* [Removed Deprecations from 1.x Release Series](Removed-Deprecations-from-1.x-Release-Series)
-* [Features in Hyrax 2.0.0](Features-in-Hyrax-2.0.0)
-* [Features in Hyrax 2.1](https://github.com/samvera/sufia/wiki/Feature-matrix)
+* [Features in Hyrax 1](https://github.com/samvera/sufia/wiki/Feature-matrix) *
+* [Removed Deprecations from 1.x Release Series](Removed-Deprecations-from-1.x-Release-Series) *
+* [Features in Hyrax 2.0.0](Features-in-Hyrax-2.0.0) *
+* [Features in Hyrax 2.1](https://github.com/samvera/sufia/wiki/Feature-matrix) *
 
 ### Samvera Documentation
 * [Hyrax 1.0.5 to Hyrax 2.0.0 Migration Notes](https://github.com/samvera/hyrax/releases/tag/v2.0.0)
