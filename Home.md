@@ -21,7 +21,6 @@
 * [Hyrax 1.0.5 to Hyrax 2.0.0 Migration Notes](https://github.com/samvera/hyrax/releases/tag/v2.0.0) *
 
 ### Accounts
-* [Creating user accounts on production](Creating-user-accounts-on-production)
 * [Deleting user accounts](Deleting-user-accounts)
 * [Creating admin users](Administrative-User)
 
