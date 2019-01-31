@@ -3,12 +3,12 @@
 ### Application
 * [Scholar@UC App Deployment Procedures](https://github.com/uclibs/scholar_uc/blob/2.x-stable/docs/Scholar%40UC%20App%20Deployment%20Procedures.md)
 * [Sandbox Application Updates](../blob/2.x-stable/docs/Sandbox-Application-Updates.md)
-* [Scholar-beta environment](Scholar-Beta-Environment)
+* [Scholar-beta environment](Scholar-Beta-Environment) *
 * [Dashboard Documentation and Breakdown](Sufia-Dashboard--Documentation)
-* Scholar 3 to Scholar 4 upgrade notes 
+* Scholar 3 to Scholar 4 upgrade notes *
 * Scholar API Guide
 * [Features only in Scholar](Features-only-found-in-Scholar) *
-* [Scholar application overwrites to hyrax gem.](Scholar@UC-overwrites-Hyrax)
+* [Scholar application overwrites to hyrax gem.](Scholar@UC-overwrites-Hyrax) *
 
 ### Hyrax 2
 * [Hyrax 2 Configuration Selections for Scholar 4](Scholar-Hyrax-2-Configuration-Options) *
