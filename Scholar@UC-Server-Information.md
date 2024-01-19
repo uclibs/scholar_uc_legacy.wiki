@@ -391,6 +391,6 @@ _Provides search indexing_
 * Java
 
 #### Web Interface
-* Tunnel to the Fedora server:
+* Tunnel to the Solr server interface:
    * Ex. `ssh vbbssh.ad.uc.edu -L 8983:libschqsl1:8983`
 * In browser visit `http://localhost:8983`
