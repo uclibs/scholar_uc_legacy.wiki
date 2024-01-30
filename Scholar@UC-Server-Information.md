@@ -97,6 +97,9 @@ _Object store for content in Scholar@UC._
 #### Ports
 * 8080
 
+#### War file
+* /opt/tomcat/webapps/fedora.war
+
 #### Data
 * /mnt/hydra/fcrepo/data (Isilon)
 * MySQL database
